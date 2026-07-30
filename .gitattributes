@@ -1,0 +1,2 @@
+# Exclude graphify output from repository language statistics (Linguist)
+graphify-out/** linguist-vendored=true
