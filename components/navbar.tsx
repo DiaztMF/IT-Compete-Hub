@@ -22,6 +22,7 @@ interface NavbarProps {
   onOpenScrapeModal: () => void;
   onOpenCronModal: () => void;
   onOpenAnalyticsModal: () => void;
+  onOpenRecommendationModal?: () => void;
   onRefresh: () => void;
   isSyncing: boolean;
   isDarkMode: boolean;
@@ -36,6 +37,7 @@ export function Navbar({
   onOpenScrapeModal,
   onOpenCronModal,
   onOpenAnalyticsModal,
+  onOpenRecommendationModal,
   onRefresh,
   isSyncing,
   isDarkMode,
@@ -108,6 +110,18 @@ export function Navbar({
               <BarChart3 className="w-4 h-4 text-indigo-400" />
               <span className="hidden md:inline font-medium">Stats</span>
             </button>
+
+            {/* AI Recommender Button */}
+            {onOpenRecommendationModal && (
+              <button
+                onClick={onOpenRecommendationModal}
+                title="Get AI Competition Match Recommendations"
+                className="px-3 py-2.5 rounded-xl bg-indigo-950/80 hover:bg-indigo-900/90 border border-indigo-500/30 text-indigo-300 hover:text-white transition-all text-xs font-medium flex items-center gap-1.5 cursor-pointer shadow-sm"
+              >
+                <Sparkles className="w-4 h-4 text-indigo-400 animate-pulse" />
+                <span className="hidden sm:inline font-medium">AI Match</span>
+              </button>
+            )}
 
             {/* Refresh Button */}
             <button

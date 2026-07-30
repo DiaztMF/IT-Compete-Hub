@@ -16,6 +16,7 @@ import { CompetitionDetailDialog } from "@/components/competition-detail-dialog"
 import { ScrapeDialog } from "@/components/scrape-dialog";
 import { CronInfoDialog } from "@/components/cron-info-dialog";
 import { AnalyticsDialog } from "@/components/analytics-dialog";
+import { RecommendationDialog } from "@/components/recommendation-dialog";
 import {
   getCompetitionStatus,
   exportCompetitionsCsv,
@@ -82,6 +83,7 @@ export default function HomePage() {
   const [isScrapeModalOpen, setIsScrapeModalOpen] = useState(false);
   const [isCronModalOpen, setIsCronModalOpen] = useState(false);
   const [isAnalyticsModalOpen, setIsAnalyticsModalOpen] = useState(false);
+  const [isRecommendModalOpen, setIsRecommendModalOpen] = useState(false);
   const [reScrapingUrl, setReScrapingUrl] = useState<string | null>(null);
 
   // Save bookmarks to localStorage
@@ -350,6 +352,7 @@ export default function HomePage() {
         onOpenScrapeModal={() => setIsScrapeModalOpen(true)}
         onOpenCronModal={() => setIsCronModalOpen(true)}
         onOpenAnalyticsModal={() => setIsAnalyticsModalOpen(true)}
+        onOpenRecommendationModal={() => setIsRecommendModalOpen(true)}
         onRefresh={loadData}
         isSyncing={isLoading}
         isDarkMode={isDarkMode}
@@ -385,6 +388,14 @@ export default function HomePage() {
               >
                 <Plus className="w-4 h-4" />
                 <span>Scrape Target Website URL</span>
+              </button>
+
+              <button
+                onClick={() => setIsRecommendModalOpen(true)}
+                className="px-4 py-2.5 rounded-xl bg-indigo-950/80 hover:bg-indigo-900 border border-indigo-500/30 text-indigo-300 text-xs font-semibold transition-all flex items-center gap-2 cursor-pointer shadow-md"
+              >
+                <Sparkles className="w-4 h-4 text-indigo-400 animate-pulse" />
+                <span>AI Skill Match</span>
               </button>
 
               <button
@@ -539,6 +550,13 @@ export default function HomePage() {
         isOpen={isAnalyticsModalOpen}
         onClose={() => setIsAnalyticsModalOpen(false)}
         competitions={competitions}
+      />
+
+      <RecommendationDialog
+        isOpen={isRecommendModalOpen}
+        onClose={() => setIsRecommendModalOpen(false)}
+        competitions={competitions}
+        onOpenDetail={(comp) => setSelectedDetailComp(comp)}
       />
 
     </div>
