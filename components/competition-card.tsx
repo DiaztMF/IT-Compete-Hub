@@ -58,7 +58,16 @@ export function CompetitionCard({
   };
 
   return (
-    <div className="group relative flex flex-col justify-between rounded-2xl bg-slate-900/90 border border-slate-800/80 hover:border-indigo-500/40 transition-all duration-300 hover:shadow-xl hover:shadow-indigo-500/5 overflow-hidden">
+    <div className={`group relative flex flex-col justify-between rounded-2xl bg-slate-900/90 border transition-all duration-300 hover:shadow-xl hover:shadow-indigo-500/5 overflow-hidden ${
+      statusInfo.urgency === "critical"
+        ? "border-rose-500/50 hover:border-rose-400"
+        : statusInfo.urgency === "warning"
+        ? "border-amber-500/40 hover:border-amber-400"
+        : "border-slate-800/80 hover:border-indigo-500/40"
+    }`}>
+      {statusInfo.urgency === "critical" && (
+        <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-rose-500 via-amber-500 to-rose-500 z-20 animate-pulse" />
+      )}
       
       {/* Top Banner / Image Header */}
       <div className="relative w-full h-44 overflow-hidden bg-slate-950">

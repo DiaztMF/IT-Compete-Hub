@@ -94,6 +94,8 @@ export function getCompetitionStatus(deadlineDate: Date | string | null): {
   label: string;
   badgeClass: string;
   daysRemaining: number | null;
+  hoursRemaining: number | null;
+  urgency: "critical" | "warning" | "normal" | "ended" | "tba";
 } {
   if (!deadlineDate) {
     return {
@@ -101,6 +103,8 @@ export function getCompetitionStatus(deadlineDate: Date | string | null): {
       label: "Deadline TBA",
       badgeClass: "bg-slate-800/60 text-slate-400 border-slate-700/50",
       daysRemaining: null,
+      hoursRemaining: null,
+      urgency: "tba",
     };
   }
 
@@ -111,6 +115,8 @@ export function getCompetitionStatus(deadlineDate: Date | string | null): {
       label: "Deadline TBA",
       badgeClass: "bg-slate-800/60 text-slate-400 border-slate-700/50",
       daysRemaining: null,
+      hoursRemaining: null,
+      urgency: "tba",
     };
   }
 
@@ -126,15 +132,30 @@ export function getCompetitionStatus(deadlineDate: Date | string | null): {
       label: absDays === 0 ? "Ended today" : `Ended ${absDays}d ago`,
       badgeClass: "bg-slate-800/80 text-slate-400 border-slate-700/60",
       daysRemaining: diffDays,
+      hoursRemaining: diffHours,
+      urgency: "ended",
+    };
+  }
+
+  if (diffHours <= 24) {
+    return {
+      status: "Closing Soon",
+      label: `🔥 Closing in ${diffHours}h!`,
+      badgeClass: "bg-rose-500/20 text-rose-300 border-rose-500/40 animate-pulse shadow-rose-500/10",
+      daysRemaining: diffDays,
+      hoursRemaining: diffHours,
+      urgency: "critical",
     };
   }
 
   if (diffDays <= 4) {
     return {
       status: "Closing Soon",
-      label: diffHours <= 24 ? `⚠️ Ends in ${diffHours}h` : `⏳ ${diffDays} days left`,
+      label: `⏳ ${diffDays} days left`,
       badgeClass: "bg-amber-500/15 text-amber-300 border-amber-500/30 animate-pulse",
       daysRemaining: diffDays,
+      hoursRemaining: diffHours,
+      urgency: "warning",
     };
   }
 
@@ -143,6 +164,8 @@ export function getCompetitionStatus(deadlineDate: Date | string | null): {
     label: `${diffDays} days left`,
     badgeClass: "bg-emerald-500/15 text-emerald-300 border-emerald-500/30",
     daysRemaining: diffDays,
+    hoursRemaining: diffHours,
+    urgency: "normal",
   };
 }
 
