@@ -24,14 +24,14 @@ Consequence: the theme toggle in the navbar is effectively decorative. Roughly 2
 |---|---|---|
 | 1 | `dark:` bound to `prefers-color-scheme`, not `.dark`; toggle non-functional | `app/globals.css` (missing `@custom-variant`) |
 | 2 | Dark-only Tailwind strings returned from the logic layer, never touched by the codemod | `lib/competition-utils.ts:23-170` — 8 category themes (4 strings each), 5 status badge classes |
-| 3 | Doubled variants `dark:hover:hover:` / `dark:group-hover:group-hover:` — invalid, silently do not compile | 17 occurrences across 8 files |
+| 3 | Doubled variants `dark:hover:hover:` / `dark:group-hover:group-hover:` — invalid, silently do not compile | 18 occurrences across 7 files |
 | 4 | `hover:text-white` with no dark pair, over light surfaces (`bg-slate-100`, `bg-white/80`) — white text on near-white background | 11 occurrences across 7 files |
 | 5 | `hover:bg-indigo-900` on a light `bg-indigo-50` button; hover flips to dark fill while text stays `indigo-700` | `app/page.tsx:378` |
 | 6 | `placeholder:text-slate-500 dark:text-slate-500` — codemod split the variant, so the dark rule targets input text, not the placeholder | `components/category-filters.tsx:66` |
 | 7 | Dead CSS: `.glass-card`, `.glass-card-hover`, `.bg-ambient-glow`, `.animate-pulse-glow` defined with hardcoded dark values, referenced nowhere | `app/globals.css:9-46` |
 | 8 | Dead classes `scrollbar-none no-scrollbar` — no plugin provides them | `components/category-filters.tsx:159` |
 | 9 | No font loaded. `font-sans` and `font-mono` used 20+ times, no `next/font` anywhere; falls back to system defaults | `app/layout.tsx` |
-| 10 | Radius sprawl: `rounded-xl` (61), `rounded-lg` (14), `rounded-2xl` (13), `rounded-full` (9), `rounded-md` (3), `rounded-3xl` (3), plus one bare `rounded-` | across `components/` |
+| 10 | Radius sprawl: `rounded-xl` (61), `rounded-lg` (14), `rounded-2xl` (13), `rounded-full` (9), `rounded-md` (3), `rounded-3xl` (3) — six scales with no rule | across `components/` |
 | 11 | Type scale collapse: `text-xs` used 87 times for buttons, body, labels and meta alike; plus arbitrary `text-[11px]` (12) and `text-[10px]` (2) | across `components/` |
 | 12 | Control padding sprawl: 17 distinct `px-* py-*` combinations, including `py-0.2` which is not a Tailwind step and emits nothing | `components/category-filters.tsx:94` and others |
 | 13 | Duplicated theme plumbing: `layout.tsx` sets body colors, `page.tsx` sets them again via a `isDarkMode` ternary and drills 2 theme props into `Navbar`. `theme` is `undefined` on first render | `app/layout.tsx:14`, `app/page.tsx:44-75,327` |
@@ -174,7 +174,9 @@ Category matching rules in `getCategoryTheme()` are unchanged; only the returned
 | card | `rounded-2xl` | cards, dialog panels, metric boxes |
 | panel | `rounded-3xl` | hero banner, empty state |
 
-`rounded-lg`, `rounded-md`, and the bare `rounded-` at `components/competition-card.tsx` are removed.
+`rounded-lg` and `rounded-md` are removed.
+
+One arbitrary radius is kept: `rounded-[10px]` at `components/navbar.tsx:54`. It is the inner square of the logo badge, nested inside a `rounded-xl` (12px) parent with `p-0.5` (2px) padding, so 10px is the correct inner radius. Arbitrary radius is permitted only for this kind of optical nesting, never as a standalone choice.
 
 **Typography** — roles map onto Tailwind's built-in scale. No arbitrary values.
 
