@@ -117,7 +117,7 @@ export function Navbar({
               <button
                 onClick={onOpenRecommendationModal}
                 title="Get AI Competition Match Recommendations"
-                className="px-3 py-2.5 rounded-xl bg-accent-soft hover:bg-accent/10 border border-accent/25 text-accent-text transition-all text-xs font-medium flex items-center gap-1.5 cursor-pointer shadow-sm active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/50"
+                className="px-3 py-2.5 rounded-xl bg-accent-soft hover:bg-accent/15 border border-accent/25 text-accent-text transition-all text-xs font-medium flex items-center gap-1.5 cursor-pointer shadow-sm active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/50"
               >
                 <Sparkles className="w-4 h-4 text-accent-text animate-pulse" />
                 <span className="hidden sm:inline font-medium">AI Match</span>
