@@ -1,74 +1,121 @@
 @import "tailwindcss";
 
+/* next-themes is configured with attribute="class", so it toggles `.dark` on
+   <html>. Tailwind v4 binds `dark:` to prefers-color-scheme by default, which
+   is why the in-app toggle previously had no effect. This rebinds it. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* `inline` makes these utilities emit var(--t-*) rather than the resolved
+   value, which is what lets the :root / .dark blocks below swap them. */
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+
+  --color-canvas:      var(--t-canvas);
+  --color-surface:     var(--t-surface);
+  --color-surface-alt: var(--t-surface-alt);
+  --color-line:        var(--t-line);
+
+  --color-fg:          var(--t-fg);
+  --color-fg-muted:    var(--t-fg-muted);
+  --color-fg-subtle:   var(--t-fg-subtle);
+
+  --color-accent:      var(--t-accent);
+  --color-accent-fg:   var(--t-accent-fg);
+  --color-accent-text: var(--t-accent-text);
+  --color-accent-soft: var(--t-accent-soft);
+
+  --color-ok:          var(--t-ok);
+  --color-warn:        var(--t-warn);
+  --color-danger:      var(--t-danger);
+
+  --color-cat-web:      var(--t-cat-web);
+  --color-cat-security: var(--t-cat-security);
+  --color-cat-uiux:     var(--t-cat-uiux);
+  --color-cat-cp:       var(--t-cat-cp);
+  --color-cat-data:     var(--t-cat-data);
+  --color-cat-ai:       var(--t-cat-ai);
+  --color-cat-mobile:   var(--t-cat-mobile);
+}
+
+/* Light. Contrast ratios in comments are against --t-surface. */
+:root {
+  --t-canvas:      #f8fafc;
+  --t-surface:     #ffffff;
+  --t-surface-alt: #f1f5f9;
+  --t-line:        #e2e8f0;
+
+  --t-fg:          #0f172a; /* 17.9:1 */
+  --t-fg-muted:    #475569; /*  7.6:1 */
+  --t-fg-subtle:   #64748b; /*  4.8:1 */
+
+  --t-accent:      #4f46e5;
+  --t-accent-fg:   #ffffff; /*  6.3:1 on --t-accent */
+  --t-accent-text: #4f46e5; /*  6.3:1 */
+  --t-accent-soft: #eef2ff;
+
+  --t-ok:     #047857; /* 5.5:1 */
+  --t-warn:   #b45309; /* 5.0:1 */
+  --t-danger: #be123c; /* 6.3:1 */
+
+  --t-cat-web:      #0e7490; /* 5.4:1 */
+  --t-cat-security: #b91c1c; /* 6.5:1 */
+  --t-cat-uiux:     #be185d; /* 6.0:1 */
+  --t-cat-cp:       #0f766e; /* 5.5:1 */
+  --t-cat-data:     #c2410c; /* 5.2:1 */
+  --t-cat-ai:       #6d28d9; /* 7.1:1 */
+  --t-cat-mobile:   #0369a1; /* 5.9:1 */
+}
+
+/* Dark. */
+.dark {
+  --t-canvas:      #0b0f1a;
+  --t-surface:     #131826;
+  --t-surface-alt: #1b2233;
+  --t-line:        #232b3d;
+
+  --t-fg:          #f1f5f9; /* 16.2:1 */
+  --t-fg-muted:    #a8b3c7; /*  8.4:1 */
+  --t-fg-subtle:   #7d8aa0; /*  5.1:1 */
+
+  --t-accent:      #4f46e5;
+  --t-accent-fg:   #ffffff; /*  6.3:1 on --t-accent */
+  --t-accent-text: #a5b4fc; /*  8.9:1 */
+  --t-accent-soft: #1e1b4b;
+
+  --t-ok:     #34d399; /*  9.2:1 */
+  --t-warn:   #fbbf24; /* 10.6:1 */
+  --t-danger: #fb7185; /*  6.6:1 */
+
+  --t-cat-web:      #22d3ee; /* 9.8:1 */
+  --t-cat-security: #f87171; /* 6.4:1 */
+  --t-cat-uiux:     #f472b6; /* 6.7:1 */
+  --t-cat-cp:       #2dd4bf; /* 9.5:1 */
+  --t-cat-data:     #fb923c; /* 7.8:1 */
+  --t-cat-ai:       #a78bfa; /* 6.5:1 */
+  --t-cat-mobile:   #38bdf8; /* 8.3:1 */
+}
+
 @layer base {
   body {
     font-feature-settings: "rlig" 1, "calt" 1;
   }
 }
 
-/* Custom glowing ambient background utilities */
-.bg-ambient-glow {
-  background: radial-gradient(circle at 50% 0%, rgba(99, 102, 241, 0.15) 0%, rgba(244, 63, 94, 0.08) 35%, transparent 70%);
-}
-
-.glass-card {
-  background: rgba(15, 17, 26, 0.7);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  border: 1px solid rgba(255, 255, 255, 0.08);
-}
-
-.glass-card-hover {
-  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
-}
-
-.glass-card-hover:hover {
-  background: rgba(22, 25, 38, 0.85);
-  border-color: rgba(255, 255, 255, 0.16);
-  box-shadow: 0 0 30px -5px rgba(99, 102, 241, 0.18);
-  transform: translateY(-2px);
-}
-
-/* Glowing pulse for critical deadlines */
-@keyframes pulse-glow {
-  0%, 100% {
-    opacity: 0.8;
-    box-shadow: 0 0 15px rgba(244, 63, 94, 0.4);
-  }
-  50% {
-    opacity: 1;
-    box-shadow: 0 0 25px rgba(244, 63, 94, 0.8);
-  }
-}
-
-.animate-pulse-glow {
-  animation: pulse-glow 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
-}
-
-/* Custom subtle scrollbar */
 ::-webkit-scrollbar {
   width: 8px;
   height: 8px;
 }
 
 ::-webkit-scrollbar-track {
-  background: #f8fafc;
-}
-.dark ::-webkit-scrollbar-track {
-  background: #08090e;
+  background: var(--t-canvas);
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #cbd5e1;
+  background: var(--t-line);
   border-radius: 4px;
-}
-.dark ::-webkit-scrollbar-thumb {
-  background: #1f2438;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #94a3b8;
-}
-.dark ::-webkit-scrollbar-thumb:hover {
-  background: #313854;
+  background: var(--t-fg-subtle);
 }
