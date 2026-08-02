@@ -104,18 +104,18 @@ export function ScrapeDialog({
   };
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/80 backdrop-blur-sm animate-in fade-in duration-200">
-      <div className="relative w-full max-w-xl bg-slate-900 border border-slate-800 rounded-2xl shadow-2xl overflow-hidden">
+    <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-50 dark:bg-slate-950/80 backdrop-blur-sm animate-in fade-in duration-200">
+      <div className="relative w-full max-w-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl shadow-2xl overflow-hidden">
         
         {/* Header */}
-        <div className="p-6 border-b border-slate-800 bg-slate-950/50 flex items-center justify-between">
+        <div className="p-6 border-b border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950/50 flex items-center justify-between">
           <div className="flex items-center gap-3">
-            <div className="p-2.5 rounded-xl bg-indigo-500/10 text-indigo-400 border border-indigo-500/20">
+            <div className="p-2.5 rounded-xl bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 border border-indigo-300/20 dark:border-indigo-500/20">
               <Bot className="w-5 h-5" />
             </div>
             <div>
               <h2 className="text-lg font-bold text-white">Manual URL AI Scraper</h2>
-              <p className="text-xs text-slate-400">
+              <p className="text-xs text-slate-600 dark:text-slate-400">
                 Extract & store competition details from any website via Gemini AI
               </p>
             </div>
@@ -124,7 +124,7 @@ export function ScrapeDialog({
           <button
             onClick={onClose}
             disabled={isLoading}
-            className="p-2 rounded-xl bg-slate-800 text-slate-400 hover:text-white transition-colors cursor-pointer disabled:opacity-50"
+            className="p-2 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 hover:text-white transition-colors cursor-pointer disabled:opacity-50"
           >
             <X className="w-5 h-5" />
           </button>
@@ -135,7 +135,7 @@ export function ScrapeDialog({
           
           {/* Preset Buttons */}
           <div className="space-y-2">
-            <label className="text-xs font-mono font-semibold text-slate-400 uppercase tracking-wider">
+            <label className="text-xs font-mono font-semibold text-slate-600 dark:text-slate-400 uppercase tracking-wider">
               Quick Test Presets
             </label>
             <div className="grid grid-cols-2 gap-2">
@@ -147,12 +147,12 @@ export function ScrapeDialog({
                   onClick={() => {
                     setUrl(preset.url);
                   }}
-                  className="p-2.5 text-left rounded-xl bg-slate-950/60 hover:bg-slate-800 border border-slate-800/80 hover:border-indigo-500/40 transition-all group cursor-pointer disabled:opacity-50"
+                  className="p-2.5 text-left rounded-xl bg-slate-50 dark:bg-slate-950/60 hover:bg-slate-100 dark:hover:hover:bg-slate-800 border border-slate-200/80 dark:border-slate-800/80 hover:border-indigo-300/40 dark:hover:border-indigo-500/40 transition-all group cursor-pointer disabled:opacity-50"
                 >
-                  <div className="text-xs font-semibold text-slate-200 group-hover:text-indigo-300">
+                  <div className="text-xs font-semibold text-slate-800 dark:text-slate-200 group-hover:text-indigo-700 dark:group-hover:group-hover:text-indigo-300">
                     {preset.name}
                   </div>
-                  <div className="text-[11px] font-mono text-slate-500 truncate">
+                  <div className="text-[11px] font-mono text-slate-500 dark:text-slate-500 truncate">
                     {preset.url}
                   </div>
                 </button>
@@ -169,8 +169,8 @@ export function ScrapeDialog({
             className="space-y-4"
           >
             <div className="space-y-2">
-              <label className="text-xs font-medium text-slate-300 flex items-center gap-1.5">
-                <Globe className="w-3.5 h-3.5 text-indigo-400" />
+              <label className="text-xs font-medium text-slate-700 dark:text-slate-300 flex items-center gap-1.5">
+                <Globe className="w-3.5 h-3.5 text-indigo-600 dark:text-indigo-400" />
                 Target Competition Web URL
               </label>
               <div className="relative">
@@ -181,7 +181,7 @@ export function ScrapeDialog({
                   placeholder="https://example-competition.com/hackathon-2026"
                   required
                   disabled={isLoading}
-                  className="w-full px-4 py-3 bg-slate-950 border border-slate-800 rounded-xl text-slate-100 placeholder:text-slate-600 focus:outline-none focus:ring-2 focus:ring-indigo-500/50 focus:border-indigo-500 font-mono text-xs"
+                  className="w-full px-4 py-3 bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 rounded-xl text-slate-900 dark:text-slate-100 placeholder:text-slate-600 focus:outline-none focus:ring-2 focus:ring-indigo-500/50 focus:border-indigo-500 font-mono text-xs"
                 />
               </div>
             </div>
@@ -196,29 +196,29 @@ export function ScrapeDialog({
 
             {/* Step Progress Visualizer when loading */}
             {isLoading && (
-              <div className="p-4 bg-slate-950/80 border border-slate-800 rounded-xl space-y-3">
-                <div className="text-xs font-mono font-semibold text-indigo-400 flex items-center gap-2">
+              <div className="p-4 bg-slate-50 dark:bg-slate-950/80 border border-slate-200 dark:border-slate-800 rounded-xl space-y-3">
+                <div className="text-xs font-mono font-semibold text-indigo-600 dark:text-indigo-400 flex items-center gap-2">
                   <Loader2 className="w-3.5 h-3.5 animate-spin" />
                   Gemini AI Extraction Pipeline Running...
                 </div>
 
                 <div className="space-y-2 text-xs">
-                  <div className={`flex items-center gap-2 ${activeStep >= 1 ? "text-slate-200" : "text-slate-600"}`}>
+                  <div className={`flex items-center gap-2 ${activeStep >= 1 ? "text-slate-800 dark:text-slate-200" : "text-slate-600"}`}>
                     <CheckCircle2 className={`w-3.5 h-3.5 ${activeStep >= 1 ? "text-emerald-400" : "text-slate-700"}`} />
                     <span>1. Fetching web HTML DOM</span>
                   </div>
 
-                  <div className={`flex items-center gap-2 ${activeStep >= 2 ? "text-slate-200" : "text-slate-600"}`}>
+                  <div className={`flex items-center gap-2 ${activeStep >= 2 ? "text-slate-800 dark:text-slate-200" : "text-slate-600"}`}>
                     <CheckCircle2 className={`w-3.5 h-3.5 ${activeStep >= 2 ? "text-emerald-400" : "text-slate-700"}`} />
                     <span>2. Stripping tags & cleaning text with Cheerio</span>
                   </div>
 
-                  <div className={`flex items-center gap-2 ${activeStep >= 3 ? "text-slate-200" : "text-slate-600"}`}>
-                    <CheckCircle2 className={`w-3.5 h-3.5 ${activeStep >= 3 ? "text-indigo-400 animate-pulse" : "text-slate-700"}`} />
+                  <div className={`flex items-center gap-2 ${activeStep >= 3 ? "text-slate-800 dark:text-slate-200" : "text-slate-600"}`}>
+                    <CheckCircle2 className={`w-3.5 h-3.5 ${activeStep >= 3 ? "text-indigo-600 dark:text-indigo-400 animate-pulse" : "text-slate-700"}`} />
                     <span>3. Running Gemini 3.6 Flash Structured Parser</span>
                   </div>
 
-                  <div className={`flex items-center gap-2 ${activeStep >= 4 ? "text-slate-200" : "text-slate-600"}`}>
+                  <div className={`flex items-center gap-2 ${activeStep >= 4 ? "text-slate-800 dark:text-slate-200" : "text-slate-600"}`}>
                     <CheckCircle2 className={`w-3.5 h-3.5 ${activeStep >= 4 ? "text-emerald-400" : "text-slate-700"}`} />
                     <span>4. Storing / Upserting into Neon Postgres DB</span>
                   </div>
@@ -232,7 +232,7 @@ export function ScrapeDialog({
                 type="button"
                 onClick={onClose}
                 disabled={isLoading}
-                className="px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs font-medium transition-colors cursor-pointer disabled:opacity-50"
+                className="px-4 py-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:hover:bg-slate-700 text-slate-700 dark:text-slate-300 text-xs font-medium transition-colors cursor-pointer disabled:opacity-50"
               >
                 Cancel
               </button>

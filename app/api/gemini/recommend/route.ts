@@ -2,6 +2,8 @@ import { NextResponse } from "next/server";
 import { GoogleGenAI, Type } from "@google/genai";
 import { Competition } from "@/db/schema";
 
+export const dynamic = "force-dynamic";
+
 export interface RecommendationResult {
   sourceUrl: string;
   matchScore: number;
