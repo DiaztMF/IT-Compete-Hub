@@ -20,73 +20,53 @@ export interface CategoryTheme {
   badgeBg: string;
 }
 
+/**
+ * Tailwind scans source text for complete class names, and the strings below
+ * are built by interpolation, so they must appear here verbatim to be emitted:
+ *
+ * bg-cat-web/10 text-cat-web border-cat-web/25
+ * bg-cat-security/10 text-cat-security border-cat-security/25
+ * bg-cat-uiux/10 text-cat-uiux border-cat-uiux/25
+ * bg-cat-cp/10 text-cat-cp border-cat-cp/25
+ * bg-cat-data/10 text-cat-data border-cat-data/25
+ * bg-cat-ai/10 text-cat-ai border-cat-ai/25
+ * bg-cat-mobile/10 text-cat-mobile border-cat-mobile/25
+ * bg-accent-text/10 text-accent-text border-accent-text/25
+ */
 export function getCategoryTheme(category: string): CategoryTheme {
   const norm = category.toLowerCase();
 
+  const theme = (token: string): CategoryTheme => ({
+    bg: `bg-${token}/10`,
+    text: `text-${token}`,
+    border: `border-${token}/25`,
+    badgeBg: `bg-${token}/10 text-${token} border-${token}/25`,
+  });
+
   if (norm.includes("cyber") || norm.includes("security") || norm.includes("ctf")) {
-    return {
-      bg: "bg-red-950/40",
-      text: "text-red-400",
-      border: "border-red-800/40",
-      badgeBg: "bg-red-500/10 text-red-400 border-red-500/20",
-    };
+    return theme("cat-security");
   }
   if (norm.includes("ai") || norm.includes("ml") || norm.includes("intelligence") || norm.includes("gpt")) {
-    return {
-      bg: "bg-violet-950/40",
-      text: "text-violet-300",
-      border: "border-violet-800/40",
-      badgeBg: "bg-violet-500/10 text-violet-300 border-violet-500/20",
-    };
+    return theme("cat-ai");
   }
   if (norm.includes("web") || norm.includes("frontend") || norm.includes("backend") || norm.includes("full")) {
-    return {
-      bg: "bg-cyan-950/40",
-      text: "text-cyan-300",
-      border: "border-cyan-800/40",
-      badgeBg: "bg-cyan-500/10 text-cyan-300 border-cyan-500/20",
-    };
+    return theme("cat-web");
   }
   if (norm.includes("ui") || norm.includes("ux") || norm.includes("design") || norm.includes("figma")) {
-    return {
-      bg: "bg-pink-950/40",
-      text: "text-pink-300",
-      border: "border-pink-800/40",
-      badgeBg: "bg-pink-500/10 text-pink-300 border-pink-500/20",
-    };
+    return theme("cat-uiux");
   }
   if (norm.includes("competitive") || norm.includes("programming") || norm.includes("algo") || norm.includes("icpc") || norm.includes("codeforces")) {
-    return {
-      bg: "bg-emerald-950/40",
-      text: "text-emerald-300",
-      border: "border-emerald-800/40",
-      badgeBg: "bg-emerald-500/10 text-emerald-300 border-emerald-500/20",
-    };
+    return theme("cat-cp");
   }
   if (norm.includes("data") || norm.includes("analytics") || norm.includes("kaggle")) {
-    return {
-      bg: "bg-amber-950/40",
-      text: "text-amber-300",
-      border: "border-amber-800/40",
-      badgeBg: "bg-amber-500/10 text-amber-300 border-amber-500/20",
-    };
+    return theme("cat-data");
   }
   if (norm.includes("mobile") || norm.includes("android") || norm.includes("ios") || norm.includes("flutter")) {
-    return {
-      bg: "bg-sky-950/40",
-      text: "text-sky-300",
-      border: "border-sky-800/40",
-      badgeBg: "bg-sky-500/10 text-sky-300 border-sky-500/20",
-    };
+    return theme("cat-mobile");
   }
 
-  // Default / Hackathon / Other
-  return {
-    bg: "bg-indigo-950/40",
-    text: "text-indigo-300",
-    border: "border-indigo-800/40",
-    badgeBg: "bg-indigo-500/10 text-indigo-300 border-indigo-500/20",
-  };
+  // Hackathon, Other, and anything unmatched.
+  return theme("accent-text");
 }
 
 export function getCompetitionStatus(deadlineDate: Date | string | null): {
@@ -101,7 +81,7 @@ export function getCompetitionStatus(deadlineDate: Date | string | null): {
     return {
       status: "TBA",
       label: "Deadline TBA",
-      badgeClass: "bg-slate-800/60 text-slate-400 border-slate-700/50",
+      badgeClass: "bg-surface-alt text-fg-subtle border-line",
       daysRemaining: null,
       hoursRemaining: null,
       urgency: "tba",
@@ -113,7 +93,7 @@ export function getCompetitionStatus(deadlineDate: Date | string | null): {
     return {
       status: "TBA",
       label: "Deadline TBA",
-      badgeClass: "bg-slate-800/60 text-slate-400 border-slate-700/50",
+      badgeClass: "bg-surface-alt text-fg-subtle border-line",
       daysRemaining: null,
       hoursRemaining: null,
       urgency: "tba",
@@ -130,7 +110,7 @@ export function getCompetitionStatus(deadlineDate: Date | string | null): {
     return {
       status: "Ended",
       label: absDays === 0 ? "Ended today" : `Ended ${absDays}d ago`,
-      badgeClass: "bg-slate-800/80 text-slate-400 border-slate-700/60",
+      badgeClass: "bg-surface-alt text-fg-subtle border-line",
       daysRemaining: diffDays,
       hoursRemaining: diffHours,
       urgency: "ended",
@@ -140,8 +120,8 @@ export function getCompetitionStatus(deadlineDate: Date | string | null): {
   if (diffHours <= 24) {
     return {
       status: "Closing Soon",
-      label: `🔥 Closing in ${diffHours}h!`,
-      badgeClass: "bg-rose-500/20 text-rose-300 border-rose-500/40 animate-pulse shadow-rose-500/10",
+      label: `Closing in ${diffHours}h`,
+      badgeClass: "bg-danger/15 text-danger border-danger/40 animate-pulse",
       daysRemaining: diffDays,
       hoursRemaining: diffHours,
       urgency: "critical",
@@ -151,8 +131,8 @@ export function getCompetitionStatus(deadlineDate: Date | string | null): {
   if (diffDays <= 4) {
     return {
       status: "Closing Soon",
-      label: `⏳ ${diffDays} days left`,
-      badgeClass: "bg-amber-500/15 text-amber-300 border-amber-500/30 animate-pulse",
+      label: `${diffDays} days left`,
+      badgeClass: "bg-warn/15 text-warn border-warn/30",
       daysRemaining: diffDays,
       hoursRemaining: diffHours,
       urgency: "warning",
@@ -162,7 +142,7 @@ export function getCompetitionStatus(deadlineDate: Date | string | null): {
   return {
     status: "Active",
     label: `${diffDays} days left`,
-    badgeClass: "bg-emerald-500/15 text-emerald-300 border-emerald-500/30",
+    badgeClass: "bg-ok/15 text-ok border-ok/30",
     daysRemaining: diffDays,
     hoursRemaining: diffHours,
     urgency: "normal",

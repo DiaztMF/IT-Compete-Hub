@@ -57,27 +57,49 @@ describe("Competition Utils — Systematic Unit Tests", () => {
       expect(result.urgency).toBe("normal");
       expect(result.label).toContain("10 days left");
     });
+
+    it("should not put emoji in status labels", () => {
+      const soon = new Date(Date.now() + 12 * 60 * 60 * 1000).toISOString();
+      const near = new Date(Date.now() + 3 * 24 * 60 * 60 * 1000).toISOString();
+      const emoji = /\p{Extended_Pictographic}/u;
+      expect(getCompetitionStatus(soon).label).not.toMatch(emoji);
+      expect(getCompetitionStatus(near).label).not.toMatch(emoji);
+    });
   });
 
   describe("getCategoryTheme", () => {
     it("should match Cyber Security theme correctly", () => {
       const theme = getCategoryTheme("Cyber Security CTF");
-      expect(theme.text).toBe("text-red-400");
+      expect(theme.text).toBe("text-cat-security");
     });
 
     it("should match AI/ML theme correctly", () => {
       const theme = getCategoryTheme("AI/ML Challenge");
-      expect(theme.text).toBe("text-violet-300");
+      expect(theme.text).toBe("text-cat-ai");
     });
 
     it("should match Web Dev theme correctly", () => {
       const theme = getCategoryTheme("Web Dev & Fullstack");
-      expect(theme.text).toBe("text-cyan-300");
+      expect(theme.text).toBe("text-cat-web");
     });
 
-    it("should fallback to Indigo theme for unknown categories", () => {
+    it("should fallback to the accent theme for unknown categories", () => {
       const theme = getCategoryTheme("Quantum Physics");
-      expect(theme.text).toBe("text-indigo-300");
+      expect(theme.text).toBe("text-accent-text");
+    });
+
+    it("should never return a raw palette colour", () => {
+      const categories = [
+        "Cyber Security", "AI/ML", "Web Dev", "UI/UX", "Competitive Programming",
+        "Data Science", "Mobile Dev", "Hackathon", "Quantum Physics",
+      ];
+      const raw = /-(?:slate|red|violet|cyan|pink|emerald|amber|sky|indigo)-\d{2,3}\b/;
+      for (const c of categories) {
+        const t = getCategoryTheme(c);
+        for (const value of [t.bg, t.text, t.border, t.badgeBg]) {
+          expect(value).not.toMatch(raw);
+        }
+      }
     });
   });
 
