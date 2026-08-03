@@ -4,10 +4,44 @@ import {
   getCategoryTheme,
   formatDateString,
   getGoogleCalendarUrl,
+  validateCompetitionRecord,
 } from "../lib/competition-utils";
 import { Competition } from "../db/schema";
 
 describe("Competition Utils — Systematic Unit Tests", () => {
+  describe("validateCompetitionRecord", () => {
+    it("approves a valid competition object", () => {
+      const res = validateCompetitionRecord({
+        title: "COMPFEST 18",
+        organizer: "Fasilkom UI",
+        category: "Web Dev",
+        sourceUrl: "https://compfest.id",
+        registrationDeadline: new Date("2026-12-31"),
+      });
+      expect(res.isValid).toBe(true);
+    });
+
+    it("rejects competitions with invalid URLs", () => {
+      const res = validateCompetitionRecord({
+        title: "Broken Contest",
+        organizer: "Unknown",
+        category: "AI/ML",
+        sourceUrl: "invalid-url-string",
+      });
+      expect(res.isValid).toBe(false);
+      expect(res.reason).toContain("URL");
+    });
+
+    it("rejects competitions with empty or missing titles", () => {
+      const res = validateCompetitionRecord({
+        title: "  ",
+        organizer: "Org",
+        sourceUrl: "https://example.com",
+      });
+      expect(res.isValid).toBe(false);
+    });
+  });
+
   describe("getCompetitionStatus", () => {
     it("should return TBA for null or undefined deadline", () => {
       const result = getCompetitionStatus(null);

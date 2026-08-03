@@ -21,6 +21,28 @@ export interface CategoryTheme {
 }
 
 /**
+ * Validate a competition record for required fields and valid data structure
+ */
+export function validateCompetitionRecord(comp: Partial<Competition>): { isValid: boolean; reason?: string } {
+  if (!comp.title || typeof comp.title !== "string" || comp.title.trim().length < 3) {
+    return { isValid: false, reason: "Title must be at least 3 characters long" };
+  }
+
+  if (!comp.organizer || typeof comp.organizer !== "string" || comp.organizer.trim().length === 0) {
+    return { isValid: false, reason: "Organizer is required" };
+  }
+
+  if (comp.sourceUrl) {
+    const url = comp.sourceUrl.trim();
+    if (!url.startsWith("http://") && !url.startsWith("https://")) {
+      return { isValid: false, reason: "Source URL must start with http:// or https://" };
+    }
+  }
+
+  return { isValid: true };
+}
+
+/**
  * Tailwind scans source text for complete class names, and the strings below
  * are built by interpolation, so they must appear here verbatim to be emitted:
  *
@@ -295,4 +317,3 @@ export function exportCompetitionsJson(competitions: Competition[]): void {
   document.body.removeChild(link);
   URL.revokeObjectURL(url);
 }
-
