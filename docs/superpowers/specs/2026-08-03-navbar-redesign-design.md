@@ -1,10 +1,10 @@
-# Navbar Redesign Specification
+# Decluttered Navbar Specification
 
-**Goal:** Redesign the header/navbar component (`components/navbar.tsx`) to adopt a Linear-style command-center aesthetic with high visual polish, clean responsive layout, and refined design tokens.
+**Goal:** Streamline the header/navbar component ([components/navbar.tsx](file:///d:/Project/Web%20Project/Enuma/ItCompeteHub/IT-Compete-Hub/components/navbar.tsx)) into a clean, clutter-free header by removing low-priority metrics, dropping subtitles, and consolidating secondary tools into an overflow menu.
 
 **Design Read:**
 - **Page Kind:** IT Competition Aggregator & Discovery Platform.
-- **Vibe:** Linear / Command-Center tech aesthetic.
+- **Vibe:** Minimalist & decluttered tech header.
 - **Design System:** Tailwind design tokens (`bg-surface`, `bg-surface-alt`, `border-line`, `text-fg`, `text-accent-text`, `bg-accent`, `text-accent-fg`).
 
 ---
@@ -30,37 +30,33 @@
 
 ## 2. Visual Layout & Structure
 
-### Header Wrapper
+### Header Shell
 - Sticky top header: `sticky top-0 z-40 border-b border-line bg-surface/80 backdrop-blur-md`
-- Container: `max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3`
-- Row Alignment: `flex flex-col md:flex-row md:items-center md:justify-between gap-4`
+- Container: `max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex items-center justify-between`
 
-### Section A: Brand & Logo (Left)
-- **Logo Badge:** 40×40px `rounded-xl` with gradient border `bg-gradient-to-br from-[#6366f1] to-[#06b6d4] p-0.5 shadow-md shadow-accent/20`. Inner block `w-full h-full bg-surface rounded-[10px]` with `Trophy` icon (`w-5 h-5 text-accent-text`).
-- **Brand Name:** `IT Compete` + `<span className="text-accent-text">Hub</span>` (`text-xl font-bold tracking-tight text-fg font-sans`).
-- **Subtitle:** `Automated IT Competition Aggregator & Gemini AI Parser` (`text-xs text-fg-muted`).
-- *(Status badge removed)*.
+### Section A: Brand Identity (Left)
+- **Logo Badge:** 36×36px `rounded-xl` with gradient border `bg-gradient-to-br from-[#6366f1] to-[#06b6d4] p-0.5 shadow-md shadow-accent/20`. Inner tile `w-full h-full bg-surface rounded-[10px]` with `Trophy` icon (`w-4 h-4 text-accent-text`).
+- **Brand Title:** `IT Compete` + `<span className="text-accent-text">Hub</span>` (`text-lg font-bold tracking-tight text-fg font-sans`).
+- *(Subtitle and status badges removed to maximize breathing room)*.
 
-### Section B: Live Command Capsules (Center - `lg:flex`)
-- **Active Contests Capsule:** `flex items-center gap-2 px-3 py-1.5 rounded-xl bg-surface-alt border border-line text-xs`
-  - Green pulsing dot: `w-2 h-2 rounded-full bg-ok animate-pulse`
-  - Label: `Active Competitions: <font-semibold text-ok>{activeCount}</font-semibold> / {totalCount} total`
-- **Database Engine Capsule:** `flex items-center gap-2 px-3 py-1.5 rounded-xl bg-surface-alt border border-line text-xs`
-  - `Database` icon (`w-3.5 h-3.5 text-fg-muted`)
-  - Label: `Engine: {isDbConnected ? "Neon Postgres" : "Local Store"}`
+### Section B: Center Section
+- Clean empty space (metrics removed from navbar).
 
-### Section C: Action Toolbar (Right)
-- **Theme Switcher:** `Sun` / `Moon` icons toggle via `next-themes` (`useTheme()`), `p-2.5 rounded-xl bg-surface-alt hover:bg-line border border-line text-fg-muted hover:text-fg`.
-- **Analytics Button:** `BarChart3` icon + `Stats` text, `p-2.5 rounded-xl bg-surface-alt hover:bg-line border border-line text-fg-muted hover:text-fg text-xs font-medium`.
-- **AI Match Button:** `Sparkles` pulsing icon + `AI Match` text, `px-3 py-2.5 rounded-xl bg-accent-soft hover:bg-accent/15 border border-accent/25 text-accent-text text-xs font-medium`.
-- **Refresh Sync Button:** `RefreshCw` icon with spin animation when `isSyncing`, `p-2.5 rounded-xl bg-surface-alt hover:bg-line border border-line text-fg-muted hover:text-fg text-xs`.
-- **Cron API Button:** `Terminal` icon + `Cron API` text, `px-3 py-2.5 rounded-xl bg-surface-alt hover:bg-line border border-line text-fg-muted hover:text-fg text-xs font-medium`.
-- **Primary CTA (`+ Scrape URL`):** `px-4 py-2.5 rounded-xl bg-accent hover:bg-accent/90 text-accent-fg shadow-lg shadow-accent/20 text-xs font-semibold flex items-center gap-2 whitespace-nowrap`.
+### Section C: Streamlined Toolbar (Right)
+- **AI Match Button:** `Sparkles` pulsing icon + `AI Match` badge in `bg-accent-soft hover:bg-accent/15 border border-accent/25 text-accent-text text-xs font-medium px-3 py-2 rounded-xl`.
+- **Primary CTA (`+ Scrape URL`):** `px-4 py-2 rounded-xl bg-accent hover:bg-accent/90 text-accent-fg shadow-lg shadow-accent/20 text-xs font-semibold flex items-center gap-2 whitespace-nowrap`.
+- **Theme Switcher:** `Sun` / `Moon` icon toggle button (`p-2 rounded-xl bg-surface-alt hover:bg-line border border-line text-fg-muted hover:text-fg`).
+- **Tools Menu (`MoreHorizontal` Overflow Dropdown):**
+  - Dropdown button: `p-2 rounded-xl bg-surface-alt hover:bg-line border border-line text-fg-muted hover:text-fg`
+  - Dropdown menu panel: `absolute right-0 mt-2 w-48 bg-surface border border-line rounded-xl shadow-xl p-1 z-50` containing:
+    1. **Stats & Analytics:** `BarChart3` icon + "Stats" label (triggers `onOpenAnalyticsModal`)
+    2. **Refresh Data:** `RefreshCw` icon + "Refresh List" label (triggers `onRefresh`)
+    3. **Cron API:** `Terminal` icon + "Cron API" label (triggers `onOpenCronModal`)
 
 ---
 
 ## 3. Interactive States & Accessibility
 
-- **Active Scale:** Every interactive button includes `active:scale-[0.98]` and `transition-colors duration-200`.
-- **Focus Rings:** All buttons include `focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/50`.
-- **Disabled State:** Refresh button includes `disabled:opacity-50 disabled:cursor-not-allowed`.
+- **Dropdown Menu:** Uses React state (`isMenuOpen`) with outside click handler or toggle button click.
+- **Active Scale:** All buttons include `active:scale-[0.98]` and `transition-colors duration-200`.
+- **Focus Rings:** All interactive controls include `focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/50`.
