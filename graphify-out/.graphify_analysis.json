@@ -1,0 +1,448 @@
+{
+  "communities": {
+    "0": [
+      "autoprefixer",
+      "cheerio",
+      "class_variance_authority",
+      "clsx",
+      "drizzle_orm",
+      "google_genai",
+      "hookform_resolvers",
+      "hooks_use_mobile",
+      "hooks_use_mobile_useismobile",
+      "lucide_react",
+      "motion",
+      "neondatabase_serverless",
+      "next",
+      "next_themes",
+      "package_dependencies",
+      "package_dependencies_autoprefixer",
+      "package_dependencies_cheerio",
+      "package_dependencies_class_variance_authority",
+      "package_dependencies_clsx",
+      "package_dependencies_drizzle_orm",
+      "package_dependencies_google_genai",
+      "package_dependencies_hookform_resolvers",
+      "package_dependencies_lucide_react",
+      "package_dependencies_motion",
+      "package_dependencies_neondatabase_serverless",
+      "package_dependencies_next",
+      "package_dependencies_next_themes",
+      "package_dependencies_postcss",
+      "package_dependencies_react",
+      "package_dependencies_react_dom",
+      "package_dependencies_sonner",
+      "package_dependencies_tailwind_merge",
+      "package_dependencies_zod",
+      "postcss",
+      "react",
+      "react_dom",
+      "sonner",
+      "tailwind_merge",
+      "zod"
+    ],
+    "1": [
+      "drizzle_kit",
+      "eslint",
+      "eslint_config_next",
+      "firebase_tools",
+      "package_devdependencies",
+      "package_devdependencies_drizzle_kit",
+      "package_devdependencies_eslint",
+      "package_devdependencies_eslint_config_next",
+      "package_devdependencies_firebase_tools",
+      "package_devdependencies_tailwindcss",
+      "package_devdependencies_tailwindcss_postcss",
+      "package_devdependencies_tailwindcss_typography",
+      "package_devdependencies_tw_animate_css",
+      "package_devdependencies_types_cheerio",
+      "package_devdependencies_types_node",
+      "package_devdependencies_types_react",
+      "package_devdependencies_types_react_dom",
+      "package_devdependencies_typescript",
+      "package_devdependencies_vitest",
+      "tailwindcss",
+      "tailwindcss_postcss",
+      "tailwindcss_typography",
+      "tw_animate_css",
+      "types_cheerio",
+      "types_node",
+      "types_react",
+      "types_react_dom",
+      "typescript",
+      "vitest"
+    ],
+    "2": [
+      "ref_dom",
+      "ref_dom_iterable",
+      "ref_esnext",
+      "ref_next_env_d_ts",
+      "ref_next_types_ts",
+      "ref_node_modules",
+      "ref_ts",
+      "ref_tsx",
+      "tsconfig",
+      "tsconfig_compileroptions",
+      "tsconfig_compileroptions_allowjs",
+      "tsconfig_compileroptions_esmoduleinterop",
+      "tsconfig_compileroptions_incremental",
+      "tsconfig_compileroptions_isolatedmodules",
+      "tsconfig_compileroptions_jsx",
+      "tsconfig_compileroptions_lib",
+      "tsconfig_compileroptions_module",
+      "tsconfig_compileroptions_moduleresolution",
+      "tsconfig_compileroptions_noemit",
+      "tsconfig_compileroptions_paths",
+      "tsconfig_compileroptions_plugins",
+      "tsconfig_compileroptions_resolvejsonmodule",
+      "tsconfig_compileroptions_skiplibcheck",
+      "tsconfig_compileroptions_strict",
+      "tsconfig_compileroptions_target",
+      "tsconfig_exclude",
+      "tsconfig_include"
+    ],
+    "3": [
+      "components_analytics_dialog",
+      "components_analytics_dialog_analyticsdialog",
+      "components_analytics_dialog_analyticsdialogprops",
+      "components_competition_card",
+      "components_competition_card_competitioncard",
+      "components_competition_detail_dialog",
+      "components_competition_detail_dialog_competitiondetaildialog",
+      "lib_competition_utils",
+      "lib_competition_utils_categorytheme",
+      "lib_competition_utils_competitioncategory",
+      "lib_competition_utils_competitionstatus",
+      "lib_competition_utils_downloadicsfile",
+      "lib_competition_utils_formatdatestring",
+      "lib_competition_utils_getcategorytheme",
+      "lib_competition_utils_getcompetitionstatus",
+      "lib_competition_utils_getgooglecalendarurl",
+      "lib_notifications",
+      "lib_notifications_alertpayload",
+      "lib_notifications_formattelegrammarkdownalert",
+      "lib_notifications_generateclosingalertpayload",
+      "tests_competition_utils_test",
+      "tests_notifications_test"
+    ],
+    "4": [
+      "app_actions_competitions_fetchcompetitions",
+      "app_actions_competitions_seeddefaultsaction",
+      "app_page",
+      "app_page_homepage",
+      "components_category_filters",
+      "components_category_filters_categories",
+      "components_category_filters_categoryfilters",
+      "components_category_filters_categoryfiltersprops",
+      "components_category_filters_categoryoption",
+      "components_cron_info_dialog",
+      "components_cron_info_dialog_croninfodialog",
+      "components_cron_info_dialog_croninfodialogprops",
+      "components_navbar",
+      "components_navbar_navbar",
+      "components_navbar_navbarprops",
+      "components_scrape_dialog",
+      "components_scrape_dialog_sample_presets",
+      "components_scrape_dialog_scrapedialog",
+      "components_scrape_dialog_scrapedialogprops",
+      "lib_competition_utils_exportcompetitionscsv",
+      "lib_competition_utils_exportcompetitionsjson"
+    ],
+    "5": [
+      "app_actions_competitions",
+      "app_actions_competitions_deletecompetitionaction",
+      "app_actions_competitions_rescrapecompetitionaction",
+      "app_actions_competitions_scrapeandstorecompetition",
+      "app_api_cron_scrape_route",
+      "app_api_cron_scrape_route_get",
+      "app_api_cron_scrape_route_handlecronexecution",
+      "app_api_cron_scrape_route_post",
+      "db_index",
+      "db_index_isdbconnected",
+      "db_schema",
+      "db_schema_competitions",
+      "db_schema_newcompetition",
+      "lib_competitions_store",
+      "lib_competitions_store_deletecompetitionbyid",
+      "lib_competitions_store_getallcompetitions",
+      "lib_competitions_store_initial_seed_competitions",
+      "lib_competitions_store_inmemorycompetitions",
+      "lib_competitions_store_seeddefaults",
+      "lib_competitions_store_upsertcompetition"
+    ],
+    "6": [
+      "app_api_gemini_recommend_route",
+      "app_api_gemini_recommend_route_post",
+      "app_api_gemini_recommend_route_recommendationresult",
+      "components_competition_card_competitioncardprops",
+      "components_competition_detail_dialog_competitiondetaildialogprops",
+      "components_recommendation_dialog",
+      "components_recommendation_dialog_recommendationdialog",
+      "components_recommendation_dialog_recommendationdialogprops",
+      "components_recommendation_dialog_skill_presets",
+      "db_schema_competition",
+      "lib_vector_search",
+      "lib_vector_search_calculatesemanticrelevance",
+      "lib_vector_search_filterbysemanticquery",
+      "lib_vector_search_rankedcompetition",
+      "lib_vector_search_semanticrelevance",
+      "tests_gemini_recommend_api_test",
+      "tests_vector_search_test"
+    ],
+    "7": [
+      "package",
+      "package_name",
+      "package_packagemanager",
+      "package_private",
+      "package_scripts",
+      "package_scripts_build",
+      "package_scripts_clean",
+      "package_scripts_db_generate",
+      "package_scripts_db_push",
+      "package_scripts_dev",
+      "package_scripts_lint",
+      "package_scripts_lint_design",
+      "package_scripts_start",
+      "package_scripts_test",
+      "package_version"
+    ],
+    "8": [
+      "app_layout",
+      "app_layout_geistmono",
+      "app_layout_geistsans",
+      "app_layout_metadata",
+      "app_layout_rootlayout",
+      "components_theme_provider",
+      "components_theme_provider_themeprovider",
+      "eslintrc",
+      "eslintrc_extends",
+      "next_config",
+      "next_config_nextconfig",
+      "ref_next"
+    ],
+    "9": [
+      "scripts_check_design",
+      "scripts_check_design_main",
+      "scripts_check_design_palette",
+      "scripts_check_design_prop",
+      "scripts_check_design_roots",
+      "scripts_check_design_rules",
+      "scripts_check_design_scanfile",
+      "scripts_check_design_v",
+      "scripts_check_design_walk",
+      "tests_check_design_test",
+      "tests_check_design_test_fixture"
+    ],
+    "10": [
+      "lib_gemini_extractor",
+      "lib_gemini_extractor_extractcompetitionfromhtml",
+      "lib_gemini_extractor_extractedcompetitiondata",
+      "lib_gemini_extractor_getgeminiclient",
+      "lib_scraper",
+      "lib_scraper_scrapewebpage"
+    ],
+    "11": [
+      "lib_user_tracker",
+      "lib_user_tracker_trackerstatus",
+      "lib_user_tracker_updatecompetitionuserstatus",
+      "lib_user_tracker_usertrackeditem",
+      "tests_user_tracker_test"
+    ],
+    "12": [
+      "eslint_config",
+      "eslint_config_dirname",
+      "eslint_config_filename"
+    ],
+    "13": [
+      "app_not_found",
+      "app_not_found_notfound"
+    ],
+    "14": [
+      "lib_utils",
+      "lib_utils_cn"
+    ],
+    "15": [
+      "next_env_d",
+      "next_env_d_rationale_5"
+    ],
+    "16": [
+      "postcss_config",
+      "postcss_config_config"
+    ],
+    "17": [
+      "scripts_fixtures_clean",
+      "scripts_fixtures_clean_clean"
+    ],
+    "18": [
+      "scripts_fixtures_dirty",
+      "scripts_fixtures_dirty_dirty"
+    ],
+    "19": [
+      "vercel",
+      "vercel_crons"
+    ],
+    "20": [
+      "D:\\Project\\Web Project\\Enuma\\ItCompeteHub\\IT-Compete-Hub\\docs\\superpowers\\README.md"
+    ],
+    "21": [
+      "D:\\Project\\Web Project\\Enuma\\ItCompeteHub\\IT-Compete-Hub\\docs\\superpowers\\api\\scraper-gemini-endpoints.md"
+    ],
+    "22": [
+      "D:\\Project\\Web Project\\Enuma\\ItCompeteHub\\IT-Compete-Hub\\docs\\superpowers\\architecture\\system-overview.md"
+    ],
+    "23": [
+      "D:\\Project\\Web Project\\Enuma\\ItCompeteHub\\IT-Compete-Hub\\docs\\superpowers\\database\\schema-spec.md"
+    ],
+    "24": [
+      "D:\\Project\\Web Project\\Enuma\\ItCompeteHub\\IT-Compete-Hub\\docs\\superpowers\\plans\\2026-07-30-it-compete-hub-implementation-plan.md"
+    ],
+    "25": [
+      "D:\\Project\\Web Project\\Enuma\\ItCompeteHub\\IT-Compete-Hub\\docs\\superpowers\\specs\\2026-07-30-it-compete-hub-design.md"
+    ],
+    "26": [
+      "drizzle_config"
+    ]
+  },
+  "cohesion": {
+    "0": 0.05128205128205128,
+    "1": 0.06896551724137931,
+    "2": 0.07407407407407407,
+    "3": 0.2077922077922078,
+    "4": 0.13333333333333333,
+    "5": 0.2,
+    "6": 0.19117647058823528,
+    "7": 0.13333333333333333,
+    "8": 0.18181818181818182,
+    "9": 0.2545454545454545,
+    "10": 0.6,
+    "11": 0.7,
+    "12": 0.6666666666666666,
+    "13": 1.0,
+    "14": 1.0,
+    "15": 1.0,
+    "16": 1.0,
+    "17": 1.0,
+    "18": 1.0,
+    "19": 1.0,
+    "20": 1.0,
+    "21": 1.0,
+    "22": 1.0,
+    "23": 1.0,
+    "24": 1.0,
+    "25": 1.0,
+    "26": 1.0
+  },
+  "gods": [
+    {
+      "id": "db_schema_competition",
+      "label": "Competition",
+      "degree": 22
+    },
+    {
+      "id": "tsconfig_compileroptions",
+      "label": "compilerOptions",
+      "degree": 16
+    },
+    {
+      "id": "lib_competition_utils_getcompetitionstatus",
+      "label": "getCompetitionStatus()",
+      "degree": 13
+    },
+    {
+      "id": "package_scripts",
+      "label": "scripts",
+      "degree": 10
+    },
+    {
+      "id": "app_page_homepage",
+      "label": "HomePage()",
+      "degree": 9
+    },
+    {
+      "id": "app_actions_competitions_scrapeandstorecompetition",
+      "label": "scrapeAndStoreCompetition()",
+      "degree": 8
+    },
+    {
+      "id": "components_competition_detail_dialog_competitiondetaildialog",
+      "label": "CompetitionDetailDialog()",
+      "degree": 7
+    },
+    {
+      "id": "lib_competition_utils_getcategorytheme",
+      "label": "getCategoryTheme()",
+      "degree": 6
+    },
+    {
+      "id": "lib_competition_utils_formatdatestring",
+      "label": "formatDateString()",
+      "degree": 6
+    },
+    {
+      "id": "lib_competitions_store_getallcompetitions",
+      "label": "getAllCompetitions()",
+      "degree": 6
+    }
+  ],
+  "surprises": [
+    {
+      "source": "AnalyticsDialogProps",
+      "target": "Competition",
+      "source_files": [
+        "components/analytics-dialog.tsx",
+        "db/schema.ts"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "connects across different repos/directories; bridges separate communities; peripheral node `AnalyticsDialogProps` unexpectedly reaches hub `Competition`"
+    },
+    {
+      "source": "AlertPayload",
+      "target": "Competition",
+      "source_files": [
+        "lib/notifications.ts",
+        "db/schema.ts"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "connects across different repos/directories; bridges separate communities; peripheral node `AlertPayload` unexpectedly reaches hub `Competition`"
+    },
+    {
+      "source": "fetchCompetitions()",
+      "target": "getAllCompetitions()",
+      "source_files": [
+        "app/actions/competitions.ts",
+        "lib/competitions-store.ts"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "connects across different repos/directories; bridges separate communities"
+    },
+    {
+      "source": "scrapeAndStoreCompetition()",
+      "target": "scrapeWebPage()",
+      "source_files": [
+        "app/actions/competitions.ts",
+        "lib/scraper.ts"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "connects across different repos/directories; bridges separate communities"
+    },
+    {
+      "source": "seedDefaultsAction()",
+      "target": "seedDefaults()",
+      "source_files": [
+        "app/actions/competitions.ts",
+        "lib/competitions-store.ts"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "connects across different repos/directories; bridges separate communities"
+    }
+  ],
+  "tokens": {
+    "input": 0,
+    "output": 0
+  }
+}

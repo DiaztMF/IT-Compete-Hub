@@ -4,13 +4,67 @@
   "graph": {},
   "nodes": [
     {
+      "label": "README.md",
+      "type": "doc",
+      "source_location": "D:\\Project\\Web Project\\Enuma\\ItCompeteHub\\IT-Compete-Hub\\docs\\superpowers\\README.md",
+      "file_type": "concept",
+      "community": 20,
+      "norm_label": "readme.md",
+      "id": "D:\\Project\\Web Project\\Enuma\\ItCompeteHub\\IT-Compete-Hub\\docs\\superpowers\\README.md"
+    },
+    {
+      "label": "scraper-gemini-endpoints.md",
+      "type": "doc",
+      "source_location": "D:\\Project\\Web Project\\Enuma\\ItCompeteHub\\IT-Compete-Hub\\docs\\superpowers\\api\\scraper-gemini-endpoints.md",
+      "file_type": "concept",
+      "community": 21,
+      "norm_label": "scraper-gemini-endpoints.md",
+      "id": "D:\\Project\\Web Project\\Enuma\\ItCompeteHub\\IT-Compete-Hub\\docs\\superpowers\\api\\scraper-gemini-endpoints.md"
+    },
+    {
+      "label": "system-overview.md",
+      "type": "doc",
+      "source_location": "D:\\Project\\Web Project\\Enuma\\ItCompeteHub\\IT-Compete-Hub\\docs\\superpowers\\architecture\\system-overview.md",
+      "file_type": "concept",
+      "community": 22,
+      "norm_label": "system-overview.md",
+      "id": "D:\\Project\\Web Project\\Enuma\\ItCompeteHub\\IT-Compete-Hub\\docs\\superpowers\\architecture\\system-overview.md"
+    },
+    {
+      "label": "schema-spec.md",
+      "type": "doc",
+      "source_location": "D:\\Project\\Web Project\\Enuma\\ItCompeteHub\\IT-Compete-Hub\\docs\\superpowers\\database\\schema-spec.md",
+      "file_type": "concept",
+      "community": 23,
+      "norm_label": "schema-spec.md",
+      "id": "D:\\Project\\Web Project\\Enuma\\ItCompeteHub\\IT-Compete-Hub\\docs\\superpowers\\database\\schema-spec.md"
+    },
+    {
+      "label": "2026-07-30-it-compete-hub-implementation-plan.md",
+      "type": "doc",
+      "source_location": "D:\\Project\\Web Project\\Enuma\\ItCompeteHub\\IT-Compete-Hub\\docs\\superpowers\\plans\\2026-07-30-it-compete-hub-implementation-plan.md",
+      "file_type": "concept",
+      "community": 24,
+      "norm_label": "2026-07-30-it-compete-hub-implementation-plan.md",
+      "id": "D:\\Project\\Web Project\\Enuma\\ItCompeteHub\\IT-Compete-Hub\\docs\\superpowers\\plans\\2026-07-30-it-compete-hub-implementation-plan.md"
+    },
+    {
+      "label": "2026-07-30-it-compete-hub-design.md",
+      "type": "doc",
+      "source_location": "D:\\Project\\Web Project\\Enuma\\ItCompeteHub\\IT-Compete-Hub\\docs\\superpowers\\specs\\2026-07-30-it-compete-hub-design.md",
+      "file_type": "concept",
+      "community": 25,
+      "norm_label": "2026-07-30-it-compete-hub-design.md",
+      "id": "D:\\Project\\Web Project\\Enuma\\ItCompeteHub\\IT-Compete-Hub\\docs\\superpowers\\specs\\2026-07-30-it-compete-hub-design.md"
+    },
+    {
       "label": ".eslintrc.json",
       "file_type": "code",
       "source_file": ".eslintrc.json",
       "source_location": "L1",
       "_origin": "ast",
       "id": "eslintrc",
-      "community": 6,
+      "community": 8,
       "norm_label": ".eslintrc.json"
     },
     {
@@ -20,7 +74,7 @@
       "source_location": "L2",
       "_origin": "ast",
       "id": "eslintrc_extends",
-      "community": 6,
+      "community": 8,
       "norm_label": "extends"
     },
     {
@@ -30,8 +84,78 @@
       "source_location": "L2",
       "_origin": "ast",
       "id": "ref_next",
-      "community": 6,
+      "community": 8,
       "norm_label": "next"
+    },
+    {
+      "label": "check-design.test.ts",
+      "file_type": "code",
+      "source_file": "__tests__/check-design.test.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "tests_check_design_test",
+      "community": 9,
+      "norm_label": "check-design.test.ts"
+    },
+    {
+      "label": "fixture()",
+      "file_type": "code",
+      "source_file": "__tests__/check-design.test.ts",
+      "source_location": "L6",
+      "_origin": "ast",
+      "id": "tests_check_design_test_fixture",
+      "community": 9,
+      "norm_label": "fixture()"
+    },
+    {
+      "label": "competition-utils.test.ts",
+      "file_type": "code",
+      "source_file": "__tests__/competition-utils.test.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "tests_competition_utils_test",
+      "community": 3,
+      "norm_label": "competition-utils.test.ts"
+    },
+    {
+      "label": "gemini-recommend-api.test.ts",
+      "file_type": "code",
+      "source_file": "__tests__/gemini-recommend-api.test.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "tests_gemini_recommend_api_test",
+      "community": 6,
+      "norm_label": "gemini-recommend-api.test.ts"
+    },
+    {
+      "label": "notifications.test.ts",
+      "file_type": "code",
+      "source_file": "__tests__/notifications.test.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "tests_notifications_test",
+      "community": 3,
+      "norm_label": "notifications.test.ts"
+    },
+    {
+      "label": "user-tracker.test.ts",
+      "file_type": "code",
+      "source_file": "__tests__/user-tracker.test.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "tests_user_tracker_test",
+      "community": 11,
+      "norm_label": "user-tracker.test.ts"
+    },
+    {
+      "label": "vector-search.test.ts",
+      "file_type": "code",
+      "source_file": "__tests__/vector-search.test.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "tests_vector_search_test",
+      "community": 6,
+      "norm_label": "vector-search.test.ts"
     },
     {
       "label": "competitions.ts",
@@ -40,7 +164,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_actions_competitions",
-      "community": 1,
+      "community": 5,
       "norm_label": "competitions.ts"
     },
     {
@@ -50,7 +174,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "app_actions_competitions_fetchcompetitions",
-      "community": 1,
+      "community": 4,
       "norm_label": "fetchcompetitions()"
     },
     {
@@ -60,7 +184,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "app_actions_competitions_scrapeandstorecompetition",
-      "community": 1,
+      "community": 5,
       "norm_label": "scrapeandstorecompetition()"
     },
     {
@@ -70,7 +194,7 @@
       "source_location": "L68",
       "_origin": "ast",
       "id": "app_actions_competitions_deletecompetitionaction",
-      "community": 1,
+      "community": 5,
       "norm_label": "deletecompetitionaction()"
     },
     {
@@ -80,7 +204,7 @@
       "source_location": "L78",
       "_origin": "ast",
       "id": "app_actions_competitions_rescrapecompetitionaction",
-      "community": 1,
+      "community": 5,
       "norm_label": "rescrapecompetitionaction()"
     },
     {
@@ -90,18 +214,18 @@
       "source_location": "L86",
       "_origin": "ast",
       "id": "app_actions_competitions_seeddefaultsaction",
-      "community": 1,
+      "community": 4,
       "norm_label": "seeddefaultsaction()"
     },
     {
-      "label": "route.ts",
+      "label": "scrape/route.ts",
       "file_type": "code",
       "source_file": "app/api/cron/scrape/route.ts",
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_api_cron_scrape_route",
-      "community": 1,
-      "norm_label": "route.ts"
+      "community": 5,
+      "norm_label": "scrape/route.ts"
     },
     {
       "label": "GET()",
@@ -110,7 +234,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "app_api_cron_scrape_route_get",
-      "community": 1,
+      "community": 5,
       "norm_label": "get()"
     },
     {
@@ -120,7 +244,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "app_api_cron_scrape_route_post",
-      "community": 1,
+      "community": 5,
       "norm_label": "post()"
     },
     {
@@ -130,8 +254,38 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "app_api_cron_scrape_route_handlecronexecution",
-      "community": 1,
+      "community": 5,
       "norm_label": "handlecronexecution()"
+    },
+    {
+      "label": "recommend/route.ts",
+      "file_type": "code",
+      "source_file": "app/api/gemini/recommend/route.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "app_api_gemini_recommend_route",
+      "community": 6,
+      "norm_label": "recommend/route.ts"
+    },
+    {
+      "label": "RecommendationResult",
+      "file_type": "code",
+      "source_file": "app/api/gemini/recommend/route.ts",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "app_api_gemini_recommend_route_recommendationresult",
+      "community": 6,
+      "norm_label": "recommendationresult"
+    },
+    {
+      "label": "POST()",
+      "file_type": "code",
+      "source_file": "app/api/gemini/recommend/route.ts",
+      "source_location": "L13",
+      "_origin": "ast",
+      "id": "app_api_gemini_recommend_route_post",
+      "community": 6,
+      "norm_label": "post()"
     },
     {
       "label": "layout.tsx",
@@ -140,27 +294,47 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_layout",
-      "community": 6,
+      "community": 8,
       "norm_label": "layout.tsx"
+    },
+    {
+      "label": "geistSans",
+      "file_type": "code",
+      "source_file": "app/layout.tsx",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "app_layout_geistsans",
+      "community": 8,
+      "norm_label": "geistsans"
+    },
+    {
+      "label": "geistMono",
+      "file_type": "code",
+      "source_file": "app/layout.tsx",
+      "source_location": "L13",
+      "_origin": "ast",
+      "id": "app_layout_geistmono",
+      "community": 8,
+      "norm_label": "geistmono"
     },
     {
       "label": "metadata",
       "file_type": "code",
       "source_file": "app/layout.tsx",
-      "source_location": "L5",
+      "source_location": "L19",
       "_origin": "ast",
       "id": "app_layout_metadata",
-      "community": 6,
+      "community": 8,
       "norm_label": "metadata"
     },
     {
       "label": "RootLayout()",
       "file_type": "code",
       "source_file": "app/layout.tsx",
-      "source_location": "L10",
+      "source_location": "L24",
       "_origin": "ast",
       "id": "app_layout_rootlayout",
-      "community": 6,
+      "community": 8,
       "norm_label": "rootlayout()"
     },
     {
@@ -170,7 +344,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_not_found",
-      "community": 12,
+      "community": 13,
       "norm_label": "not-found.tsx"
     },
     {
@@ -180,7 +354,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "app_not_found_notfound",
-      "community": 12,
+      "community": 13,
       "norm_label": "notfound()"
     },
     {
@@ -190,17 +364,17 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_page",
-      "community": 1,
+      "community": 4,
       "norm_label": "page.tsx"
     },
     {
       "label": "HomePage()",
       "file_type": "code",
       "source_file": "app/page.tsx",
-      "source_location": "L42",
+      "source_location": "L37",
       "_origin": "ast",
       "id": "app_page_homepage",
-      "community": 1,
+      "community": 4,
       "norm_label": "homepage()"
     },
     {
@@ -217,7 +391,7 @@
       "label": "AnalyticsDialogProps",
       "file_type": "code",
       "source_file": "components/analytics-dialog.tsx",
-      "source_location": "L18",
+      "source_location": "L16",
       "_origin": "ast",
       "id": "components_analytics_dialog_analyticsdialogprops",
       "community": 3,
@@ -227,7 +401,7 @@
       "label": "AnalyticsDialog()",
       "file_type": "code",
       "source_file": "components/analytics-dialog.tsx",
-      "source_location": "L24",
+      "source_location": "L22",
       "_origin": "ast",
       "id": "components_analytics_dialog_analyticsdialog",
       "community": 3,
@@ -240,7 +414,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "components_category_filters",
-      "community": 9,
+      "community": 4,
       "norm_label": "category-filters.tsx"
     },
     {
@@ -250,7 +424,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "components_category_filters_categories",
-      "community": 9,
+      "community": 4,
       "norm_label": "categories"
     },
     {
@@ -260,7 +434,7 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "components_category_filters_categoryoption",
-      "community": 9,
+      "community": 4,
       "norm_label": "categoryoption"
     },
     {
@@ -270,7 +444,7 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "components_category_filters_categoryfiltersprops",
-      "community": 9,
+      "community": 4,
       "norm_label": "categoryfiltersprops"
     },
     {
@@ -280,7 +454,7 @@
       "source_location": "L37",
       "_origin": "ast",
       "id": "components_category_filters_categoryfilters",
-      "community": 9,
+      "community": 4,
       "norm_label": "categoryfilters()"
     },
     {
@@ -300,7 +474,7 @@
       "source_location": "L25",
       "_origin": "ast",
       "id": "components_competition_card_competitioncardprops",
-      "community": 3,
+      "community": 6,
       "norm_label": "competitioncardprops"
     },
     {
@@ -330,7 +504,7 @@
       "source_location": "L28",
       "_origin": "ast",
       "id": "components_competition_detail_dialog_competitiondetaildialogprops",
-      "community": 3,
+      "community": 6,
       "norm_label": "competitiondetaildialogprops"
     },
     {
@@ -350,27 +524,27 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "components_cron_info_dialog",
-      "community": 1,
+      "community": 4,
       "norm_label": "cron-info-dialog.tsx"
     },
     {
       "label": "CronInfoDialogProps",
       "file_type": "code",
       "source_file": "components/cron-info-dialog.tsx",
-      "source_location": "L16",
+      "source_location": "L14",
       "_origin": "ast",
       "id": "components_cron_info_dialog_croninfodialogprops",
-      "community": 1,
+      "community": 4,
       "norm_label": "croninfodialogprops"
     },
     {
       "label": "CronInfoDialog()",
       "file_type": "code",
       "source_file": "components/cron-info-dialog.tsx",
-      "source_location": "L22",
+      "source_location": "L20",
       "_origin": "ast",
       "id": "components_cron_info_dialog_croninfodialog",
-      "community": 1,
+      "community": 4,
       "norm_label": "croninfodialog()"
     },
     {
@@ -380,17 +554,17 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "components_navbar",
-      "community": 1,
+      "community": 4,
       "norm_label": "navbar.tsx"
     },
     {
       "label": "NavbarProps",
       "file_type": "code",
       "source_file": "components/navbar.tsx",
-      "source_location": "L17",
+      "source_location": "L18",
       "_origin": "ast",
       "id": "components_navbar_navbarprops",
-      "community": 1,
+      "community": 4,
       "norm_label": "navbarprops"
     },
     {
@@ -400,8 +574,48 @@
       "source_location": "L31",
       "_origin": "ast",
       "id": "components_navbar_navbar",
-      "community": 1,
+      "community": 4,
       "norm_label": "navbar()"
+    },
+    {
+      "label": "recommendation-dialog.tsx",
+      "file_type": "code",
+      "source_file": "components/recommendation-dialog.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "components_recommendation_dialog",
+      "community": 6,
+      "norm_label": "recommendation-dialog.tsx"
+    },
+    {
+      "label": "RecommendationDialogProps",
+      "file_type": "code",
+      "source_file": "components/recommendation-dialog.tsx",
+      "source_location": "L18",
+      "_origin": "ast",
+      "id": "components_recommendation_dialog_recommendationdialogprops",
+      "community": 6,
+      "norm_label": "recommendationdialogprops"
+    },
+    {
+      "label": "SKILL_PRESETS",
+      "file_type": "code",
+      "source_file": "components/recommendation-dialog.tsx",
+      "source_location": "L25",
+      "_origin": "ast",
+      "id": "components_recommendation_dialog_skill_presets",
+      "community": 6,
+      "norm_label": "skill_presets"
+    },
+    {
+      "label": "RecommendationDialog()",
+      "file_type": "code",
+      "source_file": "components/recommendation-dialog.tsx",
+      "source_location": "L34",
+      "_origin": "ast",
+      "id": "components_recommendation_dialog_recommendationdialog",
+      "community": 6,
+      "norm_label": "recommendationdialog()"
     },
     {
       "label": "scrape-dialog.tsx",
@@ -410,38 +624,58 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "components_scrape_dialog",
-      "community": 10,
+      "community": 4,
       "norm_label": "scrape-dialog.tsx"
     },
     {
       "label": "ScrapeDialogProps",
       "file_type": "code",
       "source_file": "components/scrape-dialog.tsx",
-      "source_location": "L20",
+      "source_location": "L14",
       "_origin": "ast",
       "id": "components_scrape_dialog_scrapedialogprops",
-      "community": 10,
+      "community": 4,
       "norm_label": "scrapedialogprops"
     },
     {
       "label": "SAMPLE_PRESETS",
       "file_type": "code",
       "source_file": "components/scrape-dialog.tsx",
-      "source_location": "L26",
+      "source_location": "L20",
       "_origin": "ast",
       "id": "components_scrape_dialog_sample_presets",
-      "community": 10,
+      "community": 4,
       "norm_label": "sample_presets"
     },
     {
       "label": "ScrapeDialog()",
       "file_type": "code",
       "source_file": "components/scrape-dialog.tsx",
-      "source_location": "L59",
+      "source_location": "L53",
       "_origin": "ast",
       "id": "components_scrape_dialog_scrapedialog",
-      "community": 10,
+      "community": 4,
       "norm_label": "scrapedialog()"
+    },
+    {
+      "label": "theme-provider.tsx",
+      "file_type": "code",
+      "source_file": "components/theme-provider.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "components_theme_provider",
+      "community": 8,
+      "norm_label": "theme-provider.tsx"
+    },
+    {
+      "label": "ThemeProvider()",
+      "file_type": "code",
+      "source_file": "components/theme-provider.tsx",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "components_theme_provider_themeprovider",
+      "community": 8,
+      "norm_label": "themeprovider()"
     },
     {
       "label": "index.ts",
@@ -450,7 +684,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "db_index",
-      "community": 1,
+      "community": 5,
       "norm_label": "index.ts"
     },
     {
@@ -460,7 +694,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "db_index_isdbconnected",
-      "community": 1,
+      "community": 5,
       "norm_label": "isdbconnected"
     },
     {
@@ -470,7 +704,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "db_schema",
-      "community": 1,
+      "community": 5,
       "norm_label": "schema.ts"
     },
     {
@@ -480,7 +714,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "db_schema_competitions",
-      "community": 1,
+      "community": 5,
       "norm_label": "competitions"
     },
     {
@@ -490,7 +724,7 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "db_schema_competition",
-      "community": 3,
+      "community": 6,
       "norm_label": "competition"
     },
     {
@@ -500,7 +734,7 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "db_schema_newcompetition",
-      "community": 1,
+      "community": 5,
       "norm_label": "newcompetition"
     },
     {
@@ -510,7 +744,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "drizzle_config",
-      "community": 23,
+      "community": 26,
       "norm_label": "drizzle.config.ts"
     },
     {
@@ -520,7 +754,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "eslint_config",
-      "community": 11,
+      "community": 12,
       "norm_label": "eslint.config.mjs"
     },
     {
@@ -530,7 +764,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "eslint_config_filename",
-      "community": 11,
+      "community": 12,
       "norm_label": "__filename"
     },
     {
@@ -540,7 +774,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "eslint_config_dirname",
-      "community": 11,
+      "community": 12,
       "norm_label": "__dirname"
     },
     {
@@ -607,7 +841,7 @@
       "label": "getCategoryTheme()",
       "file_type": "code",
       "source_file": "lib/competition-utils.ts",
-      "source_location": "L23",
+      "source_location": "L36",
       "_origin": "ast",
       "id": "lib_competition_utils_getcategorytheme",
       "community": 3,
@@ -617,7 +851,7 @@
       "label": "getCompetitionStatus()",
       "file_type": "code",
       "source_file": "lib/competition-utils.ts",
-      "source_location": "L92",
+      "source_location": "L72",
       "_origin": "ast",
       "id": "lib_competition_utils_getcompetitionstatus",
       "community": 3,
@@ -627,7 +861,7 @@
       "label": "formatDateString()",
       "file_type": "code",
       "source_file": "lib/competition-utils.ts",
-      "source_location": "L149",
+      "source_location": "L152",
       "_origin": "ast",
       "id": "lib_competition_utils_formatdatestring",
       "community": 3,
@@ -637,7 +871,7 @@
       "label": "getGoogleCalendarUrl()",
       "file_type": "code",
       "source_file": "lib/competition-utils.ts",
-      "source_location": "L161",
+      "source_location": "L164",
       "_origin": "ast",
       "id": "lib_competition_utils_getgooglecalendarurl",
       "community": 3,
@@ -647,7 +881,7 @@
       "label": "downloadIcsFile()",
       "file_type": "code",
       "source_file": "lib/competition-utils.ts",
-      "source_location": "L189",
+      "source_location": "L192",
       "_origin": "ast",
       "id": "lib_competition_utils_downloadicsfile",
       "community": 3,
@@ -657,20 +891,20 @@
       "label": "exportCompetitionsCsv()",
       "file_type": "code",
       "source_file": "lib/competition-utils.ts",
-      "source_location": "L234",
+      "source_location": "L237",
       "_origin": "ast",
       "id": "lib_competition_utils_exportcompetitionscsv",
-      "community": 1,
+      "community": 4,
       "norm_label": "exportcompetitionscsv()"
     },
     {
       "label": "exportCompetitionsJson()",
       "file_type": "code",
       "source_file": "lib/competition-utils.ts",
-      "source_location": "L282",
+      "source_location": "L285",
       "_origin": "ast",
       "id": "lib_competition_utils_exportcompetitionsjson",
-      "community": 1,
+      "community": 4,
       "norm_label": "exportcompetitionsjson()"
     },
     {
@@ -680,7 +914,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "lib_competitions_store",
-      "community": 1,
+      "community": 5,
       "norm_label": "competitions-store.ts"
     },
     {
@@ -690,7 +924,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "lib_competitions_store_initial_seed_competitions",
-      "community": 1,
+      "community": 5,
       "norm_label": "initial_seed_competitions"
     },
     {
@@ -700,7 +934,7 @@
       "source_location": "L202",
       "_origin": "ast",
       "id": "lib_competitions_store_inmemorycompetitions",
-      "community": 1,
+      "community": 5,
       "norm_label": "inmemorycompetitions"
     },
     {
@@ -710,7 +944,7 @@
       "source_location": "L204",
       "_origin": "ast",
       "id": "lib_competitions_store_getallcompetitions",
-      "community": 1,
+      "community": 5,
       "norm_label": "getallcompetitions()"
     },
     {
@@ -720,7 +954,7 @@
       "source_location": "L254",
       "_origin": "ast",
       "id": "lib_competitions_store_upsertcompetition",
-      "community": 1,
+      "community": 5,
       "norm_label": "upsertcompetition()"
     },
     {
@@ -730,7 +964,7 @@
       "source_location": "L321",
       "_origin": "ast",
       "id": "lib_competitions_store_deletecompetitionbyid",
-      "community": 1,
+      "community": 5,
       "norm_label": "deletecompetitionbyid()"
     },
     {
@@ -740,7 +974,7 @@
       "source_location": "L334",
       "_origin": "ast",
       "id": "lib_competitions_store_seeddefaults",
-      "community": 1,
+      "community": 5,
       "norm_label": "seeddefaults()"
     },
     {
@@ -750,7 +984,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "lib_gemini_extractor",
-      "community": 8,
+      "community": 10,
       "norm_label": "gemini-extractor.ts"
     },
     {
@@ -760,7 +994,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "lib_gemini_extractor_extractedcompetitiondata",
-      "community": 8,
+      "community": 10,
       "norm_label": "extractedcompetitiondata"
     },
     {
@@ -770,7 +1004,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "lib_gemini_extractor_getgeminiclient",
-      "community": 8,
+      "community": 10,
       "norm_label": "getgeminiclient()"
     },
     {
@@ -780,8 +1014,48 @@
       "source_location": "L30",
       "_origin": "ast",
       "id": "lib_gemini_extractor_extractcompetitionfromhtml",
-      "community": 8,
+      "community": 10,
       "norm_label": "extractcompetitionfromhtml()"
+    },
+    {
+      "label": "notifications.ts",
+      "file_type": "code",
+      "source_file": "lib/notifications.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "lib_notifications",
+      "community": 3,
+      "norm_label": "notifications.ts"
+    },
+    {
+      "label": "AlertPayload",
+      "file_type": "code",
+      "source_file": "lib/notifications.ts",
+      "source_location": "L4",
+      "_origin": "ast",
+      "id": "lib_notifications_alertpayload",
+      "community": 3,
+      "norm_label": "alertpayload"
+    },
+    {
+      "label": "generateClosingAlertPayload()",
+      "file_type": "code",
+      "source_file": "lib/notifications.ts",
+      "source_location": "L10",
+      "_origin": "ast",
+      "id": "lib_notifications_generateclosingalertpayload",
+      "community": 3,
+      "norm_label": "generateclosingalertpayload()"
+    },
+    {
+      "label": "formatTelegramMarkdownAlert()",
+      "file_type": "code",
+      "source_file": "lib/notifications.ts",
+      "source_location": "L33",
+      "_origin": "ast",
+      "id": "lib_notifications_formattelegrammarkdownalert",
+      "community": 3,
+      "norm_label": "formattelegrammarkdownalert()"
     },
     {
       "label": "scraper.ts",
@@ -790,7 +1064,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "lib_scraper",
-      "community": 8,
+      "community": 10,
       "norm_label": "scraper.ts"
     },
     {
@@ -800,8 +1074,48 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "lib_scraper_scrapewebpage",
-      "community": 8,
+      "community": 10,
       "norm_label": "scrapewebpage()"
+    },
+    {
+      "label": "user-tracker.ts",
+      "file_type": "code",
+      "source_file": "lib/user-tracker.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "lib_user_tracker",
+      "community": 11,
+      "norm_label": "user-tracker.ts"
+    },
+    {
+      "label": "TrackerStatus",
+      "file_type": "code",
+      "source_file": "lib/user-tracker.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "lib_user_tracker_trackerstatus",
+      "community": 11,
+      "norm_label": "trackerstatus"
+    },
+    {
+      "label": "UserTrackedItem",
+      "file_type": "code",
+      "source_file": "lib/user-tracker.ts",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "lib_user_tracker_usertrackeditem",
+      "community": 11,
+      "norm_label": "usertrackeditem"
+    },
+    {
+      "label": "updateCompetitionUserStatus()",
+      "file_type": "code",
+      "source_file": "lib/user-tracker.ts",
+      "source_location": "L10",
+      "_origin": "ast",
+      "id": "lib_user_tracker_updatecompetitionuserstatus",
+      "community": 11,
+      "norm_label": "updatecompetitionuserstatus()"
     },
     {
       "label": "utils.ts",
@@ -810,7 +1124,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "lib_utils",
-      "community": 13,
+      "community": 14,
       "norm_label": "utils.ts"
     },
     {
@@ -820,8 +1134,58 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "lib_utils_cn",
-      "community": 13,
+      "community": 14,
       "norm_label": "cn()"
+    },
+    {
+      "label": "vector-search.ts",
+      "file_type": "code",
+      "source_file": "lib/vector-search.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "lib_vector_search",
+      "community": 6,
+      "norm_label": "vector-search.ts"
+    },
+    {
+      "label": "SemanticRelevance",
+      "file_type": "code",
+      "source_file": "lib/vector-search.ts",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "lib_vector_search_semanticrelevance",
+      "community": 6,
+      "norm_label": "semanticrelevance"
+    },
+    {
+      "label": "RankedCompetition",
+      "file_type": "code",
+      "source_file": "lib/vector-search.ts",
+      "source_location": "L8",
+      "_origin": "ast",
+      "id": "lib_vector_search_rankedcompetition",
+      "community": 6,
+      "norm_label": "rankedcompetition"
+    },
+    {
+      "label": "calculateSemanticRelevance()",
+      "file_type": "code",
+      "source_file": "lib/vector-search.ts",
+      "source_location": "L13",
+      "_origin": "ast",
+      "id": "lib_vector_search_calculatesemanticrelevance",
+      "community": 6,
+      "norm_label": "calculatesemanticrelevance()"
+    },
+    {
+      "label": "filterBySemanticQuery()",
+      "file_type": "code",
+      "source_file": "lib/vector-search.ts",
+      "source_location": "L56",
+      "_origin": "ast",
+      "id": "lib_vector_search_filterbysemanticquery",
+      "community": 6,
+      "norm_label": "filterbysemanticquery()"
     },
     {
       "label": "next-env.d.ts",
@@ -830,7 +1194,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "next_env_d",
-      "community": 14,
+      "community": 15,
       "norm_label": "next-env.d.ts"
     },
     {
@@ -840,7 +1204,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "next_env_d_rationale_5",
-      "community": 14,
+      "community": 15,
       "norm_label": "note: this file should not be edited"
     },
     {
@@ -850,7 +1214,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "next_config",
-      "community": 6,
+      "community": 8,
       "norm_label": "next.config.ts"
     },
     {
@@ -860,7 +1224,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "next_config_nextconfig",
-      "community": 6,
+      "community": 8,
       "norm_label": "nextconfig"
     },
     {
@@ -870,7 +1234,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "package",
-      "community": 5,
+      "community": 7,
       "norm_label": "package.json"
     },
     {
@@ -880,7 +1244,7 @@
       "source_location": "L2",
       "_origin": "ast",
       "id": "package_name",
-      "community": 5,
+      "community": 7,
       "norm_label": "name"
     },
     {
@@ -890,7 +1254,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "package_version",
-      "community": 5,
+      "community": 7,
       "norm_label": "version"
     },
     {
@@ -900,7 +1264,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "package_private",
-      "community": 5,
+      "community": 7,
       "norm_label": "private"
     },
     {
@@ -910,7 +1274,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "package_scripts",
-      "community": 5,
+      "community": 7,
       "norm_label": "scripts"
     },
     {
@@ -920,7 +1284,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "package_scripts_dev",
-      "community": 5,
+      "community": 7,
       "norm_label": "dev"
     },
     {
@@ -930,7 +1294,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "package_scripts_build",
-      "community": 5,
+      "community": 7,
       "norm_label": "build"
     },
     {
@@ -940,7 +1304,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "package_scripts_start",
-      "community": 5,
+      "community": 7,
       "norm_label": "start"
     },
     {
@@ -950,24 +1314,64 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "package_scripts_lint",
-      "community": 5,
+      "community": 7,
       "norm_label": "lint"
+    },
+    {
+      "label": "lint:design",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L10",
+      "_origin": "ast",
+      "id": "package_scripts_lint_design",
+      "community": 7,
+      "norm_label": "lint:design"
     },
     {
       "label": "clean",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L10",
+      "source_location": "L11",
       "_origin": "ast",
       "id": "package_scripts_clean",
-      "community": 5,
+      "community": 7,
       "norm_label": "clean"
+    },
+    {
+      "label": "test",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L12",
+      "_origin": "ast",
+      "id": "package_scripts_test",
+      "community": 7,
+      "norm_label": "test"
+    },
+    {
+      "label": "db:push",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L13",
+      "_origin": "ast",
+      "id": "package_scripts_db_push",
+      "community": 7,
+      "norm_label": "db:push"
+    },
+    {
+      "label": "db:generate",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L14",
+      "_origin": "ast",
+      "id": "package_scripts_db_generate",
+      "community": 7,
+      "norm_label": "db:generate"
     },
     {
       "label": "dependencies",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L12",
+      "source_location": "L16",
       "_origin": "ast",
       "id": "package_dependencies",
       "community": 0,
@@ -977,7 +1381,7 @@
       "label": "@google/genai",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L13",
+      "source_location": "L17",
       "_origin": "ast",
       "id": "package_dependencies_google_genai",
       "community": 0,
@@ -987,7 +1391,7 @@
       "label": "@google/genai",
       "file_type": "concept",
       "source_file": "package.json",
-      "source_location": "L13",
+      "source_location": "L17",
       "_origin": "ast",
       "id": "google_genai",
       "community": 0,
@@ -997,7 +1401,7 @@
       "label": "@hookform/resolvers",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L14",
+      "source_location": "L18",
       "_origin": "ast",
       "id": "package_dependencies_hookform_resolvers",
       "community": 0,
@@ -1007,7 +1411,7 @@
       "label": "@hookform/resolvers",
       "file_type": "concept",
       "source_file": "package.json",
-      "source_location": "L14",
+      "source_location": "L18",
       "_origin": "ast",
       "id": "hookform_resolvers",
       "community": 0,
@@ -1017,7 +1421,7 @@
       "label": "@neondatabase/serverless",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L15",
+      "source_location": "L19",
       "_origin": "ast",
       "id": "package_dependencies_neondatabase_serverless",
       "community": 0,
@@ -1027,7 +1431,7 @@
       "label": "@neondatabase/serverless",
       "file_type": "concept",
       "source_file": "package.json",
-      "source_location": "L15",
+      "source_location": "L19",
       "_origin": "ast",
       "id": "neondatabase_serverless",
       "community": 0,
@@ -1037,7 +1441,7 @@
       "label": "autoprefixer",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L16",
+      "source_location": "L20",
       "_origin": "ast",
       "id": "package_dependencies_autoprefixer",
       "community": 0,
@@ -1047,7 +1451,7 @@
       "label": "autoprefixer",
       "file_type": "concept",
       "source_file": "package.json",
-      "source_location": "L16",
+      "source_location": "L20",
       "_origin": "ast",
       "id": "autoprefixer",
       "community": 0,
@@ -1057,7 +1461,7 @@
       "label": "cheerio",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L17",
+      "source_location": "L21",
       "_origin": "ast",
       "id": "package_dependencies_cheerio",
       "community": 0,
@@ -1067,7 +1471,7 @@
       "label": "cheerio",
       "file_type": "concept",
       "source_file": "package.json",
-      "source_location": "L17",
+      "source_location": "L21",
       "_origin": "ast",
       "id": "cheerio",
       "community": 0,
@@ -1077,7 +1481,7 @@
       "label": "class-variance-authority",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L18",
+      "source_location": "L22",
       "_origin": "ast",
       "id": "package_dependencies_class_variance_authority",
       "community": 0,
@@ -1087,7 +1491,7 @@
       "label": "class-variance-authority",
       "file_type": "concept",
       "source_file": "package.json",
-      "source_location": "L18",
+      "source_location": "L22",
       "_origin": "ast",
       "id": "class_variance_authority",
       "community": 0,
@@ -1097,7 +1501,7 @@
       "label": "clsx",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L19",
+      "source_location": "L23",
       "_origin": "ast",
       "id": "package_dependencies_clsx",
       "community": 0,
@@ -1107,7 +1511,7 @@
       "label": "clsx",
       "file_type": "concept",
       "source_file": "package.json",
-      "source_location": "L19",
+      "source_location": "L23",
       "_origin": "ast",
       "id": "clsx",
       "community": 0,
@@ -1117,7 +1521,7 @@
       "label": "drizzle-orm",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L20",
+      "source_location": "L24",
       "_origin": "ast",
       "id": "package_dependencies_drizzle_orm",
       "community": 0,
@@ -1127,7 +1531,7 @@
       "label": "drizzle-orm",
       "file_type": "concept",
       "source_file": "package.json",
-      "source_location": "L20",
+      "source_location": "L24",
       "_origin": "ast",
       "id": "drizzle_orm",
       "community": 0,
@@ -1137,7 +1541,7 @@
       "label": "lucide-react",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L21",
+      "source_location": "L25",
       "_origin": "ast",
       "id": "package_dependencies_lucide_react",
       "community": 0,
@@ -1147,7 +1551,7 @@
       "label": "lucide-react",
       "file_type": "concept",
       "source_file": "package.json",
-      "source_location": "L21",
+      "source_location": "L25",
       "_origin": "ast",
       "id": "lucide_react",
       "community": 0,
@@ -1157,7 +1561,7 @@
       "label": "motion",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L22",
+      "source_location": "L26",
       "_origin": "ast",
       "id": "package_dependencies_motion",
       "community": 0,
@@ -1167,7 +1571,7 @@
       "label": "motion",
       "file_type": "concept",
       "source_file": "package.json",
-      "source_location": "L22",
+      "source_location": "L26",
       "_origin": "ast",
       "id": "motion",
       "community": 0,
@@ -1177,7 +1581,7 @@
       "label": "next",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L23",
+      "source_location": "L27",
       "_origin": "ast",
       "id": "package_dependencies_next",
       "community": 0,
@@ -1187,17 +1591,37 @@
       "label": "next",
       "file_type": "concept",
       "source_file": "package.json",
-      "source_location": "L23",
+      "source_location": "L27",
       "_origin": "ast",
       "id": "next",
       "community": 0,
       "norm_label": "next"
     },
     {
+      "label": "next-themes",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L28",
+      "_origin": "ast",
+      "id": "package_dependencies_next_themes",
+      "community": 0,
+      "norm_label": "next-themes"
+    },
+    {
+      "label": "next-themes",
+      "file_type": "concept",
+      "source_file": "package.json",
+      "source_location": "L28",
+      "_origin": "ast",
+      "id": "next_themes",
+      "community": 0,
+      "norm_label": "next-themes"
+    },
+    {
       "label": "postcss",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L24",
+      "source_location": "L29",
       "_origin": "ast",
       "id": "package_dependencies_postcss",
       "community": 0,
@@ -1207,7 +1631,7 @@
       "label": "postcss",
       "file_type": "concept",
       "source_file": "package.json",
-      "source_location": "L24",
+      "source_location": "L29",
       "_origin": "ast",
       "id": "postcss",
       "community": 0,
@@ -1217,7 +1641,7 @@
       "label": "react",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L25",
+      "source_location": "L30",
       "_origin": "ast",
       "id": "package_dependencies_react",
       "community": 0,
@@ -1227,7 +1651,7 @@
       "label": "react",
       "file_type": "concept",
       "source_file": "package.json",
-      "source_location": "L25",
+      "source_location": "L30",
       "_origin": "ast",
       "id": "react",
       "community": 0,
@@ -1237,7 +1661,7 @@
       "label": "react-dom",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L26",
+      "source_location": "L31",
       "_origin": "ast",
       "id": "package_dependencies_react_dom",
       "community": 0,
@@ -1247,7 +1671,7 @@
       "label": "react-dom",
       "file_type": "concept",
       "source_file": "package.json",
-      "source_location": "L26",
+      "source_location": "L31",
       "_origin": "ast",
       "id": "react_dom",
       "community": 0,
@@ -1257,7 +1681,7 @@
       "label": "sonner",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L27",
+      "source_location": "L32",
       "_origin": "ast",
       "id": "package_dependencies_sonner",
       "community": 0,
@@ -1267,7 +1691,7 @@
       "label": "sonner",
       "file_type": "concept",
       "source_file": "package.json",
-      "source_location": "L27",
+      "source_location": "L32",
       "_origin": "ast",
       "id": "sonner",
       "community": 0,
@@ -1277,7 +1701,7 @@
       "label": "tailwind-merge",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L28",
+      "source_location": "L33",
       "_origin": "ast",
       "id": "package_dependencies_tailwind_merge",
       "community": 0,
@@ -1287,7 +1711,7 @@
       "label": "tailwind-merge",
       "file_type": "concept",
       "source_file": "package.json",
-      "source_location": "L28",
+      "source_location": "L33",
       "_origin": "ast",
       "id": "tailwind_merge",
       "community": 0,
@@ -1297,7 +1721,7 @@
       "label": "zod",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L29",
+      "source_location": "L34",
       "_origin": "ast",
       "id": "package_dependencies_zod",
       "community": 0,
@@ -1307,7 +1731,7 @@
       "label": "zod",
       "file_type": "concept",
       "source_file": "package.json",
-      "source_location": "L29",
+      "source_location": "L34",
       "_origin": "ast",
       "id": "zod",
       "community": 0,
@@ -1317,271 +1741,301 @@
       "label": "devDependencies",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L31",
+      "source_location": "L36",
       "_origin": "ast",
       "id": "package_devdependencies",
-      "community": 2,
+      "community": 1,
       "norm_label": "devdependencies"
     },
     {
       "label": "@tailwindcss/postcss",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L32",
+      "source_location": "L37",
       "_origin": "ast",
       "id": "package_devdependencies_tailwindcss_postcss",
-      "community": 2,
+      "community": 1,
       "norm_label": "@tailwindcss/postcss"
     },
     {
       "label": "@tailwindcss/postcss",
       "file_type": "concept",
       "source_file": "package.json",
-      "source_location": "L32",
+      "source_location": "L37",
       "_origin": "ast",
       "id": "tailwindcss_postcss",
-      "community": 2,
+      "community": 1,
       "norm_label": "@tailwindcss/postcss"
     },
     {
       "label": "@tailwindcss/typography",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L33",
+      "source_location": "L38",
       "_origin": "ast",
       "id": "package_devdependencies_tailwindcss_typography",
-      "community": 2,
+      "community": 1,
       "norm_label": "@tailwindcss/typography"
     },
     {
       "label": "@tailwindcss/typography",
       "file_type": "concept",
       "source_file": "package.json",
-      "source_location": "L33",
+      "source_location": "L38",
       "_origin": "ast",
       "id": "tailwindcss_typography",
-      "community": 2,
+      "community": 1,
       "norm_label": "@tailwindcss/typography"
     },
     {
       "label": "@types/cheerio",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L34",
+      "source_location": "L39",
       "_origin": "ast",
       "id": "package_devdependencies_types_cheerio",
-      "community": 2,
+      "community": 1,
       "norm_label": "@types/cheerio"
     },
     {
       "label": "@types/cheerio",
       "file_type": "concept",
       "source_file": "package.json",
-      "source_location": "L34",
+      "source_location": "L39",
       "_origin": "ast",
       "id": "types_cheerio",
-      "community": 2,
+      "community": 1,
       "norm_label": "@types/cheerio"
     },
     {
       "label": "@types/node",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L35",
+      "source_location": "L40",
       "_origin": "ast",
       "id": "package_devdependencies_types_node",
-      "community": 2,
+      "community": 1,
       "norm_label": "@types/node"
     },
     {
       "label": "@types/node",
       "file_type": "concept",
       "source_file": "package.json",
-      "source_location": "L35",
+      "source_location": "L40",
       "_origin": "ast",
       "id": "types_node",
-      "community": 2,
+      "community": 1,
       "norm_label": "@types/node"
     },
     {
       "label": "@types/react",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L36",
+      "source_location": "L41",
       "_origin": "ast",
       "id": "package_devdependencies_types_react",
-      "community": 2,
+      "community": 1,
       "norm_label": "@types/react"
     },
     {
       "label": "@types/react",
       "file_type": "concept",
       "source_file": "package.json",
-      "source_location": "L36",
+      "source_location": "L41",
       "_origin": "ast",
       "id": "types_react",
-      "community": 2,
+      "community": 1,
       "norm_label": "@types/react"
     },
     {
       "label": "@types/react-dom",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L37",
+      "source_location": "L42",
       "_origin": "ast",
       "id": "package_devdependencies_types_react_dom",
-      "community": 2,
+      "community": 1,
       "norm_label": "@types/react-dom"
     },
     {
       "label": "@types/react-dom",
       "file_type": "concept",
       "source_file": "package.json",
-      "source_location": "L37",
+      "source_location": "L42",
       "_origin": "ast",
       "id": "types_react_dom",
-      "community": 2,
+      "community": 1,
       "norm_label": "@types/react-dom"
     },
     {
       "label": "drizzle-kit",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L38",
+      "source_location": "L43",
       "_origin": "ast",
       "id": "package_devdependencies_drizzle_kit",
-      "community": 2,
+      "community": 1,
       "norm_label": "drizzle-kit"
     },
     {
       "label": "drizzle-kit",
       "file_type": "concept",
       "source_file": "package.json",
-      "source_location": "L38",
+      "source_location": "L43",
       "_origin": "ast",
       "id": "drizzle_kit",
-      "community": 2,
+      "community": 1,
       "norm_label": "drizzle-kit"
     },
     {
       "label": "eslint",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L39",
+      "source_location": "L44",
       "_origin": "ast",
       "id": "package_devdependencies_eslint",
-      "community": 2,
+      "community": 1,
       "norm_label": "eslint"
     },
     {
       "label": "eslint",
       "file_type": "concept",
       "source_file": "package.json",
-      "source_location": "L39",
+      "source_location": "L44",
       "_origin": "ast",
       "id": "eslint",
-      "community": 2,
+      "community": 1,
       "norm_label": "eslint"
     },
     {
       "label": "eslint-config-next",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L40",
+      "source_location": "L45",
       "_origin": "ast",
       "id": "package_devdependencies_eslint_config_next",
-      "community": 2,
+      "community": 1,
       "norm_label": "eslint-config-next"
     },
     {
       "label": "eslint-config-next",
       "file_type": "concept",
       "source_file": "package.json",
-      "source_location": "L40",
+      "source_location": "L45",
       "_origin": "ast",
       "id": "eslint_config_next",
-      "community": 2,
+      "community": 1,
       "norm_label": "eslint-config-next"
     },
     {
       "label": "firebase-tools",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L41",
+      "source_location": "L46",
       "_origin": "ast",
       "id": "package_devdependencies_firebase_tools",
-      "community": 2,
+      "community": 1,
       "norm_label": "firebase-tools"
     },
     {
       "label": "firebase-tools",
       "file_type": "concept",
       "source_file": "package.json",
-      "source_location": "L41",
+      "source_location": "L46",
       "_origin": "ast",
       "id": "firebase_tools",
-      "community": 2,
+      "community": 1,
       "norm_label": "firebase-tools"
     },
     {
       "label": "tailwindcss",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L42",
+      "source_location": "L47",
       "_origin": "ast",
       "id": "package_devdependencies_tailwindcss",
-      "community": 2,
+      "community": 1,
       "norm_label": "tailwindcss"
     },
     {
       "label": "tailwindcss",
       "file_type": "concept",
       "source_file": "package.json",
-      "source_location": "L42",
+      "source_location": "L47",
       "_origin": "ast",
       "id": "tailwindcss",
-      "community": 2,
+      "community": 1,
       "norm_label": "tailwindcss"
     },
     {
       "label": "tw-animate-css",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L43",
+      "source_location": "L48",
       "_origin": "ast",
       "id": "package_devdependencies_tw_animate_css",
-      "community": 2,
+      "community": 1,
       "norm_label": "tw-animate-css"
     },
     {
       "label": "tw-animate-css",
       "file_type": "concept",
       "source_file": "package.json",
-      "source_location": "L43",
+      "source_location": "L48",
       "_origin": "ast",
       "id": "tw_animate_css",
-      "community": 2,
+      "community": 1,
       "norm_label": "tw-animate-css"
     },
     {
       "label": "typescript",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L44",
+      "source_location": "L49",
       "_origin": "ast",
       "id": "package_devdependencies_typescript",
-      "community": 2,
+      "community": 1,
       "norm_label": "typescript"
     },
     {
       "label": "typescript",
       "file_type": "concept",
       "source_file": "package.json",
-      "source_location": "L44",
+      "source_location": "L49",
       "_origin": "ast",
       "id": "typescript",
-      "community": 2,
+      "community": 1,
       "norm_label": "typescript"
+    },
+    {
+      "label": "vitest",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L50",
+      "_origin": "ast",
+      "id": "package_devdependencies_vitest",
+      "community": 1,
+      "norm_label": "vitest"
+    },
+    {
+      "label": "vitest",
+      "file_type": "concept",
+      "source_file": "package.json",
+      "source_location": "L50",
+      "_origin": "ast",
+      "id": "vitest",
+      "community": 1,
+      "norm_label": "vitest"
+    },
+    {
+      "label": "packageManager",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L52",
+      "_origin": "ast",
+      "id": "package_packagemanager",
+      "community": 7,
+      "norm_label": "packagemanager"
     },
     {
       "label": "postcss.config.mjs",
@@ -1590,7 +2044,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "postcss_config",
-      "community": 15,
+      "community": 16,
       "norm_label": "postcss.config.mjs"
     },
     {
@@ -1600,8 +2054,138 @@
       "source_location": "L2",
       "_origin": "ast",
       "id": "postcss_config_config",
-      "community": 15,
+      "community": 16,
       "norm_label": "config"
+    },
+    {
+      "label": "clean.tsx",
+      "file_type": "code",
+      "source_file": "scripts/__fixtures__/clean.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "scripts_fixtures_clean",
+      "community": 17,
+      "norm_label": "clean.tsx"
+    },
+    {
+      "label": "Clean()",
+      "file_type": "code",
+      "source_file": "scripts/__fixtures__/clean.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "scripts_fixtures_clean_clean",
+      "community": 17,
+      "norm_label": "clean()"
+    },
+    {
+      "label": "dirty.tsx",
+      "file_type": "code",
+      "source_file": "scripts/__fixtures__/dirty.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "scripts_fixtures_dirty",
+      "community": 18,
+      "norm_label": "dirty.tsx"
+    },
+    {
+      "label": "Dirty()",
+      "file_type": "code",
+      "source_file": "scripts/__fixtures__/dirty.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "scripts_fixtures_dirty_dirty",
+      "community": 18,
+      "norm_label": "dirty()"
+    },
+    {
+      "label": "check-design.mjs",
+      "file_type": "code",
+      "source_file": "scripts/check-design.mjs",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "scripts_check_design",
+      "community": 9,
+      "norm_label": "check-design.mjs"
+    },
+    {
+      "label": "ROOTS",
+      "file_type": "code",
+      "source_file": "scripts/check-design.mjs",
+      "source_location": "L6",
+      "_origin": "ast",
+      "id": "scripts_check_design_roots",
+      "community": 9,
+      "norm_label": "roots"
+    },
+    {
+      "label": "PALETTE",
+      "file_type": "code",
+      "source_file": "scripts/check-design.mjs",
+      "source_location": "L8",
+      "_origin": "ast",
+      "id": "scripts_check_design_palette",
+      "community": 9,
+      "norm_label": "palette"
+    },
+    {
+      "label": "PROP",
+      "file_type": "code",
+      "source_file": "scripts/check-design.mjs",
+      "source_location": "L14",
+      "_origin": "ast",
+      "id": "scripts_check_design_prop",
+      "community": 9,
+      "norm_label": "prop"
+    },
+    {
+      "label": "V",
+      "file_type": "code",
+      "source_file": "scripts/check-design.mjs",
+      "source_location": "L20",
+      "_origin": "ast",
+      "id": "scripts_check_design_v",
+      "community": 9,
+      "norm_label": "v"
+    },
+    {
+      "label": "RULES",
+      "file_type": "code",
+      "source_file": "scripts/check-design.mjs",
+      "source_location": "L22",
+      "_origin": "ast",
+      "id": "scripts_check_design_rules",
+      "community": 9,
+      "norm_label": "rules"
+    },
+    {
+      "label": "scanFile()",
+      "file_type": "code",
+      "source_file": "scripts/check-design.mjs",
+      "source_location": "L50",
+      "_origin": "ast",
+      "id": "scripts_check_design_scanfile",
+      "community": 9,
+      "norm_label": "scanfile()"
+    },
+    {
+      "label": "walk()",
+      "file_type": "code",
+      "source_file": "scripts/check-design.mjs",
+      "source_location": "L69",
+      "_origin": "ast",
+      "id": "scripts_check_design_walk",
+      "community": 9,
+      "norm_label": "walk()"
+    },
+    {
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "scripts/check-design.mjs",
+      "source_location": "L78",
+      "_origin": "ast",
+      "id": "scripts_check_design_main",
+      "community": 9,
+      "norm_label": "main()"
     },
     {
       "label": "tsconfig.json",
@@ -1610,7 +2194,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tsconfig",
-      "community": 7,
+      "community": 2,
       "norm_label": "tsconfig.json"
     },
     {
@@ -1620,7 +2204,7 @@
       "source_location": "L2",
       "_origin": "ast",
       "id": "tsconfig_compileroptions",
-      "community": 4,
+      "community": 2,
       "norm_label": "compileroptions"
     },
     {
@@ -1630,7 +2214,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "tsconfig_compileroptions_target",
-      "community": 4,
+      "community": 2,
       "norm_label": "target"
     },
     {
@@ -1640,7 +2224,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "tsconfig_compileroptions_lib",
-      "community": 4,
+      "community": 2,
       "norm_label": "lib"
     },
     {
@@ -1650,7 +2234,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "ref_dom",
-      "community": 4,
+      "community": 2,
       "norm_label": "dom"
     },
     {
@@ -1660,7 +2244,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "ref_dom_iterable",
-      "community": 4,
+      "community": 2,
       "norm_label": "dom.iterable"
     },
     {
@@ -1670,7 +2254,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "ref_esnext",
-      "community": 4,
+      "community": 2,
       "norm_label": "esnext"
     },
     {
@@ -1680,7 +2264,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "tsconfig_compileroptions_allowjs",
-      "community": 4,
+      "community": 2,
       "norm_label": "allowjs"
     },
     {
@@ -1690,7 +2274,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "tsconfig_compileroptions_skiplibcheck",
-      "community": 4,
+      "community": 2,
       "norm_label": "skiplibcheck"
     },
     {
@@ -1700,7 +2284,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "tsconfig_compileroptions_strict",
-      "community": 4,
+      "community": 2,
       "norm_label": "strict"
     },
     {
@@ -1710,7 +2294,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "tsconfig_compileroptions_noemit",
-      "community": 4,
+      "community": 2,
       "norm_label": "noemit"
     },
     {
@@ -1720,7 +2304,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "tsconfig_compileroptions_esmoduleinterop",
-      "community": 4,
+      "community": 2,
       "norm_label": "esmoduleinterop"
     },
     {
@@ -1730,7 +2314,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "tsconfig_compileroptions_module",
-      "community": 4,
+      "community": 2,
       "norm_label": "module"
     },
     {
@@ -1740,7 +2324,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "tsconfig_compileroptions_moduleresolution",
-      "community": 4,
+      "community": 2,
       "norm_label": "moduleresolution"
     },
     {
@@ -1750,7 +2334,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "tsconfig_compileroptions_resolvejsonmodule",
-      "community": 4,
+      "community": 2,
       "norm_label": "resolvejsonmodule"
     },
     {
@@ -1760,7 +2344,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "tsconfig_compileroptions_isolatedmodules",
-      "community": 4,
+      "community": 2,
       "norm_label": "isolatedmodules"
     },
     {
@@ -1770,7 +2354,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "tsconfig_compileroptions_jsx",
-      "community": 4,
+      "community": 2,
       "norm_label": "jsx"
     },
     {
@@ -1780,7 +2364,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "tsconfig_compileroptions_incremental",
-      "community": 4,
+      "community": 2,
       "norm_label": "incremental"
     },
     {
@@ -1790,7 +2374,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "tsconfig_compileroptions_plugins",
-      "community": 4,
+      "community": 2,
       "norm_label": "plugins"
     },
     {
@@ -1800,7 +2384,7 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "tsconfig_compileroptions_paths",
-      "community": 4,
+      "community": 2,
       "norm_label": "paths"
     },
     {
@@ -1810,7 +2394,7 @@
       "source_location": "L25",
       "_origin": "ast",
       "id": "tsconfig_include",
-      "community": 7,
+      "community": 2,
       "norm_label": "include"
     },
     {
@@ -1820,7 +2404,7 @@
       "source_location": "L25",
       "_origin": "ast",
       "id": "ref_next_env_d_ts",
-      "community": 7,
+      "community": 2,
       "norm_label": "next-env.d.ts"
     },
     {
@@ -1830,7 +2414,7 @@
       "source_location": "L25",
       "_origin": "ast",
       "id": "ref_ts",
-      "community": 7,
+      "community": 2,
       "norm_label": "**/*.ts"
     },
     {
@@ -1840,7 +2424,7 @@
       "source_location": "L25",
       "_origin": "ast",
       "id": "ref_tsx",
-      "community": 7,
+      "community": 2,
       "norm_label": "**/*.tsx"
     },
     {
@@ -1850,7 +2434,7 @@
       "source_location": "L25",
       "_origin": "ast",
       "id": "ref_next_types_ts",
-      "community": 7,
+      "community": 2,
       "norm_label": ".next/types/**/*.ts"
     },
     {
@@ -1860,7 +2444,7 @@
       "source_location": "L26",
       "_origin": "ast",
       "id": "tsconfig_exclude",
-      "community": 7,
+      "community": 2,
       "norm_label": "exclude"
     },
     {
@@ -1870,7 +2454,7 @@
       "source_location": "L26",
       "_origin": "ast",
       "id": "ref_node_modules",
-      "community": 7,
+      "community": 2,
       "norm_label": "node_modules"
     },
     {
@@ -1880,7 +2464,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "vercel",
-      "community": 16,
+      "community": 19,
       "norm_label": "vercel.json"
     },
     {
@@ -1890,62 +2474,8 @@
       "source_location": "L2",
       "_origin": "ast",
       "id": "vercel_crons",
-      "community": 16,
-      "norm_label": "crons"
-    },
-    {
-      "label": "README.md",
-      "type": "doc",
-      "source_location": "D:\\Project\\Web Project\\Enuma\\ItCompeteHub\\IT-Compete-Hub\\docs\\superpowers\\README.md",
-      "file_type": "concept",
-      "id": "D:\\Project\\Web Project\\Enuma\\ItCompeteHub\\IT-Compete-Hub\\docs\\superpowers\\README.md",
-      "community": 17,
-      "norm_label": "readme.md"
-    },
-    {
-      "label": "scraper-gemini-endpoints.md",
-      "type": "doc",
-      "source_location": "D:\\Project\\Web Project\\Enuma\\ItCompeteHub\\IT-Compete-Hub\\docs\\superpowers\\api\\scraper-gemini-endpoints.md",
-      "file_type": "concept",
-      "id": "D:\\Project\\Web Project\\Enuma\\ItCompeteHub\\IT-Compete-Hub\\docs\\superpowers\\api\\scraper-gemini-endpoints.md",
-      "community": 18,
-      "norm_label": "scraper-gemini-endpoints.md"
-    },
-    {
-      "label": "system-overview.md",
-      "type": "doc",
-      "source_location": "D:\\Project\\Web Project\\Enuma\\ItCompeteHub\\IT-Compete-Hub\\docs\\superpowers\\architecture\\system-overview.md",
-      "file_type": "concept",
-      "id": "D:\\Project\\Web Project\\Enuma\\ItCompeteHub\\IT-Compete-Hub\\docs\\superpowers\\architecture\\system-overview.md",
       "community": 19,
-      "norm_label": "system-overview.md"
-    },
-    {
-      "label": "schema-spec.md",
-      "type": "doc",
-      "source_location": "D:\\Project\\Web Project\\Enuma\\ItCompeteHub\\IT-Compete-Hub\\docs\\superpowers\\database\\schema-spec.md",
-      "file_type": "concept",
-      "id": "D:\\Project\\Web Project\\Enuma\\ItCompeteHub\\IT-Compete-Hub\\docs\\superpowers\\database\\schema-spec.md",
-      "community": 20,
-      "norm_label": "schema-spec.md"
-    },
-    {
-      "label": "2026-07-30-it-compete-hub-implementation-plan.md",
-      "type": "doc",
-      "source_location": "D:\\Project\\Web Project\\Enuma\\ItCompeteHub\\IT-Compete-Hub\\docs\\superpowers\\plans\\2026-07-30-it-compete-hub-implementation-plan.md",
-      "file_type": "concept",
-      "id": "D:\\Project\\Web Project\\Enuma\\ItCompeteHub\\IT-Compete-Hub\\docs\\superpowers\\plans\\2026-07-30-it-compete-hub-implementation-plan.md",
-      "community": 21,
-      "norm_label": "2026-07-30-it-compete-hub-implementation-plan.md"
-    },
-    {
-      "label": "2026-07-30-it-compete-hub-design.md",
-      "type": "doc",
-      "source_location": "D:\\Project\\Web Project\\Enuma\\ItCompeteHub\\IT-Compete-Hub\\docs\\superpowers\\specs\\2026-07-30-it-compete-hub-design.md",
-      "file_type": "concept",
-      "id": "D:\\Project\\Web Project\\Enuma\\ItCompeteHub\\IT-Compete-Hub\\docs\\superpowers\\specs\\2026-07-30-it-compete-hub-design.md",
-      "community": 22,
-      "norm_label": "2026-07-30-it-compete-hub-design.md"
+      "norm_label": "crons"
     }
   ],
   "links": [
@@ -1994,6 +2524,341 @@
       "_origin": "ast",
       "source": "next_config",
       "target": "ref_next",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "__tests__/check-design.test.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "tests_check_design_test",
+      "target": "scripts_check_design",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "__tests__/check-design.test.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "tests_check_design_test",
+      "target": "scripts_check_design_scanfile",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "__tests__/check-design.test.ts",
+      "source_location": "L6",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "tests_check_design_test",
+      "target": "tests_check_design_test_fixture",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "__tests__/competition-utils.test.ts",
+      "source_location": "L8",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "tests_competition_utils_test",
+      "target": "db_schema",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "__tests__/competition-utils.test.ts",
+      "source_location": "L8",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "tests_competition_utils_test",
+      "target": "db_schema_competition",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "__tests__/competition-utils.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "tests_competition_utils_test",
+      "target": "lib_competition_utils",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "__tests__/competition-utils.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "tests_competition_utils_test",
+      "target": "lib_competition_utils_formatdatestring",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "__tests__/competition-utils.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "tests_competition_utils_test",
+      "target": "lib_competition_utils_getcategorytheme",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "__tests__/competition-utils.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "tests_competition_utils_test",
+      "target": "lib_competition_utils_getcompetitionstatus",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "__tests__/competition-utils.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "tests_competition_utils_test",
+      "target": "lib_competition_utils_getgooglecalendarurl",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "__tests__/gemini-recommend-api.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "tests_gemini_recommend_api_test",
+      "target": "app_api_gemini_recommend_route",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "__tests__/gemini-recommend-api.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "tests_gemini_recommend_api_test",
+      "target": "app_api_gemini_recommend_route_post",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "__tests__/gemini-recommend-api.test.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "tests_gemini_recommend_api_test",
+      "target": "db_schema",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "__tests__/gemini-recommend-api.test.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "tests_gemini_recommend_api_test",
+      "target": "db_schema_competition",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "__tests__/notifications.test.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "tests_notifications_test",
+      "target": "db_schema",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "__tests__/notifications.test.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "tests_notifications_test",
+      "target": "db_schema_competition",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "__tests__/notifications.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "tests_notifications_test",
+      "target": "lib_notifications",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "__tests__/notifications.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "tests_notifications_test",
+      "target": "lib_notifications_formattelegrammarkdownalert",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "__tests__/notifications.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "tests_notifications_test",
+      "target": "lib_notifications_generateclosingalertpayload",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "__tests__/user-tracker.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "tests_user_tracker_test",
+      "target": "lib_user_tracker",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "__tests__/user-tracker.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "tests_user_tracker_test",
+      "target": "lib_user_tracker_trackerstatus",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "__tests__/user-tracker.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "tests_user_tracker_test",
+      "target": "lib_user_tracker_updatecompetitionuserstatus",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "__tests__/user-tracker.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "tests_user_tracker_test",
+      "target": "lib_user_tracker_usertrackeditem",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "__tests__/vector-search.test.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "tests_vector_search_test",
+      "target": "db_schema",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "__tests__/vector-search.test.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "tests_vector_search_test",
+      "target": "db_schema_competition",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "__tests__/vector-search.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "tests_vector_search_test",
+      "target": "lib_vector_search",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "__tests__/vector-search.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "tests_vector_search_test",
+      "target": "lib_vector_search_calculatesemanticrelevance",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "__tests__/vector-search.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "tests_vector_search_test",
+      "target": "lib_vector_search_filterbysemanticquery",
       "confidence_score": 1.0
     },
     {
@@ -2213,7 +3078,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/page.tsx",
-      "source_location": "L125",
+      "source_location": "L87",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_page_homepage",
@@ -2297,7 +3162,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/page.tsx",
-      "source_location": "L161",
+      "source_location": "L123",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_page_homepage",
@@ -2333,7 +3198,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/page.tsx",
-      "source_location": "L222",
+      "source_location": "L184",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_page_homepage",
@@ -2357,7 +3222,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/page.tsx",
-      "source_location": "L198",
+      "source_location": "L160",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_page_homepage",
@@ -2393,7 +3258,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/page.tsx",
-      "source_location": "L262",
+      "source_location": "L224",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_page_homepage",
@@ -2495,8 +3360,100 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "app/layout.tsx",
+      "source_file": "app/api/gemini/recommend/route.ts",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_api_gemini_recommend_route",
+      "target": "app_api_gemini_recommend_route_post",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/api/gemini/recommend/route.ts",
+      "source_location": "L7",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_api_gemini_recommend_route",
+      "target": "app_api_gemini_recommend_route_recommendationresult",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "app/api/gemini/recommend/route.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_api_gemini_recommend_route",
+      "target": "db_schema",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "app/api/gemini/recommend/route.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_api_gemini_recommend_route",
+      "target": "db_schema_competition",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/recommendation-dialog.tsx",
       "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "components_recommendation_dialog",
+      "target": "app_api_gemini_recommend_route",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/recommendation-dialog.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "components_recommendation_dialog",
+      "target": "app_api_gemini_recommend_route_recommendationresult",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/layout.tsx",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_layout",
+      "target": "app_layout_geistmono",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/layout.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_layout",
+      "target": "app_layout_geistsans",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/layout.tsx",
+      "source_location": "L19",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_layout",
@@ -2507,11 +3464,35 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/layout.tsx",
-      "source_location": "L10",
+      "source_location": "L24",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_layout",
       "target": "app_layout_rootlayout",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "app/layout.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_layout",
+      "target": "components_theme_provider",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "app/layout.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_layout",
+      "target": "components_theme_provider_themeprovider",
       "confidence_score": 1.0
     },
     {
@@ -2529,7 +3510,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/page.tsx",
-      "source_location": "L42",
+      "source_location": "L37",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_page",
@@ -2685,6 +3666,30 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "app/page.tsx",
+      "source_location": "L19",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_page",
+      "target": "components_recommendation_dialog",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "app/page.tsx",
+      "source_location": "L19",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_page",
+      "target": "components_recommendation_dialog_recommendationdialog",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "app/page.tsx",
       "source_location": "L16",
       "weight": 1.0,
       "_origin": "ast",
@@ -2733,7 +3738,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "app/page.tsx",
-      "source_location": "L19",
+      "source_location": "L20",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_page",
@@ -2745,7 +3750,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "app/page.tsx",
-      "source_location": "L19",
+      "source_location": "L20",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_page",
@@ -2757,7 +3762,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "app/page.tsx",
-      "source_location": "L19",
+      "source_location": "L20",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_page",
@@ -2769,7 +3774,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "app/page.tsx",
-      "source_location": "L19",
+      "source_location": "L20",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_page",
@@ -2782,7 +3787,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/page.tsx",
-      "source_location": "L426",
+      "source_location": "L403",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_page_homepage",
@@ -2794,7 +3799,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/page.tsx",
-      "source_location": "L427",
+      "source_location": "L404",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_page_homepage",
@@ -2806,7 +3811,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/page.tsx",
-      "source_location": "L290",
+      "source_location": "L252",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_page_homepage",
@@ -2816,7 +3821,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "components/analytics-dialog.tsx",
-      "source_location": "L24",
+      "source_location": "L22",
       "weight": 1.0,
       "_origin": "ast",
       "source": "components_analytics_dialog",
@@ -2827,7 +3832,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "components/analytics-dialog.tsx",
-      "source_location": "L18",
+      "source_location": "L16",
       "weight": 1.0,
       "_origin": "ast",
       "source": "components_analytics_dialog",
@@ -2887,7 +3892,7 @@
       "context": "field",
       "confidence": "EXTRACTED",
       "source_file": "components/analytics-dialog.tsx",
-      "source_location": "L21",
+      "source_location": "L19",
       "weight": 1.0,
       "_origin": "ast",
       "source": "components_analytics_dialog_analyticsdialogprops",
@@ -2900,7 +3905,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "components/analytics-dialog.tsx",
-      "source_location": "L44",
+      "source_location": "L41",
       "weight": 1.0,
       "_origin": "ast",
       "source": "components_analytics_dialog_analyticsdialog",
@@ -3062,7 +4067,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "components/competition-card.tsx",
-      "source_location": "L169",
+      "source_location": "L178",
       "weight": 1.0,
       "_origin": "ast",
       "source": "components_competition_card_competitioncard",
@@ -3228,7 +4233,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "components/competition-detail-dialog.tsx",
-      "source_location": "L143",
+      "source_location": "L144",
       "weight": 1.0,
       "_origin": "ast",
       "source": "components_competition_detail_dialog_competitiondetaildialog",
@@ -3240,7 +4245,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "components/competition-detail-dialog.tsx",
-      "source_location": "L108",
+      "source_location": "L109",
       "weight": 1.0,
       "_origin": "ast",
       "source": "components_competition_detail_dialog_competitiondetaildialog",
@@ -3286,7 +4291,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "components/cron-info-dialog.tsx",
-      "source_location": "L22",
+      "source_location": "L20",
       "weight": 1.0,
       "_origin": "ast",
       "source": "components_cron_info_dialog",
@@ -3297,7 +4302,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "components/cron-info-dialog.tsx",
-      "source_location": "L16",
+      "source_location": "L14",
       "weight": 1.0,
       "_origin": "ast",
       "source": "components_cron_info_dialog",
@@ -3319,7 +4324,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "components/navbar.tsx",
-      "source_location": "L17",
+      "source_location": "L18",
       "weight": 1.0,
       "_origin": "ast",
       "source": "components_navbar",
@@ -3329,23 +4334,70 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "components/scrape-dialog.tsx",
-      "source_location": "L26",
+      "source_file": "components/recommendation-dialog.tsx",
+      "source_location": "L34",
       "weight": 1.0,
       "_origin": "ast",
-      "source": "components_scrape_dialog",
-      "target": "components_scrape_dialog_sample_presets",
+      "source": "components_recommendation_dialog",
+      "target": "components_recommendation_dialog_recommendationdialog",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "components/scrape-dialog.tsx",
-      "source_location": "L59",
+      "source_file": "components/recommendation-dialog.tsx",
+      "source_location": "L18",
       "weight": 1.0,
       "_origin": "ast",
-      "source": "components_scrape_dialog",
-      "target": "components_scrape_dialog_scrapedialog",
+      "source": "components_recommendation_dialog",
+      "target": "components_recommendation_dialog_recommendationdialogprops",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/recommendation-dialog.tsx",
+      "source_location": "L25",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "components_recommendation_dialog",
+      "target": "components_recommendation_dialog_skill_presets",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/recommendation-dialog.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "components_recommendation_dialog",
+      "target": "db_schema",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/recommendation-dialog.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "components_recommendation_dialog",
+      "target": "db_schema_competition",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "field",
+      "confidence": "EXTRACTED",
+      "source_file": "components/recommendation-dialog.tsx",
+      "source_location": "L21",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "components_recommendation_dialog_recommendationdialogprops",
+      "target": "db_schema_competition",
       "confidence_score": 1.0
     },
     {
@@ -3356,7 +4408,40 @@
       "weight": 1.0,
       "_origin": "ast",
       "source": "components_scrape_dialog",
+      "target": "components_scrape_dialog_sample_presets",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/scrape-dialog.tsx",
+      "source_location": "L53",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "components_scrape_dialog",
+      "target": "components_scrape_dialog_scrapedialog",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/scrape-dialog.tsx",
+      "source_location": "L14",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "components_scrape_dialog",
       "target": "components_scrape_dialog_scrapedialogprops",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/theme-provider.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "components_theme_provider",
+      "target": "components_theme_provider_themeprovider",
       "confidence_score": 1.0
     },
     {
@@ -3452,6 +4537,30 @@
       "confidence_score": 1.0
     },
     {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/notifications.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "lib_notifications",
+      "target": "db_schema",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/vector-search.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "lib_vector_search",
+      "target": "db_schema",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -3484,6 +4593,54 @@
       "weight": 1.0,
       "_origin": "ast",
       "source": "lib_competitions_store",
+      "target": "db_schema_competition",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/notifications.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "lib_notifications",
+      "target": "db_schema_competition",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "field",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/notifications.ts",
+      "source_location": "L7",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "lib_notifications_alertpayload",
+      "target": "db_schema_competition",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/vector-search.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "lib_vector_search",
+      "target": "db_schema_competition",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "field",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/vector-search.ts",
+      "source_location": "L9",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "lib_vector_search_rankedcompetition",
       "target": "db_schema_competition",
       "confidence_score": 1.0
     },
@@ -3581,7 +4738,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "lib/competition-utils.ts",
-      "source_location": "L189",
+      "source_location": "L192",
       "weight": 1.0,
       "_origin": "ast",
       "source": "lib_competition_utils",
@@ -3592,7 +4749,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "lib/competition-utils.ts",
-      "source_location": "L234",
+      "source_location": "L237",
       "weight": 1.0,
       "_origin": "ast",
       "source": "lib_competition_utils",
@@ -3603,7 +4760,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "lib/competition-utils.ts",
-      "source_location": "L282",
+      "source_location": "L285",
       "weight": 1.0,
       "_origin": "ast",
       "source": "lib_competition_utils",
@@ -3614,7 +4771,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "lib/competition-utils.ts",
-      "source_location": "L149",
+      "source_location": "L152",
       "weight": 1.0,
       "_origin": "ast",
       "source": "lib_competition_utils",
@@ -3625,7 +4782,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "lib/competition-utils.ts",
-      "source_location": "L23",
+      "source_location": "L36",
       "weight": 1.0,
       "_origin": "ast",
       "source": "lib_competition_utils",
@@ -3636,7 +4793,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "lib/competition-utils.ts",
-      "source_location": "L92",
+      "source_location": "L72",
       "weight": 1.0,
       "_origin": "ast",
       "source": "lib_competition_utils",
@@ -3647,12 +4804,60 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "lib/competition-utils.ts",
-      "source_location": "L161",
+      "source_location": "L164",
       "weight": 1.0,
       "_origin": "ast",
       "source": "lib_competition_utils",
       "target": "lib_competition_utils_getgooglecalendarurl",
       "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/notifications.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "lib_notifications",
+      "target": "lib_competition_utils",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/notifications.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "lib_notifications",
+      "target": "lib_competition_utils_getcompetitionstatus",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "lib/notifications.ts",
+      "source_location": "L34",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "lib_notifications_formattelegrammarkdownalert",
+      "target": "lib_competition_utils_getcompetitionstatus"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "lib/notifications.ts",
+      "source_location": "L20",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "lib_notifications_generateclosingalertpayload",
+      "target": "lib_competition_utils_getcompetitionstatus"
     },
     {
       "relation": "contains",
@@ -3828,6 +5033,39 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "lib/notifications.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "lib_notifications",
+      "target": "lib_notifications_alertpayload",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/notifications.ts",
+      "source_location": "L33",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "lib_notifications",
+      "target": "lib_notifications_formattelegrammarkdownalert",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/notifications.ts",
+      "source_location": "L10",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "lib_notifications",
+      "target": "lib_notifications_generateclosingalertpayload",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "lib/scraper.ts",
       "source_location": "L4",
       "weight": 1.0,
@@ -3839,12 +5077,101 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "lib/user-tracker.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "lib_user_tracker",
+      "target": "lib_user_tracker_trackerstatus",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/user-tracker.ts",
+      "source_location": "L10",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "lib_user_tracker",
+      "target": "lib_user_tracker_updatecompetitionuserstatus",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/user-tracker.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "lib_user_tracker",
+      "target": "lib_user_tracker_usertrackeditem",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "lib/utils.ts",
       "source_location": "L4",
       "weight": 1.0,
       "_origin": "ast",
       "source": "lib_utils",
       "target": "lib_utils_cn",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/vector-search.ts",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "lib_vector_search",
+      "target": "lib_vector_search_calculatesemanticrelevance",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/vector-search.ts",
+      "source_location": "L56",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "lib_vector_search",
+      "target": "lib_vector_search_filterbysemanticquery",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/vector-search.ts",
+      "source_location": "L8",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "lib_vector_search",
+      "target": "lib_vector_search_rankedcompetition",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/vector-search.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "lib_vector_search",
+      "target": "lib_vector_search_semanticrelevance",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/vector-search.ts",
+      "source_location": "L67",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "lib_vector_search_filterbysemanticquery",
+      "target": "lib_vector_search_calculatesemanticrelevance",
       "confidence_score": 1.0
     },
     {
@@ -3873,7 +5200,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "package.json",
-      "source_location": "L12",
+      "source_location": "L16",
       "weight": 1.0,
       "_origin": "ast",
       "source": "package",
@@ -3884,7 +5211,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "package.json",
-      "source_location": "L31",
+      "source_location": "L36",
       "weight": 1.0,
       "_origin": "ast",
       "source": "package",
@@ -3900,6 +5227,17 @@
       "_origin": "ast",
       "source": "package",
       "target": "package_name",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L52",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "package",
+      "target": "package_packagemanager",
       "confidence_score": 1.0
     },
     {
@@ -3950,11 +5288,33 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "package.json",
-      "source_location": "L10",
+      "source_location": "L11",
       "weight": 1.0,
       "_origin": "ast",
       "source": "package_scripts",
       "target": "package_scripts_clean",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L14",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "package_scripts",
+      "target": "package_scripts_db_generate",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "package_scripts",
+      "target": "package_scripts_db_push",
       "confidence_score": 1.0
     },
     {
@@ -3983,6 +5343,17 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "package.json",
+      "source_location": "L10",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "package_scripts",
+      "target": "package_scripts_lint_design",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
       "source_location": "L8",
       "weight": 1.0,
       "_origin": "ast",
@@ -3994,44 +5365,11 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "package.json",
-      "source_location": "L16",
+      "source_location": "L12",
       "weight": 1.0,
       "_origin": "ast",
-      "source": "package_dependencies",
-      "target": "package_dependencies_autoprefixer",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "package.json",
-      "source_location": "L17",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "package_dependencies",
-      "target": "package_dependencies_cheerio",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "package.json",
-      "source_location": "L18",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "package_dependencies",
-      "target": "package_dependencies_class_variance_authority",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "package.json",
-      "source_location": "L19",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "package_dependencies",
-      "target": "package_dependencies_clsx",
+      "source": "package_scripts",
+      "target": "package_scripts_test",
       "confidence_score": 1.0
     },
     {
@@ -4042,29 +5380,7 @@
       "weight": 1.0,
       "_origin": "ast",
       "source": "package_dependencies",
-      "target": "package_dependencies_drizzle_orm",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "package.json",
-      "source_location": "L13",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "package_dependencies",
-      "target": "package_dependencies_google_genai",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "package.json",
-      "source_location": "L14",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "package_dependencies",
-      "target": "package_dependencies_hookform_resolvers",
+      "target": "package_dependencies_autoprefixer",
       "confidence_score": 1.0
     },
     {
@@ -4075,7 +5391,7 @@
       "weight": 1.0,
       "_origin": "ast",
       "source": "package_dependencies",
-      "target": "package_dependencies_lucide_react",
+      "target": "package_dependencies_cheerio",
       "confidence_score": 1.0
     },
     {
@@ -4086,18 +5402,7 @@
       "weight": 1.0,
       "_origin": "ast",
       "source": "package_dependencies",
-      "target": "package_dependencies_motion",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "package.json",
-      "source_location": "L15",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "package_dependencies",
-      "target": "package_dependencies_neondatabase_serverless",
+      "target": "package_dependencies_class_variance_authority",
       "confidence_score": 1.0
     },
     {
@@ -4108,7 +5413,7 @@
       "weight": 1.0,
       "_origin": "ast",
       "source": "package_dependencies",
-      "target": "package_dependencies_next",
+      "target": "package_dependencies_clsx",
       "confidence_score": 1.0
     },
     {
@@ -4119,7 +5424,29 @@
       "weight": 1.0,
       "_origin": "ast",
       "source": "package_dependencies",
-      "target": "package_dependencies_postcss",
+      "target": "package_dependencies_drizzle_orm",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L17",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "package_dependencies",
+      "target": "package_dependencies_google_genai",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L18",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "package_dependencies",
+      "target": "package_dependencies_hookform_resolvers",
       "confidence_score": 1.0
     },
     {
@@ -4130,7 +5457,7 @@
       "weight": 1.0,
       "_origin": "ast",
       "source": "package_dependencies",
-      "target": "package_dependencies_react",
+      "target": "package_dependencies_lucide_react",
       "confidence_score": 1.0
     },
     {
@@ -4141,7 +5468,18 @@
       "weight": 1.0,
       "_origin": "ast",
       "source": "package_dependencies",
-      "target": "package_dependencies_react_dom",
+      "target": "package_dependencies_motion",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L19",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "package_dependencies",
+      "target": "package_dependencies_neondatabase_serverless",
       "confidence_score": 1.0
     },
     {
@@ -4152,7 +5490,7 @@
       "weight": 1.0,
       "_origin": "ast",
       "source": "package_dependencies",
-      "target": "package_dependencies_sonner",
+      "target": "package_dependencies_next",
       "confidence_score": 1.0
     },
     {
@@ -4163,7 +5501,7 @@
       "weight": 1.0,
       "_origin": "ast",
       "source": "package_dependencies",
-      "target": "package_dependencies_tailwind_merge",
+      "target": "package_dependencies_next_themes",
       "confidence_score": 1.0
     },
     {
@@ -4174,6 +5512,61 @@
       "weight": 1.0,
       "_origin": "ast",
       "source": "package_dependencies",
+      "target": "package_dependencies_postcss",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L30",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "package_dependencies",
+      "target": "package_dependencies_react",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L31",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "package_dependencies",
+      "target": "package_dependencies_react_dom",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L32",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "package_dependencies",
+      "target": "package_dependencies_sonner",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L33",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "package_dependencies",
+      "target": "package_dependencies_tailwind_merge",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L34",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "package_dependencies",
       "target": "package_dependencies_zod",
       "confidence_score": 1.0
     },
@@ -4181,7 +5574,7 @@
       "relation": "imports",
       "confidence": "EXTRACTED",
       "source_file": "package.json",
-      "source_location": "L13",
+      "source_location": "L17",
       "weight": 1.0,
       "context": "import",
       "_origin": "ast",
@@ -4193,7 +5586,7 @@
       "relation": "imports",
       "confidence": "EXTRACTED",
       "source_file": "package.json",
-      "source_location": "L14",
+      "source_location": "L18",
       "weight": 1.0,
       "context": "import",
       "_origin": "ast",
@@ -4205,7 +5598,7 @@
       "relation": "imports",
       "confidence": "EXTRACTED",
       "source_file": "package.json",
-      "source_location": "L15",
+      "source_location": "L19",
       "weight": 1.0,
       "context": "import",
       "_origin": "ast",
@@ -4217,7 +5610,7 @@
       "relation": "imports",
       "confidence": "EXTRACTED",
       "source_file": "package.json",
-      "source_location": "L16",
+      "source_location": "L20",
       "weight": 1.0,
       "context": "import",
       "_origin": "ast",
@@ -4229,7 +5622,7 @@
       "relation": "imports",
       "confidence": "EXTRACTED",
       "source_file": "package.json",
-      "source_location": "L17",
+      "source_location": "L21",
       "weight": 1.0,
       "context": "import",
       "_origin": "ast",
@@ -4241,7 +5634,7 @@
       "relation": "imports",
       "confidence": "EXTRACTED",
       "source_file": "package.json",
-      "source_location": "L18",
+      "source_location": "L22",
       "weight": 1.0,
       "context": "import",
       "_origin": "ast",
@@ -4253,7 +5646,7 @@
       "relation": "imports",
       "confidence": "EXTRACTED",
       "source_file": "package.json",
-      "source_location": "L19",
+      "source_location": "L23",
       "weight": 1.0,
       "context": "import",
       "_origin": "ast",
@@ -4265,7 +5658,7 @@
       "relation": "imports",
       "confidence": "EXTRACTED",
       "source_file": "package.json",
-      "source_location": "L20",
+      "source_location": "L24",
       "weight": 1.0,
       "context": "import",
       "_origin": "ast",
@@ -4277,7 +5670,7 @@
       "relation": "imports",
       "confidence": "EXTRACTED",
       "source_file": "package.json",
-      "source_location": "L21",
+      "source_location": "L25",
       "weight": 1.0,
       "context": "import",
       "_origin": "ast",
@@ -4289,7 +5682,7 @@
       "relation": "imports",
       "confidence": "EXTRACTED",
       "source_file": "package.json",
-      "source_location": "L22",
+      "source_location": "L26",
       "weight": 1.0,
       "context": "import",
       "_origin": "ast",
@@ -4301,7 +5694,7 @@
       "relation": "imports",
       "confidence": "EXTRACTED",
       "source_file": "package.json",
-      "source_location": "L23",
+      "source_location": "L27",
       "weight": 1.0,
       "context": "import",
       "_origin": "ast",
@@ -4313,7 +5706,19 @@
       "relation": "imports",
       "confidence": "EXTRACTED",
       "source_file": "package.json",
-      "source_location": "L24",
+      "source_location": "L28",
+      "weight": 1.0,
+      "context": "import",
+      "_origin": "ast",
+      "source": "package_dependencies_next_themes",
+      "target": "next_themes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L29",
       "weight": 1.0,
       "context": "import",
       "_origin": "ast",
@@ -4325,7 +5730,7 @@
       "relation": "imports",
       "confidence": "EXTRACTED",
       "source_file": "package.json",
-      "source_location": "L25",
+      "source_location": "L30",
       "weight": 1.0,
       "context": "import",
       "_origin": "ast",
@@ -4337,7 +5742,7 @@
       "relation": "imports",
       "confidence": "EXTRACTED",
       "source_file": "package.json",
-      "source_location": "L26",
+      "source_location": "L31",
       "weight": 1.0,
       "context": "import",
       "_origin": "ast",
@@ -4349,7 +5754,7 @@
       "relation": "imports",
       "confidence": "EXTRACTED",
       "source_file": "package.json",
-      "source_location": "L27",
+      "source_location": "L32",
       "weight": 1.0,
       "context": "import",
       "_origin": "ast",
@@ -4361,7 +5766,7 @@
       "relation": "imports",
       "confidence": "EXTRACTED",
       "source_file": "package.json",
-      "source_location": "L28",
+      "source_location": "L33",
       "weight": 1.0,
       "context": "import",
       "_origin": "ast",
@@ -4373,7 +5778,7 @@
       "relation": "imports",
       "confidence": "EXTRACTED",
       "source_file": "package.json",
-      "source_location": "L29",
+      "source_location": "L34",
       "weight": 1.0,
       "context": "import",
       "_origin": "ast",
@@ -4385,7 +5790,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "package.json",
-      "source_location": "L38",
+      "source_location": "L43",
       "weight": 1.0,
       "_origin": "ast",
       "source": "package_devdependencies",
@@ -4396,7 +5801,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "package.json",
-      "source_location": "L39",
+      "source_location": "L44",
       "weight": 1.0,
       "_origin": "ast",
       "source": "package_devdependencies",
@@ -4407,7 +5812,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "package.json",
-      "source_location": "L40",
+      "source_location": "L45",
       "weight": 1.0,
       "_origin": "ast",
       "source": "package_devdependencies",
@@ -4418,7 +5823,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "package.json",
-      "source_location": "L41",
+      "source_location": "L46",
       "weight": 1.0,
       "_origin": "ast",
       "source": "package_devdependencies",
@@ -4429,7 +5834,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "package.json",
-      "source_location": "L42",
+      "source_location": "L47",
       "weight": 1.0,
       "_origin": "ast",
       "source": "package_devdependencies",
@@ -4440,7 +5845,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "package.json",
-      "source_location": "L32",
+      "source_location": "L37",
       "weight": 1.0,
       "_origin": "ast",
       "source": "package_devdependencies",
@@ -4451,7 +5856,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "package.json",
-      "source_location": "L33",
+      "source_location": "L38",
       "weight": 1.0,
       "_origin": "ast",
       "source": "package_devdependencies",
@@ -4462,7 +5867,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "package.json",
-      "source_location": "L43",
+      "source_location": "L48",
       "weight": 1.0,
       "_origin": "ast",
       "source": "package_devdependencies",
@@ -4473,7 +5878,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "package.json",
-      "source_location": "L34",
+      "source_location": "L39",
       "weight": 1.0,
       "_origin": "ast",
       "source": "package_devdependencies",
@@ -4484,7 +5889,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "package.json",
-      "source_location": "L35",
+      "source_location": "L40",
       "weight": 1.0,
       "_origin": "ast",
       "source": "package_devdependencies",
@@ -4495,7 +5900,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "package.json",
-      "source_location": "L36",
+      "source_location": "L41",
       "weight": 1.0,
       "_origin": "ast",
       "source": "package_devdependencies",
@@ -4506,7 +5911,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "package.json",
-      "source_location": "L37",
+      "source_location": "L42",
       "weight": 1.0,
       "_origin": "ast",
       "source": "package_devdependencies",
@@ -4517,7 +5922,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "package.json",
-      "source_location": "L44",
+      "source_location": "L49",
       "weight": 1.0,
       "_origin": "ast",
       "source": "package_devdependencies",
@@ -4525,10 +5930,21 @@
       "confidence_score": 1.0
     },
     {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L50",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "package_devdependencies",
+      "target": "package_devdependencies_vitest",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "imports",
       "confidence": "EXTRACTED",
       "source_file": "package.json",
-      "source_location": "L32",
+      "source_location": "L37",
       "weight": 1.0,
       "context": "import",
       "_origin": "ast",
@@ -4540,7 +5956,7 @@
       "relation": "imports",
       "confidence": "EXTRACTED",
       "source_file": "package.json",
-      "source_location": "L33",
+      "source_location": "L38",
       "weight": 1.0,
       "context": "import",
       "_origin": "ast",
@@ -4552,7 +5968,7 @@
       "relation": "imports",
       "confidence": "EXTRACTED",
       "source_file": "package.json",
-      "source_location": "L34",
+      "source_location": "L39",
       "weight": 1.0,
       "context": "import",
       "_origin": "ast",
@@ -4564,7 +5980,7 @@
       "relation": "imports",
       "confidence": "EXTRACTED",
       "source_file": "package.json",
-      "source_location": "L35",
+      "source_location": "L40",
       "weight": 1.0,
       "context": "import",
       "_origin": "ast",
@@ -4576,7 +5992,7 @@
       "relation": "imports",
       "confidence": "EXTRACTED",
       "source_file": "package.json",
-      "source_location": "L36",
+      "source_location": "L41",
       "weight": 1.0,
       "context": "import",
       "_origin": "ast",
@@ -4588,7 +6004,7 @@
       "relation": "imports",
       "confidence": "EXTRACTED",
       "source_file": "package.json",
-      "source_location": "L37",
+      "source_location": "L42",
       "weight": 1.0,
       "context": "import",
       "_origin": "ast",
@@ -4600,7 +6016,7 @@
       "relation": "imports",
       "confidence": "EXTRACTED",
       "source_file": "package.json",
-      "source_location": "L38",
+      "source_location": "L43",
       "weight": 1.0,
       "context": "import",
       "_origin": "ast",
@@ -4612,7 +6028,7 @@
       "relation": "imports",
       "confidence": "EXTRACTED",
       "source_file": "package.json",
-      "source_location": "L39",
+      "source_location": "L44",
       "weight": 1.0,
       "context": "import",
       "_origin": "ast",
@@ -4624,7 +6040,7 @@
       "relation": "imports",
       "confidence": "EXTRACTED",
       "source_file": "package.json",
-      "source_location": "L40",
+      "source_location": "L45",
       "weight": 1.0,
       "context": "import",
       "_origin": "ast",
@@ -4636,7 +6052,7 @@
       "relation": "imports",
       "confidence": "EXTRACTED",
       "source_file": "package.json",
-      "source_location": "L41",
+      "source_location": "L46",
       "weight": 1.0,
       "context": "import",
       "_origin": "ast",
@@ -4648,7 +6064,7 @@
       "relation": "imports",
       "confidence": "EXTRACTED",
       "source_file": "package.json",
-      "source_location": "L42",
+      "source_location": "L47",
       "weight": 1.0,
       "context": "import",
       "_origin": "ast",
@@ -4660,7 +6076,7 @@
       "relation": "imports",
       "confidence": "EXTRACTED",
       "source_file": "package.json",
-      "source_location": "L43",
+      "source_location": "L48",
       "weight": 1.0,
       "context": "import",
       "_origin": "ast",
@@ -4672,12 +6088,24 @@
       "relation": "imports",
       "confidence": "EXTRACTED",
       "source_file": "package.json",
-      "source_location": "L44",
+      "source_location": "L49",
       "weight": 1.0,
       "context": "import",
       "_origin": "ast",
       "source": "package_devdependencies_typescript",
       "target": "typescript",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L50",
+      "weight": 1.0,
+      "context": "import",
+      "_origin": "ast",
+      "source": "package_devdependencies_vitest",
+      "target": "vitest",
       "confidence_score": 1.0
     },
     {
@@ -4689,6 +6117,152 @@
       "_origin": "ast",
       "source": "postcss_config",
       "target": "postcss_config_config",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/__fixtures__/clean.tsx",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "scripts_fixtures_clean",
+      "target": "scripts_fixtures_clean_clean",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/__fixtures__/dirty.tsx",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "scripts_fixtures_dirty",
+      "target": "scripts_fixtures_dirty_dirty",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/check-design.mjs",
+      "source_location": "L78",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "scripts_check_design",
+      "target": "scripts_check_design_main",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/check-design.mjs",
+      "source_location": "L8",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "scripts_check_design",
+      "target": "scripts_check_design_palette",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/check-design.mjs",
+      "source_location": "L14",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "scripts_check_design",
+      "target": "scripts_check_design_prop",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/check-design.mjs",
+      "source_location": "L6",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "scripts_check_design",
+      "target": "scripts_check_design_roots",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/check-design.mjs",
+      "source_location": "L22",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "scripts_check_design",
+      "target": "scripts_check_design_rules",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/check-design.mjs",
+      "source_location": "L50",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "scripts_check_design",
+      "target": "scripts_check_design_scanfile",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/check-design.mjs",
+      "source_location": "L20",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "scripts_check_design",
+      "target": "scripts_check_design_v",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/check-design.mjs",
+      "source_location": "L69",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "scripts_check_design",
+      "target": "scripts_check_design_walk",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "scripts/check-design.mjs",
+      "source_location": "L80",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "scripts_check_design_main",
+      "target": "scripts_check_design_roots"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/check-design.mjs",
+      "source_location": "L82",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "scripts_check_design_main",
+      "target": "scripts_check_design_scanfile",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/check-design.mjs",
+      "source_location": "L81",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "scripts_check_design_main",
+      "target": "scripts_check_design_walk",
       "confidence_score": 1.0
     },
     {
@@ -4998,5 +6572,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "7870bc81d5bb5cf2f7aa84ea8e2f2de63cc6eaa1"
+  "built_at_commit": "fc6df48c1a2d9f35d0e920d8cf829ba07925653a"
 }
