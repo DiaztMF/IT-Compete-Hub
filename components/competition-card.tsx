@@ -58,19 +58,19 @@ export function CompetitionCard({
   };
 
   return (
-    <div className={`group relative flex flex-col justify-between rounded-2xl bg-white/90 dark:bg-slate-900/90 border transition-all duration-300 hover:shadow-xl hover:shadow-indigo-500/5 overflow-hidden ${
+    <div className={`group relative flex flex-col justify-between rounded-2xl bg-surface border transition-all duration-300 hover:shadow-xl hover:shadow-accent/10 overflow-hidden ${
       statusInfo.urgency === "critical"
-        ? "border-rose-300/50 dark:border-rose-500/50 hover:border-rose-400"
+        ? "border-danger/50 hover:border-danger"
         : statusInfo.urgency === "warning"
-        ? "border-amber-500/40 hover:border-amber-400"
-        : "border-slate-200/80 dark:border-slate-800/80 hover:border-indigo-300/40 dark:hover:border-indigo-500/40"
+        ? "border-warn/40 hover:border-warn"
+        : "border-line hover:border-accent/40"
     }`}>
       {statusInfo.urgency === "critical" && (
-        <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-rose-500 via-amber-500 to-rose-500 z-20 animate-pulse" />
+        <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-danger via-warn to-danger z-20 animate-pulse" />
       )}
       
       {/* Top Banner / Image Header */}
-      <div className="relative w-full h-44 overflow-hidden bg-slate-50 dark:bg-slate-950">
+      <div className="relative w-full h-44 overflow-hidden bg-surface-alt">
         {hasImage ? (
           /* eslint-disable-next-line @next/next/no-img-element */
           <img
@@ -81,7 +81,6 @@ export function CompetitionCard({
           />
         ) : (
           <div className={`w-full h-full ${categoryTheme.bg} flex items-center justify-center p-6 text-center relative overflow-hidden`}>
-            <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(99,102,241,0.15),transparent_70%)]" />
             <div className="z-10 flex flex-col items-center gap-2">
               <Trophy className={`w-10 h-10 ${categoryTheme.text} opacity-80`} />
               <span className={`text-xs font-mono tracking-wider font-semibold uppercase ${categoryTheme.text}`}>
@@ -91,12 +90,13 @@ export function CompetitionCard({
           </div>
         )}
 
-        <div className="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/40 to-transparent" />
+        {/* scrim: fixed dark in both themes, it exists to keep the badges legible over photography */}
+        <div className="absolute inset-0 bg-gradient-to-t from-[#0f172a] via-[#0f172a]/40 to-transparent" />
 
         {/* Floating Top Badges */}
         <div className="absolute top-3 left-3 right-3 flex items-center justify-between gap-2">
           {/* Category Badge */}
-          <span className={`px-2.5 py-1 rounded-lg text-[11px] font-semibold tracking-wide border backdrop-blur-md shadow-sm ${categoryTheme.badgeBg}`}>
+          <span className={`px-2.5 py-1 rounded-full text-xs font-semibold tracking-wide border backdrop-blur-md shadow-sm ${categoryTheme.badgeBg}`}>
             {competition.category}
           </span>
 
@@ -109,18 +109,18 @@ export function CompetitionCard({
                   onToggleBookmark(competition);
                 }}
                 title={isBookmarked ? "Remove Bookmark" : "Bookmark Competition"}
-                className={`p-1.5 rounded-lg border backdrop-blur-md transition-all cursor-pointer ${
+                className={`p-1.5 rounded-xl border backdrop-blur-md transition-colors cursor-pointer active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/50 ${
                   isBookmarked
-                    ? "bg-amber-500/20 text-amber-600 dark:text-amber-300 border-amber-500/40 shadow-sm"
-                    : "bg-slate-50 dark:bg-slate-950/60 text-slate-600 dark:text-slate-400 border-slate-200 dark:border-slate-800 hover:text-white hover:bg-white/80 dark:hover:bg-slate-900/80"
+                    ? "bg-warn/15 text-warn border-warn/40"
+                    : "bg-surface/70 text-fg-muted border-line hover:text-warn hover:bg-surface"
                 }`}
               >
-                <Bookmark className={`w-3.5 h-3.5 ${isBookmarked ? "fill-amber-400 text-amber-600 dark:text-amber-400" : ""}`} />
+                <Bookmark className={`w-3.5 h-3.5 ${isBookmarked ? "fill-warn text-warn" : ""}`} />
               </button>
             )}
 
             {/* Status & Countdown Badge */}
-            <span className={`px-2.5 py-1 rounded-lg text-[11px] font-medium border backdrop-blur-md shadow-sm flex items-center gap-1.5 ${statusInfo.badgeClass}`}>
+            <span className={`px-2.5 py-1 rounded-full text-xs font-medium border backdrop-blur-md shadow-sm flex items-center gap-1.5 ${statusInfo.badgeClass}`}>
               <Clock className="w-3 h-3" />
               <span>{statusInfo.label}</span>
             </span>
@@ -133,48 +133,48 @@ export function CompetitionCard({
         
         <div className="space-y-2">
           {/* Organizer */}
-          <div className="flex items-center gap-1.5 text-xs text-indigo-600 dark:text-indigo-400 font-medium">
+          <div className="flex items-center gap-1.5 text-xs text-accent-text font-medium">
             <Building2 className="w-3.5 h-3.5 shrink-0" />
             <span className="truncate">{competition.organizer}</span>
             {competition.isVerified && (
               <span title="Verified Competition Source">
-                <ShieldCheck className="w-3.5 h-3.5 text-indigo-600 dark:text-indigo-400 shrink-0" />
+                <ShieldCheck className="w-3.5 h-3.5 text-accent-text shrink-0" />
               </span>
             )}
           </div>
 
           {/* Title */}
-          <h3 className="text-base font-bold text-slate-900 dark:text-slate-100 line-clamp-2 leading-snug group-hover:text-indigo-700 dark:group-hover:group-hover:text-indigo-300 transition-colors">
+          <h3 className="text-base font-bold text-fg line-clamp-2 leading-snug group-hover:text-accent-text transition-colors">
             {competition.title}
           </h3>
 
           {/* Description Preview */}
-          <p className="text-xs text-slate-600 dark:text-slate-400 line-clamp-2 leading-relaxed">
+          <p className="text-xs text-fg-muted line-clamp-2 leading-relaxed">
             {competition.description || "Automated Gemini extracted competition summary."}
           </p>
         </div>
 
         {/* Key Metrics Grid */}
-        <div className="pt-3 border-t border-slate-200/80 dark:border-slate-800/80 grid grid-cols-2 gap-2 text-xs">
+        <div className="pt-3 border-t border-line grid grid-cols-2 gap-2 text-xs">
           
           {/* Prize Pool */}
-          <div className="bg-slate-50 dark:bg-slate-950/60 p-2.5 rounded-xl border border-slate-200/60 dark:border-slate-800/60">
-            <div className="flex items-center gap-1 text-[11px] text-slate-600 dark:text-slate-400 mb-0.5">
-              <Trophy className="w-3 h-3 text-amber-600 dark:text-amber-400" />
+          <div className="bg-surface-alt p-2.5 rounded-xl border border-line">
+            <div className="flex items-center gap-1 text-xs text-fg-muted mb-0.5">
+              <Trophy className="w-3 h-3 text-warn" />
               <span>Prize Pool</span>
             </div>
-            <p className="font-bold text-amber-600 dark:text-amber-300 truncate">
+            <p className="font-bold text-warn truncate">
               {competition.prizePool || "TBA"}
             </p>
           </div>
 
           {/* Registration Deadline */}
-          <div className="bg-slate-50 dark:bg-slate-950/60 p-2.5 rounded-xl border border-slate-200/60 dark:border-slate-800/60">
-            <div className="flex items-center gap-1 text-[11px] text-slate-600 dark:text-slate-400 mb-0.5">
-              <Calendar className="w-3 h-3 text-indigo-600 dark:text-indigo-400" />
+          <div className="bg-surface-alt p-2.5 rounded-xl border border-line">
+            <div className="flex items-center gap-1 text-xs text-fg-muted mb-0.5">
+              <Calendar className="w-3 h-3 text-accent-text" />
               <span>Deadline</span>
             </div>
-            <p className="font-bold text-slate-800 dark:text-slate-200 truncate">
+            <p className="font-bold text-fg truncate">
               {formatDateString(competition.registrationDeadline)}
             </p>
           </div>
@@ -184,15 +184,15 @@ export function CompetitionCard({
       </div>
 
       {/* Card Footer Action Buttons */}
-      <div className="px-5 pb-5 pt-1 flex items-center justify-between gap-2 border-t border-slate-200/50 dark:border-slate-800/50 mt-1">
+      <div className="px-5 pb-5 pt-1 flex items-center justify-between gap-2 border-t border-line mt-1">
         
         <div className="flex items-center gap-1.5">
           {/* Detail Dialog Button */}
           <button
             onClick={() => onOpenDetail(competition)}
-            className="px-3 py-2 rounded-xl bg-slate-100 dark:bg-slate-800/80 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white text-xs font-semibold flex items-center gap-1.5 transition-all cursor-pointer"
+            className="px-3 py-2 rounded-xl bg-surface-alt hover:bg-line text-fg-muted hover:text-fg text-xs font-semibold flex items-center gap-1.5 transition-colors cursor-pointer active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/50"
           >
-            <Info className="w-3.5 h-3.5 text-indigo-500 dark:text-indigo-400" />
+            <Info className="w-3.5 h-3.5 text-accent-text" />
             <span>Details</span>
           </button>
 
@@ -200,7 +200,7 @@ export function CompetitionCard({
           <button
             onClick={handleCopyLink}
             title="Copy URL"
-            className="p-2 rounded-xl bg-slate-50 dark:bg-slate-900/50 hover:bg-slate-100 dark:hover:bg-slate-800 border border-slate-200 dark:border-slate-700/50 text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-all text-xs cursor-pointer"
+            className="p-2 rounded-xl bg-surface-alt hover:bg-line border border-line text-fg-muted hover:text-fg transition-colors text-xs cursor-pointer active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/50"
           >
             <Share2 className="w-3.5 h-3.5" />
           </button>
@@ -210,16 +210,16 @@ export function CompetitionCard({
             onClick={() => onReScrape(competition.sourceUrl)}
             disabled={isReScraping}
             title="Re-scrape with Gemini AI parser"
-            className="p-2 rounded-xl bg-slate-50 dark:bg-slate-900/50 hover:bg-indigo-50 dark:hover:bg-indigo-950/50 border border-slate-200 dark:border-slate-700/50 hover:border-indigo-200 dark:hover:border-indigo-800 text-slate-500 dark:text-slate-400 hover:text-indigo-600 dark:hover:text-indigo-300 transition-all text-xs cursor-pointer disabled:opacity-50"
+            className="p-2 rounded-xl bg-surface-alt hover:bg-accent-soft border border-line hover:border-accent/25 text-fg-muted hover:text-accent-text transition-colors text-xs cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/50"
           >
-            <RefreshCw className={`w-3.5 h-3.5 ${isReScraping ? "animate-spin text-indigo-500 dark:text-indigo-400" : ""}`} />
+            <RefreshCw className={`w-3.5 h-3.5 ${isReScraping ? "animate-spin text-accent-text" : ""}`} />
           </button>
 
           {onDelete && (
             <button
               onClick={() => onDelete(competition.id)}
               title="Delete from list"
-              className="p-2 rounded-xl bg-slate-50 dark:bg-slate-900/50 hover:bg-red-50 dark:hover:bg-red-950/50 border border-slate-200 dark:border-slate-700/50 hover:border-red-200 dark:hover:border-red-800/50 text-slate-500 hover:text-red-600 dark:hover:text-red-400 transition-all text-xs cursor-pointer"
+              className="p-2 rounded-xl bg-surface-alt hover:bg-danger/10 border border-line hover:border-danger/50 text-fg-muted hover:text-danger transition-colors text-xs cursor-pointer active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/50"
             >
               <Trash2 className="w-3.5 h-3.5" />
             </button>
@@ -231,7 +231,7 @@ export function CompetitionCard({
           href={competition.sourceUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="px-3.5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-semibold flex items-center gap-1.5 transition-all shadow-sm cursor-pointer"
+          className="px-3.5 py-2 rounded-xl bg-accent hover:bg-accent/90 text-accent-fg text-xs font-semibold flex items-center gap-1.5 transition-colors shadow-sm cursor-pointer active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/50"
         >
           <span>Official Site</span>
           <ExternalLink className="w-3 h-3" />
@@ -242,4 +242,3 @@ export function CompetitionCard({
     </div>
   );
 }
-
