@@ -1,29 +1,29 @@
-# Footer Redesign Implementation Plan
+# Full-Width Minimalist Footer Implementation Plan
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
-**Goal:** Redesign the footer in `app/page.tsx` into a clean, inset capsule card with brand mark, copyright, and system status indicator (without tech stack labels).
+**Goal:** Redesign the footer in `app/page.tsx` into a full-width (`w-full`) minimalist bar matching the Navbar's border and backdrop blur styling.
 
-**Architecture:** Modify the `footer` JSX structure at the bottom of `app/page.tsx`. Use an inset capsule card (`max-w-7xl mx-auto px-4 my-8` + `bg-surface-alt/70 border border-line rounded-2xl p-5 sm:p-6 backdrop-blur-sm shadow-sm`).
+**Architecture:** Modify the `footer` JSX structure at the bottom of `app/page.tsx`. Use a full-width wrapper (`w-full border-t border-line bg-surface/80 backdrop-blur-md py-4 mt-auto`) with a inner container (`max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs`).
 
 **Tech Stack:** Next.js 15 (App Router), React 19, Tailwind CSS v4, lucide-react, Vitest.
 
 ## Global Constraints
 
-- **Design tokens:** Use semantic tokens from `app/globals.css` (`bg-surface-alt`, `border-line`, `text-fg`, `text-fg-muted`, `text-fg-subtle`, `text-accent-text`, `text-ok`).
+- **Design tokens:** Use semantic tokens from `app/globals.css` (`bg-surface`, `bg-surface-alt`, `border-line`, `text-fg`, `text-fg-subtle`, `text-accent-text`, `text-ok`).
 - **No raw palette colors:** Enforced by `npm run lint:design`.
-- **Corner radius:** `rounded-2xl` for the footer capsule container, `rounded-full` for status dots.
+- **Corner radius:** `rounded-full` for status dots/capsules.
 
 ---
 
-### Task 1: Redesign Footer in `app/page.tsx`
+### Task 1: Update Footer in `app/page.tsx` to Full-Width Style
 
 **Files:**
-- Modify: `app/page.tsx:478-495`
+- Modify: `app/page.tsx:478-497`
 
 **Interfaces:**
 - Consumes: JSX markup in `app/page.tsx`
-- Produces: Redesigned footer section in `app/page.tsx`
+- Produces: Full-width minimalist footer section in `app/page.tsx`
 
 - [ ] **Step 1: Replace footer markup in `app/page.tsx`**
 
@@ -31,8 +31,8 @@ Replace the existing `<footer>` element in `app/page.tsx` with:
 
 ```tsx
       {/* Footer */}
-      <footer className="mt-auto max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full my-8">
-        <div className="bg-surface-alt/70 border border-line rounded-2xl p-5 sm:p-6 backdrop-blur-sm shadow-sm flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+      <footer className="mt-auto w-full border-t border-line bg-surface/80 backdrop-blur-md py-4">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
           <div className="flex flex-col sm:flex-row items-center gap-2 sm:gap-3 text-center sm:text-left">
             <div className="flex items-center gap-2">
               <Trophy className="w-4 h-4 text-accent-text" />
@@ -44,7 +44,7 @@ Replace the existing `<footer>` element in `app/page.tsx` with:
             <span className="text-fg-subtle">&copy; {new Date().getFullYear()} IT Compete Hub. All rights reserved.</span>
           </div>
 
-          <div className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface border border-line text-xs">
+          <div className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface-alt border border-line text-xs">
             <span className="w-2 h-2 rounded-full bg-ok animate-pulse" />
             <span className="text-fg-muted font-medium">All Systems Operational</span>
           </div>
@@ -56,7 +56,7 @@ Replace the existing `<footer>` element in `app/page.tsx` with:
 
 ```bash
 git add app/page.tsx
-git commit -m "refactor(footer): redesign footer into inset capsule card with live status indicator"
+git commit -m "refactor(footer): update footer to full-width minimalist style matching navbar"
 ```
 
 ---
@@ -90,5 +90,5 @@ Expected: `Compiled successfully`
 
 ```bash
 git add .
-git commit -m "test(footer): verify redesigned footer passes design linter, tsc, tests, and build"
+git commit -m "test(footer): verify full-width footer passes design linter, tsc, tests, and build"
 ```
