@@ -3,7 +3,6 @@
 import React from "react";
 import {
   Sparkles,
-  Bot,
   Database,
   Plus,
   RefreshCw,
@@ -43,11 +42,11 @@ export function Navbar({
   const { resolvedTheme, setTheme } = useTheme();
 
   return (
-    <header className="sticky top-0 z-40 border-b border-line/80 bg-surface/80 backdrop-blur-md">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5">
+    <header className="sticky top-0 z-40 border-b border-line bg-surface/80 backdrop-blur-md">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3">
         <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
 
-          {/* Brand Logo & Name */}
+          {/* Brand Logo & Title */}
           <div className="flex items-center gap-3">
             {/* brand gradient: fixed in both themes by design */}
             <div className="relative flex items-center justify-center w-10 h-10 rounded-xl bg-gradient-to-br from-[#6366f1] to-[#06b6d4] p-0.5 shadow-md shadow-accent/20">
@@ -56,21 +55,16 @@ export function Navbar({
               </div>
             </div>
             <div>
-              <div className="flex items-center gap-2">
-                <h1 className="text-xl font-bold tracking-tight text-fg font-sans">
-                  IT Compete<span className="text-accent-text">Hub</span>
-                </h1>
-                <span className="inline-flex items-center gap-1 text-xs font-mono font-medium px-2 py-0.5 rounded-full bg-accent-soft text-accent-text border border-accent/25">
-                  <Bot className="w-3 h-3 text-accent-text" /> AI Scraper
-                </span>
-              </div>
+              <h1 className="text-xl font-bold tracking-tight text-fg font-sans">
+                IT Compete<span className="text-accent-text">Hub</span>
+              </h1>
               <p className="text-xs text-fg-muted">
                 Automated IT Competition Aggregator & Gemini AI Parser
               </p>
             </div>
           </div>
 
-          {/* Quick Stats Badges */}
+          {/* Quick Metrics Capsules (Center) */}
           <div className="hidden lg:flex items-center gap-3">
             <div className="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-surface-alt border border-line text-xs">
               <span className="w-2 h-2 rounded-full bg-ok animate-pulse" />
@@ -83,13 +77,13 @@ export function Navbar({
             <div className="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-surface-alt border border-line text-xs">
               <Database className="w-3.5 h-3.5 text-fg-muted" />
               <span className="text-fg-muted">Engine:</span>
-              <span className="font-mono text-xs text-fg">
+              <span className="font-mono text-xs text-fg font-medium">
                 {isDbConnected ? "Neon Postgres" : "Local Store"}
               </span>
             </div>
           </div>
 
-          {/* Action CTAs */}
+          {/* Action Toolbar (Right) */}
           <div className="flex items-center gap-2">
 
             {/* Theme Toggle */}
@@ -102,14 +96,14 @@ export function Navbar({
               <Moon className="w-4 h-4 dark:hidden text-accent-text" />
             </button>
 
-            {/* Analytics Modal Button */}
+            {/* Analytics Button */}
             <button
               onClick={onOpenAnalyticsModal}
               title="View Aggregator Analytics"
-              className="p-2.5 rounded-xl bg-surface-alt hover:bg-line border border-line text-fg-muted hover:text-fg transition-all text-xs font-medium flex items-center gap-1.5 cursor-pointer shadow-sm active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/50"
+              className="p-2.5 sm:px-3 sm:py-2.5 rounded-xl bg-surface-alt hover:bg-line border border-line text-fg-muted hover:text-fg transition-colors text-xs font-medium flex items-center gap-1.5 cursor-pointer shadow-sm active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/50"
             >
               <BarChart3 className="w-4 h-4 text-accent-text" />
-              <span className="hidden md:inline font-medium">Stats</span>
+              <span className="hidden sm:inline font-medium">Stats</span>
             </button>
 
             {/* AI Recommender Button */}
@@ -117,7 +111,7 @@ export function Navbar({
               <button
                 onClick={onOpenRecommendationModal}
                 title="Get AI Competition Match Recommendations"
-                className="px-3 py-2.5 rounded-xl bg-accent-soft hover:bg-accent/15 border border-accent/25 text-accent-text transition-all text-xs font-medium flex items-center gap-1.5 cursor-pointer shadow-sm active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/50"
+                className="px-3 py-2.5 rounded-xl bg-accent-soft hover:bg-accent/15 border border-accent/25 text-accent-text transition-colors text-xs font-medium flex items-center gap-1.5 cursor-pointer shadow-sm active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/50"
               >
                 <Sparkles className="w-4 h-4 text-accent-text animate-pulse" />
                 <span className="hidden sm:inline font-medium">AI Match</span>
@@ -129,7 +123,7 @@ export function Navbar({
               onClick={onRefresh}
               disabled={isSyncing}
               title="Refresh competitions list"
-              className="p-2.5 rounded-xl bg-surface-alt hover:bg-line border border-line text-fg-muted hover:text-fg transition-all text-xs flex items-center justify-center disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer shadow-sm active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/50"
+              className="p-2.5 rounded-xl bg-surface-alt hover:bg-line border border-line text-fg-muted hover:text-fg transition-colors text-xs flex items-center justify-center disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer shadow-sm active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/50"
             >
               <RefreshCw className={`w-4 h-4 ${isSyncing ? "animate-spin text-accent-text" : ""}`} />
             </button>
@@ -137,16 +131,16 @@ export function Navbar({
             {/* Cron Modal Button */}
             <button
               onClick={onOpenCronModal}
-              className="px-3 py-2.5 rounded-xl bg-surface-alt hover:bg-line border border-line text-fg-muted hover:text-fg transition-all text-xs font-medium flex items-center gap-1.5 cursor-pointer shadow-sm active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/50"
+              className="px-3 py-2.5 rounded-xl bg-surface-alt hover:bg-line border border-line text-fg-muted hover:text-fg transition-colors text-xs font-medium flex items-center gap-1.5 cursor-pointer shadow-sm active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/50"
             >
               <Terminal className="w-3.5 h-3.5 text-fg-muted" />
               <span className="hidden sm:inline">Cron API</span>
             </button>
 
-            {/* Scrape URL Button */}
+            {/* Primary CTA Scrape URL Button */}
             <button
               onClick={onOpenScrapeModal}
-              className="px-4 py-2.5 rounded-xl bg-accent hover:bg-accent/90 text-accent-fg shadow-lg shadow-accent/20 transition-all text-xs font-semibold flex items-center gap-2 whitespace-nowrap cursor-pointer active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/50"
+              className="px-4 py-2.5 rounded-xl bg-accent hover:bg-accent/90 text-accent-fg shadow-lg shadow-accent/20 transition-colors text-xs font-semibold flex items-center gap-2 whitespace-nowrap cursor-pointer active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/50"
             >
               <Plus className="w-4 h-4 stroke-[2.5]" />
               <span className="hidden sm:inline">Scrape URL</span>
