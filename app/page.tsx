@@ -413,9 +413,9 @@ export default function HomePage() {
                 className="h-80 rounded-2xl bg-surface border border-line animate-pulse p-6 space-y-4"
               >
                 <div className="w-full h-32 bg-surface-alt rounded-xl" />
-                <div className="w-2/3 h-5 bg-surface-alt rounded-lg" />
-                <div className="w-full h-4 bg-surface-alt rounded-lg" />
-                <div className="w-1/2 h-4 bg-surface-alt rounded-lg" />
+                <div className="w-2/3 h-5 bg-surface-alt rounded-xl" />
+                <div className="w-full h-4 bg-surface-alt rounded-xl" />
+                <div className="w-1/2 h-4 bg-surface-alt rounded-xl" />
               </div>
             ))}
           </div>

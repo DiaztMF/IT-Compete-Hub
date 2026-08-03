@@ -6,15 +6,9 @@ import {
   Globe,
   Sparkles,
   Bot,
-  Database,
   CheckCircle2,
   AlertCircle,
   Loader2,
-  ArrowRight,
-  ExternalLink,
-  Code2,
-  Shield,
-  Trophy,
 } from "lucide-react";
 
 interface ScrapeDialogProps {
@@ -104,18 +98,18 @@ export function ScrapeDialog({
   };
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-50 dark:bg-slate-950/80 backdrop-blur-sm animate-in fade-in duration-200">
-      <div className="relative w-full max-w-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl shadow-2xl overflow-hidden">
+    <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#0f172a]/60 backdrop-blur-sm animate-in fade-in duration-200">
+      <div className="relative w-full max-w-xl bg-surface border border-line rounded-2xl shadow-2xl overflow-hidden">
         
         {/* Header */}
-        <div className="p-6 border-b border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950/50 flex items-center justify-between">
+        <div className="p-6 border-b border-line bg-surface-alt flex items-center justify-between">
           <div className="flex items-center gap-3">
-            <div className="p-2.5 rounded-xl bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 border border-indigo-300/20 dark:border-indigo-500/20">
+            <div className="p-2.5 rounded-xl bg-accent-soft text-accent-text border border-accent/25">
               <Bot className="w-5 h-5" />
             </div>
             <div>
-              <h2 className="text-lg font-bold text-white">Manual URL AI Scraper</h2>
-              <p className="text-xs text-slate-600 dark:text-slate-400">
+              <h2 className="text-lg font-bold text-fg">Manual URL AI Scraper</h2>
+              <p className="text-xs text-fg-muted">
                 Extract & store competition details from any website via Gemini AI
               </p>
             </div>
@@ -124,9 +118,10 @@ export function ScrapeDialog({
           <button
             onClick={onClose}
             disabled={isLoading}
-            className="p-2 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 hover:text-white transition-colors cursor-pointer disabled:opacity-50"
+            aria-label="Close dialog"
+            className="p-2 rounded-xl bg-surface-alt hover:bg-line text-fg-muted hover:text-fg transition-colors cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/50"
           >
-            <X className="w-5 h-5" />
+            <X className="w-4 h-4" />
           </button>
         </div>
 
@@ -135,7 +130,7 @@ export function ScrapeDialog({
           
           {/* Preset Buttons */}
           <div className="space-y-2">
-            <label className="text-xs font-mono font-semibold text-slate-600 dark:text-slate-400 uppercase tracking-wider">
+            <label className="text-xs font-mono font-semibold text-fg-muted uppercase tracking-wider">
               Quick Test Presets
             </label>
             <div className="grid grid-cols-2 gap-2">
@@ -147,12 +142,12 @@ export function ScrapeDialog({
                   onClick={() => {
                     setUrl(preset.url);
                   }}
-                  className="p-2.5 text-left rounded-xl bg-slate-50 dark:bg-slate-950/60 hover:bg-slate-100 dark:hover:hover:bg-slate-800 border border-slate-200/80 dark:border-slate-800/80 hover:border-indigo-300/40 dark:hover:border-indigo-500/40 transition-all group cursor-pointer disabled:opacity-50"
+                  className="p-2.5 text-left rounded-xl bg-surface-alt hover:bg-line border border-line transition-colors group cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/50 active:scale-[0.98]"
                 >
-                  <div className="text-xs font-semibold text-slate-800 dark:text-slate-200 group-hover:text-indigo-700 dark:group-hover:group-hover:text-indigo-300">
+                  <div className="text-xs font-semibold text-fg group-hover:text-accent-text transition-colors">
                     {preset.name}
                   </div>
-                  <div className="text-[11px] font-mono text-slate-500 dark:text-slate-500 truncate">
+                  <div className="text-xs font-mono text-fg-subtle truncate">
                     {preset.url}
                   </div>
                 </button>
@@ -169,8 +164,8 @@ export function ScrapeDialog({
             className="space-y-4"
           >
             <div className="space-y-2">
-              <label className="text-xs font-medium text-slate-700 dark:text-slate-300 flex items-center gap-1.5">
-                <Globe className="w-3.5 h-3.5 text-indigo-600 dark:text-indigo-400" />
+              <label className="text-xs font-medium text-fg flex items-center gap-1.5">
+                <Globe className="w-3.5 h-3.5 text-accent-text" />
                 Target Competition Web URL
               </label>
               <div className="relative">
@@ -181,45 +176,45 @@ export function ScrapeDialog({
                   placeholder="https://example-competition.com/hackathon-2026"
                   required
                   disabled={isLoading}
-                  className="w-full px-4 py-3 bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 rounded-xl text-slate-900 dark:text-slate-100 placeholder:text-slate-600 focus:outline-none focus:ring-2 focus:ring-indigo-500/50 focus:border-indigo-500 font-mono text-xs"
+                  className="w-full px-4 py-3 bg-surface-alt border border-line rounded-xl text-fg placeholder:text-fg-subtle focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/50 focus-visible:border-accent font-mono text-xs"
                 />
               </div>
             </div>
 
             {/* Error banner */}
             {errorMsg && (
-              <div className="p-3 bg-red-950/50 border border-red-800/50 rounded-xl text-xs text-red-300 flex items-center gap-2">
-                <AlertCircle className="w-4 h-4 text-red-400 shrink-0" />
+              <div className="p-3 bg-danger/10 border border-danger/50 rounded-xl text-xs text-danger flex items-center gap-2">
+                <AlertCircle className="w-4 h-4 text-danger shrink-0" />
                 <span>{errorMsg}</span>
               </div>
             )}
 
             {/* Step Progress Visualizer when loading */}
             {isLoading && (
-              <div className="p-4 bg-slate-50 dark:bg-slate-950/80 border border-slate-200 dark:border-slate-800 rounded-xl space-y-3">
-                <div className="text-xs font-mono font-semibold text-indigo-600 dark:text-indigo-400 flex items-center gap-2">
+              <div className="p-4 bg-surface-alt border border-line rounded-xl space-y-3">
+                <div className="text-xs font-mono font-semibold text-accent-text flex items-center gap-2">
                   <Loader2 className="w-3.5 h-3.5 animate-spin" />
                   Gemini AI Extraction Pipeline Running...
                 </div>
 
                 <div className="space-y-2 text-xs">
-                  <div className={`flex items-center gap-2 ${activeStep >= 1 ? "text-slate-800 dark:text-slate-200" : "text-slate-600"}`}>
-                    <CheckCircle2 className={`w-3.5 h-3.5 ${activeStep >= 1 ? "text-emerald-400" : "text-slate-700"}`} />
+                  <div className={`flex items-center gap-2 ${activeStep >= 1 ? "text-fg" : "text-fg-subtle"}`}>
+                    <CheckCircle2 className={`w-3.5 h-3.5 ${activeStep >= 1 ? "text-ok" : "text-fg-subtle"}`} />
                     <span>1. Fetching web HTML DOM</span>
                   </div>
 
-                  <div className={`flex items-center gap-2 ${activeStep >= 2 ? "text-slate-800 dark:text-slate-200" : "text-slate-600"}`}>
-                    <CheckCircle2 className={`w-3.5 h-3.5 ${activeStep >= 2 ? "text-emerald-400" : "text-slate-700"}`} />
+                  <div className={`flex items-center gap-2 ${activeStep >= 2 ? "text-fg" : "text-fg-subtle"}`}>
+                    <CheckCircle2 className={`w-3.5 h-3.5 ${activeStep >= 2 ? "text-ok" : "text-fg-subtle"}`} />
                     <span>2. Stripping tags & cleaning text with Cheerio</span>
                   </div>
 
-                  <div className={`flex items-center gap-2 ${activeStep >= 3 ? "text-slate-800 dark:text-slate-200" : "text-slate-600"}`}>
-                    <CheckCircle2 className={`w-3.5 h-3.5 ${activeStep >= 3 ? "text-indigo-600 dark:text-indigo-400 animate-pulse" : "text-slate-700"}`} />
+                  <div className={`flex items-center gap-2 ${activeStep >= 3 ? "text-fg" : "text-fg-subtle"}`}>
+                    <CheckCircle2 className={`w-3.5 h-3.5 ${activeStep >= 3 ? "text-accent-text animate-pulse" : "text-fg-subtle"}`} />
                     <span>3. Running Gemini 3.6 Flash Structured Parser</span>
                   </div>
 
-                  <div className={`flex items-center gap-2 ${activeStep >= 4 ? "text-slate-800 dark:text-slate-200" : "text-slate-600"}`}>
-                    <CheckCircle2 className={`w-3.5 h-3.5 ${activeStep >= 4 ? "text-emerald-400" : "text-slate-700"}`} />
+                  <div className={`flex items-center gap-2 ${activeStep >= 4 ? "text-fg" : "text-fg-subtle"}`}>
+                    <CheckCircle2 className={`w-3.5 h-3.5 ${activeStep >= 4 ? "text-ok" : "text-fg-subtle"}`} />
                     <span>4. Storing / Upserting into Neon Postgres DB</span>
                   </div>
                 </div>
@@ -232,7 +227,7 @@ export function ScrapeDialog({
                 type="button"
                 onClick={onClose}
                 disabled={isLoading}
-                className="px-4 py-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:hover:bg-slate-700 text-slate-700 dark:text-slate-300 text-xs font-medium transition-colors cursor-pointer disabled:opacity-50"
+                className="px-4 py-2.5 rounded-xl bg-surface-alt hover:bg-line border border-line text-fg-muted hover:text-fg text-xs font-medium transition-colors cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/50"
               >
                 Cancel
               </button>
@@ -240,7 +235,7 @@ export function ScrapeDialog({
               <button
                 type="submit"
                 disabled={isLoading || !url.trim()}
-                className="px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-semibold shadow-lg shadow-indigo-600/25 transition-all flex items-center gap-2 cursor-pointer disabled:opacity-50"
+                className="px-5 py-2.5 rounded-xl bg-accent hover:bg-accent/90 text-accent-fg text-xs font-semibold shadow-lg shadow-accent/20 transition-colors flex items-center gap-2 cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/50"
               >
                 {isLoading ? (
                   <>

@@ -8,7 +8,6 @@ import {
   Sparkles,
   X,
   Bot,
-  Zap,
   Trophy,
   ExternalLink,
   ChevronRight,
@@ -86,25 +85,25 @@ export function RecommendationDialog({
   };
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-50 dark:bg-slate-950/80 backdrop-blur-md animate-in fade-in duration-200">
+    <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#0f172a]/60 backdrop-blur-sm animate-in fade-in duration-200">
       
       {/* Dialog Container */}
-      <div className="relative w-full max-w-3xl max-h-[90vh] flex flex-col rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-2xl overflow-hidden">
+      <div className="relative w-full max-w-3xl max-h-[90vh] flex flex-col rounded-2xl bg-surface border border-line shadow-2xl overflow-hidden">
         
         {/* Header */}
-        <div className="p-6 border-b border-slate-200/80 dark:border-slate-800/80 bg-gradient-to-r from-slate-900 via-indigo-950/30 to-slate-900 flex items-center justify-between">
+        <div className="p-6 border-b border-line bg-surface-alt flex items-center justify-between">
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-2xl bg-indigo-500/10 border border-indigo-300/20 dark:border-indigo-500/20 flex items-center justify-center text-indigo-600 dark:text-indigo-400">
+            <div className="w-10 h-10 rounded-xl bg-accent-soft border border-accent/25 flex items-center justify-center text-accent-text">
               <Bot className="w-5 h-5" />
             </div>
             <div>
-              <h3 className="text-lg font-bold text-white flex items-center gap-2">
+              <h3 className="text-lg font-bold text-fg flex items-center gap-2">
                 <span>AI Competition Recommender</span>
-                <span className="px-2 py-0.5 rounded-full bg-indigo-500/20 text-indigo-700 dark:text-indigo-300 text-[10px] font-mono border border-indigo-300/30 dark:border-indigo-500/30">
+                <span className="px-2 py-0.5 rounded-full bg-accent-soft text-accent-text text-xs font-mono border border-accent/25">
                   Gemini 3.6 Flash
                 </span>
               </h3>
-              <p className="text-xs text-slate-600 dark:text-slate-400">
+              <p className="text-xs text-fg-muted">
                 Describe your tech stack or interests to get personalized hackathon & contest matches.
               </p>
             </div>
@@ -112,20 +111,21 @@ export function RecommendationDialog({
 
           <button
             onClick={onClose}
-            className="p-2 rounded-xl bg-slate-100/60 dark:bg-slate-800/60 hover:bg-slate-100 dark:hover:hover:bg-slate-800 text-slate-600 dark:text-slate-400 hover:text-white transition-colors cursor-pointer"
+            aria-label="Close dialog"
+            className="p-2 rounded-xl bg-surface-alt hover:bg-line text-fg-muted hover:text-fg transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/50"
           >
             <X className="w-4 h-4" />
           </button>
         </div>
 
         {/* Dialog Content Body */}
-        <div className="p-6 overflow-y-auto space-y-6 flex-1">
+        <div className="p-6 overflow-y-auto space-y-6 flex-1 text-sm">
           
           {/* Skill Profile Input Area */}
           <div className="space-y-3">
-            <label className="text-xs font-semibold text-slate-700 dark:text-slate-300 flex items-center justify-between">
+            <label className="text-xs font-semibold text-fg flex items-center justify-between">
               <span>Your Skills & Tech Preferences:</span>
-              <span className="text-[11px] text-slate-500 dark:text-slate-500">e.g. React 19, Python, CTF, Algorithms</span>
+              <span className="text-xs text-fg-subtle font-mono">e.g. React 19, Python, CTF, Algorithms</span>
             </label>
 
             <textarea
@@ -133,12 +133,12 @@ export function RecommendationDialog({
               onChange={(e) => setUserProfile(e.target.value)}
               placeholder="e.g., Senior Frontend Engineer with experience in Next.js, Tailwind, and building AI tools..."
               rows={2}
-              className="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 focus:border-indigo-500 text-slate-800 dark:text-slate-200 text-xs placeholder:text-slate-600 focus:outline-none transition-colors"
+              className="w-full px-4 py-3 rounded-xl bg-surface-alt border border-line focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/50 focus-visible:border-accent text-fg text-xs placeholder:text-fg-subtle transition-colors"
             />
 
             {/* Presets */}
             <div className="space-y-1.5">
-              <span className="text-[11px] text-slate-600 dark:text-slate-400 font-medium">Quick Skill Presets:</span>
+              <span className="text-xs text-fg-muted font-medium">Quick Skill Presets:</span>
               <div className="flex flex-wrap gap-1.5">
                 {SKILL_PRESETS.map((preset) => (
                   <button
@@ -147,7 +147,7 @@ export function RecommendationDialog({
                       setUserProfile(preset);
                       handleGetRecommendations(preset);
                     }}
-                    className="px-2.5 py-1 rounded-xl bg-slate-100/60 dark:bg-slate-800/60 hover:bg-indigo-50/80 dark:hover:bg-indigo-950/80 border border-slate-200 dark:border-slate-800 hover:border-indigo-300/40 dark:hover:border-indigo-500/40 text-slate-700 dark:text-slate-300 hover:text-indigo-700 dark:hover:hover:text-indigo-300 text-[11px] font-medium transition-all cursor-pointer"
+                    className="px-3 py-1 rounded-xl bg-surface-alt hover:bg-accent-soft border border-line hover:border-accent/25 text-fg-muted hover:text-accent-text text-xs font-medium transition-colors cursor-pointer active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/50"
                   >
                     {preset}
                   </button>
@@ -159,7 +159,7 @@ export function RecommendationDialog({
             <button
               onClick={() => handleGetRecommendations()}
               disabled={isLoading}
-              className="w-full py-3 rounded-2xl bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-semibold shadow-lg shadow-indigo-600/25 transition-all flex items-center justify-center gap-2 cursor-pointer disabled:opacity-50"
+              className="w-full py-3 rounded-xl bg-accent hover:bg-accent/90 text-accent-fg text-xs font-semibold shadow-lg shadow-accent/20 transition-colors flex items-center justify-center gap-2 cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/50"
             >
               {isLoading ? (
                 <>
@@ -177,10 +177,10 @@ export function RecommendationDialog({
 
           {/* Results List */}
           {hasSearched && (
-            <div className="space-y-4 pt-4 border-t border-slate-200/80 dark:border-slate-800/80">
+            <div className="space-y-4 pt-4 border-t border-line">
               <div className="flex items-center justify-between">
-                <h4 className="text-xs font-bold text-slate-800 dark:text-slate-200 uppercase tracking-wider font-mono flex items-center gap-2">
-                  <Trophy className="w-4 h-4 text-amber-600 dark:text-amber-400" />
+                <h4 className="text-xs font-bold text-fg uppercase tracking-wider font-mono flex items-center gap-2">
+                  <Trophy className="w-4 h-4 text-warn" />
                   <span>AI Recommended Matches ({recommendations.length})</span>
                 </h4>
               </div>
@@ -194,24 +194,24 @@ export function RecommendationDialog({
                     return (
                       <div
                         key={rec.sourceUrl}
-                        className="p-4 rounded-2xl bg-slate-50 dark:bg-slate-950/70 border border-slate-200 dark:border-slate-800 hover:border-indigo-300/40 dark:hover:border-indigo-500/40 transition-all flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 group"
+                        className="p-4 rounded-xl bg-surface-alt border border-line hover:border-accent/40 transition-colors flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 group"
                       >
                         <div className="space-y-1.5 flex-1">
                           <div className="flex items-center gap-2">
-                            <span className="px-2.5 py-0.5 rounded-lg bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-[11px] font-bold">
+                            <span className="px-2.5 py-0.5 rounded-full bg-ok/15 border border-ok/30 text-ok text-xs font-bold font-mono">
                               {rec.matchScore}% Match
                             </span>
-                            <span className="text-[11px] text-slate-600 dark:text-slate-400 font-medium">
+                            <span className="text-xs text-fg-subtle font-medium">
                               {comp.category} &bull; {comp.organizer}
                             </span>
                           </div>
 
-                          <h5 className="text-sm font-bold text-slate-900 dark:text-slate-100 group-hover:text-indigo-700 dark:group-hover:group-hover:text-indigo-300 transition-colors">
+                          <h5 className="text-sm font-bold text-fg group-hover:text-accent-text transition-colors">
                             {comp.title}
                           </h5>
 
-                          <p className="text-xs text-slate-600 dark:text-slate-400 flex items-start gap-1.5">
-                            <CheckCircle2 className="w-3.5 h-3.5 text-indigo-600 dark:text-indigo-400 shrink-0 mt-0.5" />
+                          <p className="text-xs text-fg-muted flex items-start gap-1.5">
+                            <CheckCircle2 className="w-3.5 h-3.5 text-accent-text shrink-0 mt-0.5" />
                             <span>{rec.matchReason}</span>
                           </p>
                         </div>
@@ -222,7 +222,7 @@ export function RecommendationDialog({
                               onClose();
                               onOpenDetail(comp);
                             }}
-                            className="px-3 py-2 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:hover:bg-slate-700 text-slate-800 dark:text-slate-200 text-xs font-semibold flex items-center gap-1 transition-colors cursor-pointer"
+                            className="px-3 py-2 rounded-xl bg-surface-alt hover:bg-line border border-line text-fg-muted hover:text-fg text-xs font-semibold flex items-center gap-1 transition-colors cursor-pointer active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/50"
                           >
                             <span>Details</span>
                             <ChevronRight className="w-3.5 h-3.5" />
@@ -232,7 +232,7 @@ export function RecommendationDialog({
                             href={comp.sourceUrl}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="p-2 rounded-xl bg-indigo-600/80 hover:bg-indigo-500 text-white text-xs font-semibold transition-colors cursor-pointer"
+                            className="p-2 rounded-xl bg-accent hover:bg-accent/90 text-accent-fg text-xs font-semibold transition-colors cursor-pointer active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/50"
                             title="Open Official Site"
                           >
                             <ExternalLink className="w-3.5 h-3.5" />
@@ -243,7 +243,7 @@ export function RecommendationDialog({
                   })}
                 </div>
               ) : (
-                <div className="p-8 text-center bg-slate-50 dark:bg-slate-950/40 rounded-2xl border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-400 text-xs">
+                <div className="p-8 text-center bg-surface-alt rounded-xl border border-line text-fg-subtle text-xs">
                   No direct matching competitions found for this query. Try choosing another skill preset above.
                 </div>
               )}
