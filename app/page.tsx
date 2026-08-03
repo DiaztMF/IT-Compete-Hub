@@ -476,8 +476,8 @@ export default function HomePage() {
       </main>
 
       {/* Footer */}
-      <footer className="mt-auto max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full my-8">
-        <div className="bg-surface-alt/70 border border-line rounded-2xl p-5 sm:p-6 backdrop-blur-sm shadow-sm flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+      <footer className="mt-auto w-full border-t border-line bg-surface/80 backdrop-blur-md py-4">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
           <div className="flex flex-col sm:flex-row items-center gap-2 sm:gap-3 text-center sm:text-left">
             <div className="flex items-center gap-2">
               <Trophy className="w-4 h-4 text-accent-text" />
@@ -489,7 +489,7 @@ export default function HomePage() {
             <span className="text-fg-subtle">&copy; {new Date().getFullYear()} IT Compete Hub. All rights reserved.</span>
           </div>
 
-          <div className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface border border-line text-xs">
+          <div className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface-alt border border-line text-xs">
             <span className="w-2 h-2 rounded-full bg-ok animate-pulse" />
             <span className="text-fg-muted font-medium">All Systems Operational</span>
           </div>
