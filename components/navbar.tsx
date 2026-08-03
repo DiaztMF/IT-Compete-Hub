@@ -1,9 +1,8 @@
 "use client";
 
-import React from "react";
+import React, { useState, useRef, useEffect } from "react";
 import {
   Sparkles,
-  Database,
   Plus,
   RefreshCw,
   Trophy,
@@ -11,6 +10,7 @@ import {
   BarChart3,
   Moon,
   Sun,
+  MoreHorizontal,
 } from "lucide-react";
 import { useTheme } from "next-themes";
 
@@ -40,114 +40,121 @@ export function Navbar({
   isSyncing,
 }: NavbarProps) {
   const { resolvedTheme, setTheme } = useTheme();
+  const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const menuRef = useRef<HTMLDivElement>(null);
+
+  // Close dropdown on click outside
+  useEffect(() => {
+    function handleClickOutside(event: MouseEvent) {
+      if (menuRef.current && !menuRef.current.contains(event.target as Node)) {
+        setIsMenuOpen(false);
+      }
+    }
+    document.addEventListener("mousedown", handleClickOutside);
+    return () => document.removeEventListener("mousedown", handleClickOutside);
+  }, []);
 
   return (
     <header className="sticky top-0 z-40 border-b border-line bg-surface/80 backdrop-blur-md">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3">
-        <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex items-center justify-between">
 
-          {/* Brand Logo & Title */}
-          <div className="flex items-center gap-3">
-            {/* brand gradient: fixed in both themes by design */}
-            <div className="relative flex items-center justify-center w-10 h-10 rounded-xl bg-gradient-to-br from-[#6366f1] to-[#06b6d4] p-0.5 shadow-md shadow-accent/20">
-              <div className="w-full h-full bg-surface rounded-[10px] flex items-center justify-center">
-                <Trophy className="w-5 h-5 text-accent-text" />
+        {/* Brand Logo & Name (Simplified) */}
+        <div className="flex items-center gap-3">
+          <div className="relative flex items-center justify-center w-9 h-9 rounded-xl bg-gradient-to-br from-[#6366f1] to-[#06b6d4] p-0.5 shadow-md shadow-accent/20">
+            <div className="w-full h-full bg-surface rounded-[10px] flex items-center justify-center">
+              <Trophy className="w-4 h-4 text-accent-text" />
+            </div>
+          </div>
+          <h1 className="text-lg font-bold tracking-tight text-fg font-sans">
+            IT Compete<span className="text-accent-text">Hub</span>
+          </h1>
+        </div>
+
+        {/* Action Toolbar (Right) */}
+        <div className="flex items-center gap-2">
+
+          {/* AI Recommender Button */}
+          {onOpenRecommendationModal && (
+            <button
+              onClick={onOpenRecommendationModal}
+              title="Get AI Competition Match Recommendations"
+              className="px-3 py-2 rounded-xl bg-accent-soft hover:bg-accent/15 border border-accent/25 text-accent-text transition-colors text-xs font-medium flex items-center gap-1.5 cursor-pointer shadow-sm active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/50"
+            >
+              <Sparkles className="w-4 h-4 text-accent-text animate-pulse" />
+              <span className="font-medium">AI Match</span>
+            </button>
+          )}
+
+          {/* Primary CTA Scrape URL Button */}
+          <button
+            onClick={onOpenScrapeModal}
+            className="px-4 py-2 rounded-xl bg-accent hover:bg-accent/90 text-accent-fg shadow-lg shadow-accent/20 transition-colors text-xs font-semibold flex items-center gap-2 whitespace-nowrap cursor-pointer active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/50"
+          >
+            <Plus className="w-4 h-4 stroke-[2.5]" />
+            <span className="hidden sm:inline">Scrape URL</span>
+          </button>
+
+          {/* Theme Toggle */}
+          <button
+            onClick={() => setTheme(resolvedTheme === "dark" ? "light" : "dark")}
+            aria-label="Toggle colour theme"
+            className="p-2 rounded-xl bg-surface-alt hover:bg-line border border-line text-fg-muted hover:text-fg transition-colors flex items-center justify-center cursor-pointer active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/50"
+          >
+            <Sun className="w-4 h-4 hidden dark:block text-warn" />
+            <Moon className="w-4 h-4 dark:hidden text-accent-text" />
+          </button>
+
+          {/* Tools Overflow Menu */}
+          <div className="relative" ref={menuRef}>
+            <button
+              onClick={() => setIsMenuOpen(!isMenuOpen)}
+              aria-label="More tools menu"
+              title="More Options"
+              className="p-2 rounded-xl bg-surface-alt hover:bg-line border border-line text-fg-muted hover:text-fg transition-colors flex items-center justify-center cursor-pointer active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/50"
+            >
+              <MoreHorizontal className="w-4 h-4" />
+            </button>
+
+            {isMenuOpen && (
+              <div className="absolute right-0 mt-2 w-48 bg-surface border border-line rounded-xl shadow-xl p-1 z-50 animate-in fade-in zoom-in-95 duration-150">
+                <button
+                  onClick={() => {
+                    setIsMenuOpen(false);
+                    onOpenAnalyticsModal();
+                  }}
+                  className="w-full px-3 py-2 rounded-lg text-xs text-fg-muted hover:text-fg hover:bg-surface-alt flex items-center gap-2 transition-colors text-left cursor-pointer"
+                >
+                  <BarChart3 className="w-4 h-4 text-accent-text" />
+                  <span>Stats & Analytics</span>
+                </button>
+
+                <button
+                  onClick={() => {
+                    onRefresh();
+                  }}
+                  disabled={isSyncing}
+                  className="w-full px-3 py-2 rounded-lg text-xs text-fg-muted hover:text-fg hover:bg-surface-alt flex items-center gap-2 transition-colors text-left disabled:opacity-50 cursor-pointer"
+                >
+                  <RefreshCw className={`w-4 h-4 ${isSyncing ? "animate-spin text-accent-text" : ""}`} />
+                  <span>Refresh Data</span>
+                </button>
+
+                <button
+                  onClick={() => {
+                    setIsMenuOpen(false);
+                    onOpenCronModal();
+                  }}
+                  className="w-full px-3 py-2 rounded-lg text-xs text-fg-muted hover:text-fg hover:bg-surface-alt flex items-center gap-2 transition-colors text-left cursor-pointer"
+                >
+                  <Terminal className="w-4 h-4 text-fg-muted" />
+                  <span>Cron API Endpoint</span>
+                </button>
               </div>
-            </div>
-            <div>
-              <h1 className="text-xl font-bold tracking-tight text-fg font-sans">
-                IT Compete<span className="text-accent-text">Hub</span>
-              </h1>
-              <p className="text-xs text-fg-muted">
-                Automated IT Competition Aggregator & Gemini AI Parser
-              </p>
-            </div>
-          </div>
-
-          {/* Quick Metrics Capsules (Center) */}
-          <div className="hidden lg:flex items-center gap-3">
-            <div className="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-surface-alt border border-line text-xs">
-              <span className="w-2 h-2 rounded-full bg-ok animate-pulse" />
-              <span className="text-fg-muted">Active Competitions:</span>
-              <span className="font-semibold text-ok">{activeCount}</span>
-              <span className="text-fg-subtle">/</span>
-              <span className="text-fg-muted">{totalCount} total</span>
-            </div>
-
-            <div className="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-surface-alt border border-line text-xs">
-              <Database className="w-3.5 h-3.5 text-fg-muted" />
-              <span className="text-fg-muted">Engine:</span>
-              <span className="font-mono text-xs text-fg font-medium">
-                {isDbConnected ? "Neon Postgres" : "Local Store"}
-              </span>
-            </div>
-          </div>
-
-          {/* Action Toolbar (Right) */}
-          <div className="flex items-center gap-2">
-
-            {/* Theme Toggle */}
-            <button
-              onClick={() => setTheme(resolvedTheme === "dark" ? "light" : "dark")}
-              aria-label="Toggle colour theme"
-              className="p-2.5 rounded-xl bg-surface-alt hover:bg-line border border-line text-fg-muted hover:text-fg transition-colors flex items-center justify-center cursor-pointer active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/50"
-            >
-              <Sun className="w-4 h-4 hidden dark:block text-warn" />
-              <Moon className="w-4 h-4 dark:hidden text-accent-text" />
-            </button>
-
-            {/* Analytics Button */}
-            <button
-              onClick={onOpenAnalyticsModal}
-              title="View Aggregator Analytics"
-              className="p-2.5 sm:px-3 sm:py-2.5 rounded-xl bg-surface-alt hover:bg-line border border-line text-fg-muted hover:text-fg transition-colors text-xs font-medium flex items-center gap-1.5 cursor-pointer shadow-sm active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/50"
-            >
-              <BarChart3 className="w-4 h-4 text-accent-text" />
-              <span className="hidden sm:inline font-medium">Stats</span>
-            </button>
-
-            {/* AI Recommender Button */}
-            {onOpenRecommendationModal && (
-              <button
-                onClick={onOpenRecommendationModal}
-                title="Get AI Competition Match Recommendations"
-                className="px-3 py-2.5 rounded-xl bg-accent-soft hover:bg-accent/15 border border-accent/25 text-accent-text transition-colors text-xs font-medium flex items-center gap-1.5 cursor-pointer shadow-sm active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/50"
-              >
-                <Sparkles className="w-4 h-4 text-accent-text animate-pulse" />
-                <span className="hidden sm:inline font-medium">AI Match</span>
-              </button>
             )}
-
-            {/* Refresh Button */}
-            <button
-              onClick={onRefresh}
-              disabled={isSyncing}
-              title="Refresh competitions list"
-              className="p-2.5 rounded-xl bg-surface-alt hover:bg-line border border-line text-fg-muted hover:text-fg transition-colors text-xs flex items-center justify-center disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer shadow-sm active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/50"
-            >
-              <RefreshCw className={`w-4 h-4 ${isSyncing ? "animate-spin text-accent-text" : ""}`} />
-            </button>
-
-            {/* Cron Modal Button */}
-            <button
-              onClick={onOpenCronModal}
-              className="px-3 py-2.5 rounded-xl bg-surface-alt hover:bg-line border border-line text-fg-muted hover:text-fg transition-colors text-xs font-medium flex items-center gap-1.5 cursor-pointer shadow-sm active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/50"
-            >
-              <Terminal className="w-3.5 h-3.5 text-fg-muted" />
-              <span className="hidden sm:inline">Cron API</span>
-            </button>
-
-            {/* Primary CTA Scrape URL Button */}
-            <button
-              onClick={onOpenScrapeModal}
-              className="px-4 py-2.5 rounded-xl bg-accent hover:bg-accent/90 text-accent-fg shadow-lg shadow-accent/20 transition-colors text-xs font-semibold flex items-center gap-2 whitespace-nowrap cursor-pointer active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/50"
-            >
-              <Plus className="w-4 h-4 stroke-[2.5]" />
-              <span className="hidden sm:inline">Scrape URL</span>
-            </button>
           </div>
 
         </div>
+
       </div>
     </header>
   );
