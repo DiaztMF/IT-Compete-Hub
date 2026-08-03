@@ -122,7 +122,7 @@ export function Navbar({
                     setIsMenuOpen(false);
                     onOpenAnalyticsModal();
                   }}
-                  className="w-full px-3 py-2 rounded-lg text-xs text-fg-muted hover:text-fg hover:bg-surface-alt flex items-center gap-2 transition-colors text-left cursor-pointer"
+                  className="w-full px-3 py-2 rounded-xl text-xs text-fg-muted hover:text-fg hover:bg-surface-alt flex items-center gap-2 transition-colors text-left cursor-pointer"
                 >
                   <BarChart3 className="w-4 h-4 text-accent-text" />
                   <span>Stats & Analytics</span>
@@ -133,7 +133,7 @@ export function Navbar({
                     onRefresh();
                   }}
                   disabled={isSyncing}
-                  className="w-full px-3 py-2 rounded-lg text-xs text-fg-muted hover:text-fg hover:bg-surface-alt flex items-center gap-2 transition-colors text-left disabled:opacity-50 cursor-pointer"
+                  className="w-full px-3 py-2 rounded-xl text-xs text-fg-muted hover:text-fg hover:bg-surface-alt flex items-center gap-2 transition-colors text-left disabled:opacity-50 cursor-pointer"
                 >
                   <RefreshCw className={`w-4 h-4 ${isSyncing ? "animate-spin text-accent-text" : ""}`} />
                   <span>Refresh Data</span>
@@ -144,7 +144,7 @@ export function Navbar({
                     setIsMenuOpen(false);
                     onOpenCronModal();
                   }}
-                  className="w-full px-3 py-2 rounded-lg text-xs text-fg-muted hover:text-fg hover:bg-surface-alt flex items-center gap-2 transition-colors text-left cursor-pointer"
+                  className="w-full px-3 py-2 rounded-xl text-xs text-fg-muted hover:text-fg hover:bg-surface-alt flex items-center gap-2 transition-colors text-left cursor-pointer"
                 >
                   <Terminal className="w-4 h-4 text-fg-muted" />
                   <span>Cron API Endpoint</span>
