@@ -119,3 +119,13 @@
 ::-webkit-scrollbar-thumb:hover {
   background: var(--t-fg-subtle);
 }
+
+/* Horizontal filter rails scroll but should not show a bar. */
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
