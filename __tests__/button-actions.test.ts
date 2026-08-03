@@ -9,40 +9,36 @@ import {
 
 const mockCompetitions: Competition[] = [
   {
-    id: "1",
+    id: 1,
     title: "Hackathon Web Dev 2026",
     description: "Build modern web apps with AI",
     organizer: "Tech Corp",
     category: "Web Dev",
-    registrationDeadline: "2026-12-31",
-    eventDate: "2027-01-15",
-    location: "Jakarta",
+    registrationDeadline: new Date("2026-12-31"),
+    eventDate: new Date("2027-01-15"),
     fee: "Free",
     prizePool: "$10,000",
-    url: "https://example.com/web-dev",
     imageUrl: null,
     sourceUrl: "https://example.com/web-dev",
-    parsedAt: new Date("2026-01-01"),
-    rawHtml: null,
-    vectorEmbedding: null,
+    isVerified: true,
+    lastScrapedAt: new Date("2026-01-01"),
+    createdAt: new Date("2026-01-01"),
   },
   {
-    id: "2",
+    id: 2,
     title: "Cyber Security CTF",
     description: "Capture the flag security competition",
     organizer: "Sec Club",
     category: "Cyber Security",
-    registrationDeadline: "2020-01-01",
-    eventDate: "2020-01-10",
-    location: "Online",
+    registrationDeadline: new Date("2020-01-01"),
+    eventDate: new Date("2020-01-10"),
     fee: "$50",
     prizePool: "$5,000",
-    url: "https://example.com/ctf",
     imageUrl: null,
     sourceUrl: "https://example.com/ctf",
-    parsedAt: new Date("2026-01-01"),
-    rawHtml: null,
-    vectorEmbedding: null,
+    isVerified: true,
+    lastScrapedAt: new Date("2026-01-01"),
+    createdAt: new Date("2026-01-01"),
   },
 ];
 
@@ -118,7 +114,7 @@ describe("Button Actions & Handler Logic Verification", () => {
       const category = "Web Dev";
       const filtered = mockCompetitions.filter((c) => c.category === category);
       expect(filtered).toHaveLength(1);
-      expect(filtered[0].id).toBe("1");
+      expect(filtered[0].id).toBe(1);
     });
 
     it("triggers Export CSV button download", () => {
@@ -154,10 +150,10 @@ describe("Button Actions & Handler Logic Verification", () => {
     });
 
     it("toggles bookmark state correctly", () => {
-      const bookmarkedIds = new Set<string>();
+      const bookmarkedIds = new Set<number>();
       
       // Toggle bookmark ON
-      const id = "1";
+      const id = 1;
       if (bookmarkedIds.has(id)) {
         bookmarkedIds.delete(id);
       } else {
