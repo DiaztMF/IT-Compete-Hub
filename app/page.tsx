@@ -476,19 +476,22 @@ export default function HomePage() {
       </main>
 
       {/* Footer */}
-      <footer className="mt-auto border-t border-line bg-surface py-6 text-center text-xs text-fg-subtle">
-        <div className="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-3">
-          <div className="flex items-center gap-2">
-            <Trophy className="w-4 h-4 text-accent-text" />
-            <span className="font-semibold text-fg">IT Compete Hub</span>
-            <span>&copy; {new Date().getFullYear()}</span>
+      <footer className="mt-auto max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full my-8">
+        <div className="bg-surface-alt/70 border border-line rounded-2xl p-5 sm:p-6 backdrop-blur-sm shadow-sm flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+          <div className="flex flex-col sm:flex-row items-center gap-2 sm:gap-3 text-center sm:text-left">
+            <div className="flex items-center gap-2">
+              <Trophy className="w-4 h-4 text-accent-text" />
+              <span className="font-bold text-fg text-sm">
+                IT Compete<span className="text-accent-text">Hub</span>
+              </span>
+            </div>
+            <span className="hidden sm:inline text-fg-subtle">&bull;</span>
+            <span className="text-fg-subtle">&copy; {new Date().getFullYear()} IT Compete Hub. All rights reserved.</span>
           </div>
-          <div className="flex items-center gap-4 text-fg-subtle font-mono text-xs">
-            <span>Next.js 16 App Router</span>
-            <span>&bull;</span>
-            <span>Gemini 3.6 Flash</span>
-            <span>&bull;</span>
-            <span>Neon Postgres & Drizzle ORM</span>
+
+          <div className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface border border-line text-xs">
+            <span className="w-2 h-2 rounded-full bg-ok animate-pulse" />
+            <span className="text-fg-muted font-medium">All Systems Operational</span>
           </div>
         </div>
       </footer>
